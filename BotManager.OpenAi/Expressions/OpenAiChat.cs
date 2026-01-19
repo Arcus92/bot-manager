@@ -69,6 +69,11 @@ public sealed class OpenAiChat : IExpression
         if (!response.Successful)
         {
             context.Logger.Error(OpenAiInit.Tag, "OpenAI chat request failed!");
+            if (response.Error is not null)
+            {
+                context.Logger.Error(OpenAiInit.Tag, $"{response.Error.Code}: {response.Error.Message}");
+            }
+            
             return null;
         }
 
