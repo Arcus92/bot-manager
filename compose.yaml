@@ -1,6 +1,6 @@
 ﻿services:
   botmanager:
-    image: botmanager
+    image: bot-manager
     build:
       context: .
       dockerfile: Dockerfile
