@@ -8,7 +8,7 @@ public class BooleanTests
     {
         var result = await TestHelper.RunAsync(""" {"$Boolean": true} """);
         Assert.IsInstanceOfType(result, typeof(bool));
-        Assert.AreEqual(true, result);
+        Assert.IsTrue((bool?)result);
     }
     
     [TestMethod]
@@ -16,7 +16,7 @@ public class BooleanTests
     {
         var result = await TestHelper.RunAsync(""" {"$Boolean": false} """);
         Assert.IsInstanceOfType(result, typeof(bool));
-        Assert.AreEqual(false, result);
+        Assert.IsFalse((bool?)result);
     }
     
     [TestMethod]
@@ -24,7 +24,7 @@ public class BooleanTests
     {
         var result = await TestHelper.RunAsync(""" true """);
         Assert.IsInstanceOfType(result, typeof(bool));
-        Assert.AreEqual(true, result);
+        Assert.IsTrue((bool?)result);
     }
     
     [TestMethod]
@@ -32,6 +32,6 @@ public class BooleanTests
     {
         var result = await TestHelper.RunAsync(""" false """);
         Assert.IsInstanceOfType(result, typeof(bool));
-        Assert.AreEqual(false, result);
+        Assert.IsFalse((bool?)result);
     }
 }

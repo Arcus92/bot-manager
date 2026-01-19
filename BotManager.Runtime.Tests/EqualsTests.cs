@@ -8,7 +8,7 @@ public class EqualsTests
     {
         var result = await TestHelper.RunAsync(""" {"$Equals": {"A": 10, "B": 10}} """);
         Assert.IsInstanceOfType(result, typeof(bool));
-        Assert.AreEqual(true, result);
+        Assert.IsTrue((bool?)result);
     }
 
     [TestMethod]
@@ -16,7 +16,7 @@ public class EqualsTests
     {
         var result = await TestHelper.RunAsync(""" {"$Equals": {"A": 10, "B": 1}} """);
         Assert.IsInstanceOfType(result, typeof(bool));
-        Assert.AreEqual(false, result);
+        Assert.IsFalse((bool?)result);
     }
     
     [TestMethod]
@@ -24,7 +24,7 @@ public class EqualsTests
     {
         var result = await TestHelper.RunAsync(""" {"$Equals": {"A": "Test", "B": "Test"}} """);
         Assert.IsInstanceOfType(result, typeof(bool));
-        Assert.AreEqual(true, result);
+        Assert.IsTrue((bool?)result);
     }
 
     [TestMethod]
@@ -32,6 +32,6 @@ public class EqualsTests
     {
         var result = await TestHelper.RunAsync(""" {"$Equals": {"A": "Test", "B": "Hello"}} """);
         Assert.IsInstanceOfType(result, typeof(bool));
-        Assert.AreEqual(false, result);
+        Assert.IsFalse((bool?)result);
     }
 }

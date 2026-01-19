@@ -9,7 +9,7 @@ public class FunctionTests
         var result = await TestHelper.RunAsync(""" [{"$Function":{"Name": "FuncTest", "Action": { "$Int32": 10 }}},{"$Call": "FuncTest"}] """);
         Assert.IsInstanceOfType(result, typeof(object[]));
         var array = (object[])result!;
-        Assert.AreEqual(2, array.Length);
+        Assert.HasCount(2, array);
         Assert.IsInstanceOfType(array[1], typeof(int));
         Assert.AreEqual(10, array[1]);
     }

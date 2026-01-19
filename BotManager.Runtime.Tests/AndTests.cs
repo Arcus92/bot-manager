@@ -8,7 +8,7 @@ public class AndTests
     {
         var result = await TestHelper.RunAsync(""" {"$And": [true, true]} """);
         Assert.IsInstanceOfType(result, typeof(bool));
-        Assert.AreEqual(true, result);
+        Assert.IsTrue((bool?)result);
     }
     
     [TestMethod]
@@ -16,7 +16,7 @@ public class AndTests
     {
         var result = await TestHelper.RunAsync(""" {"$And": [true, false]} """);
         Assert.IsInstanceOfType(result, typeof(bool));
-        Assert.AreEqual(false, result);
+        Assert.IsFalse((bool?)result);
     }
     
     [TestMethod]
@@ -24,6 +24,6 @@ public class AndTests
     {
         var result = await TestHelper.RunAsync(""" {"$And": []} """);
         Assert.IsInstanceOfType(result, typeof(bool));
-        Assert.AreEqual(true, result);
+        Assert.IsTrue((bool?)result);
     }
 }

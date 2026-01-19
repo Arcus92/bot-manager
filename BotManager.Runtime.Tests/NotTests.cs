@@ -8,7 +8,7 @@ public class NotTests
     {
         var result = await TestHelper.RunAsync(""" {"$Not": false} """);
         Assert.IsInstanceOfType(result, typeof(bool));
-        Assert.AreEqual(true, result);
+        Assert.IsTrue((bool?)result);
     }
 
     [TestMethod]
@@ -16,6 +16,6 @@ public class NotTests
     {
         var result = await TestHelper.RunAsync(""" {"$Not": true} """);
         Assert.IsInstanceOfType(result, typeof(bool));
-        Assert.AreEqual(false, result);
+        Assert.IsFalse((bool?)result);
     }
 }

@@ -8,7 +8,7 @@ public class OrTests
     {
         var result = await TestHelper.RunAsync(""" {"$Or": [true, false]} """);
         Assert.IsInstanceOfType(result, typeof(bool));
-        Assert.AreEqual(true, result);
+        Assert.IsTrue((bool?)result);
     }
     
     [TestMethod]
@@ -16,7 +16,7 @@ public class OrTests
     {
         var result = await TestHelper.RunAsync(""" {"$Or": [false, false]} """);
         Assert.IsInstanceOfType(result, typeof(bool));
-        Assert.AreEqual(false, result);
+        Assert.IsFalse((bool?)result);
     }
     
     [TestMethod]
@@ -24,6 +24,6 @@ public class OrTests
     {
         var result = await TestHelper.RunAsync(""" {"$Or": []} """);
         Assert.IsInstanceOfType(result, typeof(bool));
-        Assert.AreEqual(true, result);
+        Assert.IsTrue((bool?)result);
     }
 }

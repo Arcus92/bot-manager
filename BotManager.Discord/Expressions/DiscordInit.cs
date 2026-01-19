@@ -103,10 +103,10 @@ public sealed class DiscordInit : IExpression
         {
             case LogSeverity.Critical:
             case LogSeverity.Error:
-                _context.Logger.Error(Tag, arg.Message);
+                _context.Logger.Error(Tag, arg.ToString());
                 break;
             default:
-                _context.Logger.Info(Tag, arg.Message);
+                _context.Logger.Info(Tag, arg.ToString());
                 break;
         }
         return Task.CompletedTask;
