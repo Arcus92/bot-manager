@@ -556,6 +556,69 @@ references:
   commentId: Overload:BotManager.Discord.Expressions.DiscordSend.Message
   fullName: BotManager.Discord.Expressions.DiscordSend.Message
   nameWithType: DiscordSend.Message
+- uid: BotManager.Discord.Expressions.DiscordUserId
+  name: DiscordUserId
+  href: api/BotManager.Discord.Expressions.DiscordUserId.html
+  commentId: T:BotManager.Discord.Expressions.DiscordUserId
+  fullName: BotManager.Discord.Expressions.DiscordUserId
+  nameWithType: DiscordUserId
+- uid: BotManager.Discord.Expressions.DiscordUserId.#ctor
+  name: DiscordUserId()
+  href: api/BotManager.Discord.Expressions.DiscordUserId.html#BotManager_Discord_Expressions_DiscordUserId__ctor
+  commentId: M:BotManager.Discord.Expressions.DiscordUserId.#ctor
+  name.vb: New()
+  fullName: BotManager.Discord.Expressions.DiscordUserId.DiscordUserId()
+  fullName.vb: BotManager.Discord.Expressions.DiscordUserId.New()
+  nameWithType: DiscordUserId.DiscordUserId()
+  nameWithType.vb: DiscordUserId.New()
+- uid: BotManager.Discord.Expressions.DiscordUserId.#ctor*
+  name: DiscordUserId
+  href: api/BotManager.Discord.Expressions.DiscordUserId.html#BotManager_Discord_Expressions_DiscordUserId__ctor_
+  commentId: Overload:BotManager.Discord.Expressions.DiscordUserId.#ctor
+  name.vb: New
+  fullName: BotManager.Discord.Expressions.DiscordUserId.DiscordUserId
+  fullName.vb: BotManager.Discord.Expressions.DiscordUserId.New
+  nameWithType: DiscordUserId.DiscordUserId
+  nameWithType.vb: DiscordUserId.New
+- uid: BotManager.Discord.Expressions.DiscordUserId.ExecuteAsync(BotManager.Runtime.RuntimeContext,System.Type)
+  name: ExecuteAsync(RuntimeContext, Type?)
+  href: api/BotManager.Discord.Expressions.DiscordUserId.html#BotManager_Discord_Expressions_DiscordUserId_ExecuteAsync_BotManager_Runtime_RuntimeContext_System_Type_
+  commentId: M:BotManager.Discord.Expressions.DiscordUserId.ExecuteAsync(BotManager.Runtime.RuntimeContext,System.Type)
+  name.vb: ExecuteAsync(RuntimeContext, Type)
+  fullName: BotManager.Discord.Expressions.DiscordUserId.ExecuteAsync(BotManager.Runtime.RuntimeContext, System.Type?)
+  fullName.vb: BotManager.Discord.Expressions.DiscordUserId.ExecuteAsync(BotManager.Runtime.RuntimeContext, System.Type)
+  nameWithType: DiscordUserId.ExecuteAsync(RuntimeContext, Type?)
+  nameWithType.vb: DiscordUserId.ExecuteAsync(RuntimeContext, Type)
+- uid: BotManager.Discord.Expressions.DiscordUserId.ExecuteAsync*
+  name: ExecuteAsync
+  href: api/BotManager.Discord.Expressions.DiscordUserId.html#BotManager_Discord_Expressions_DiscordUserId_ExecuteAsync_
+  commentId: Overload:BotManager.Discord.Expressions.DiscordUserId.ExecuteAsync
+  fullName: BotManager.Discord.Expressions.DiscordUserId.ExecuteAsync
+  nameWithType: DiscordUserId.ExecuteAsync
+- uid: BotManager.Discord.Expressions.DiscordUserId.Guild
+  name: Guild
+  href: api/BotManager.Discord.Expressions.DiscordUserId.html#BotManager_Discord_Expressions_DiscordUserId_Guild
+  commentId: P:BotManager.Discord.Expressions.DiscordUserId.Guild
+  fullName: BotManager.Discord.Expressions.DiscordUserId.Guild
+  nameWithType: DiscordUserId.Guild
+- uid: BotManager.Discord.Expressions.DiscordUserId.Guild*
+  name: Guild
+  href: api/BotManager.Discord.Expressions.DiscordUserId.html#BotManager_Discord_Expressions_DiscordUserId_Guild_
+  commentId: Overload:BotManager.Discord.Expressions.DiscordUserId.Guild
+  fullName: BotManager.Discord.Expressions.DiscordUserId.Guild
+  nameWithType: DiscordUserId.Guild
+- uid: BotManager.Discord.Expressions.DiscordUserId.User
+  name: User
+  href: api/BotManager.Discord.Expressions.DiscordUserId.html#BotManager_Discord_Expressions_DiscordUserId_User
+  commentId: P:BotManager.Discord.Expressions.DiscordUserId.User
+  fullName: BotManager.Discord.Expressions.DiscordUserId.User
+  nameWithType: DiscordUserId.User
+- uid: BotManager.Discord.Expressions.DiscordUserId.User*
+  name: User
+  href: api/BotManager.Discord.Expressions.DiscordUserId.html#BotManager_Discord_Expressions_DiscordUserId_User_
+  commentId: Overload:BotManager.Discord.Expressions.DiscordUserId.User
+  fullName: BotManager.Discord.Expressions.DiscordUserId.User
+  nameWithType: DiscordUserId.User
 - uid: BotManager.Discord.Models
   name: BotManager.Discord.Models
   href: api/BotManager.Discord.Models.html

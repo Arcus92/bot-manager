@@ -1,13 +1,12 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html>
   <head>
     <meta charset="utf-8">
-      <title>Interface IExpression
- </title>
+      <title>Interface IExpression </title>
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <meta name="title" content="Interface IExpression
- ">
+      <meta name="title" content="Interface IExpression ">
       
+      <meta name="description" content="The expression interface defines one operation that can be serialized in a json file. Use the  to execute these expressions.">
       <link rel="icon" href="../favicon.ico">
       <link rel="stylesheet" href="../public/docfx.min.css">
       <link rel="stylesheet" href="../public/main.css">
@@ -18,19 +17,27 @@
       
       
       
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
   </head>
-
-  <script type="module">
-    import options from './../public/main.js'
-    import { init } from './../public/docfx.min.js'
-    init(options)
-  </script>
-
-  <script>
-    const theme = localStorage.getItem('theme') || 'auto'
-    document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
-  </script>
-
 
   <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
     <header class="bg-body border-bottom">
@@ -66,7 +73,7 @@
 
       <div class="content">
         <div class="actionbar">
-          <button class="btn btn-lg border-0 d-md-none" style="margin-top: -.65em; margin-left: -.8em" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
             <i class="bi bi-list"></i>
           </button>
 
@@ -78,8 +85,7 @@
 
 
   <h1 id="BotManager_Runtime_IExpression" data-uid="BotManager.Runtime.IExpression" class="text-break">
-    Interface IExpression
-  
+Interface IExpression  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/bb427a2bc6db6acd287c0fbe59bbf6d8d76fb1c4/BotManager.Runtime/IExpression.cs"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -116,7 +122,7 @@ public interface IExpression</code></pre>
 
   <h3 id="BotManager_Runtime_IExpression_SerializerOptions" data-uid="BotManager.Runtime.IExpression.SerializerOptions">
   SerializerOptions
-  
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/bb427a2bc6db6acd287c0fbe59bbf6d8d76fb1c4/BotManager.Runtime/IExpression.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets the default json serializer options for the expression interface.</p>
@@ -152,7 +158,7 @@ public interface IExpression</code></pre>
 
   <h3 id="BotManager_Runtime_IExpression_Types" data-uid="BotManager.Runtime.IExpression.Types">
   Types
-  
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/bb427a2bc6db6acd287c0fbe59bbf6d8d76fb1c4/BotManager.Runtime/IExpression.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Returns a list of all registered expression types.</p>
@@ -188,7 +194,7 @@ public interface IExpression</code></pre>
 
   <h3 id="BotManager_Runtime_IExpression_Deserialize_System_IO_Stream_" data-uid="BotManager.Runtime.IExpression.Deserialize(System.IO.Stream)">
   Deserialize(Stream)
-  
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/bb427a2bc6db6acd287c0fbe59bbf6d8d76fb1c4/BotManager.Runtime/IExpression.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Deserialize the given json stream to an <a class="xref" href="BotManager.Runtime.IExpression.html">IExpression</a>.</p>
@@ -226,7 +232,7 @@ public interface IExpression</code></pre>
 
   <h3 id="BotManager_Runtime_IExpression_Deserialize_System_String_" data-uid="BotManager.Runtime.IExpression.Deserialize(System.String)">
   Deserialize(string)
-  
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/bb427a2bc6db6acd287c0fbe59bbf6d8d76fb1c4/BotManager.Runtime/IExpression.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Deserialize the given json file to an <a class="xref" href="BotManager.Runtime.IExpression.html">IExpression</a>.</p>
@@ -264,7 +270,7 @@ public interface IExpression</code></pre>
 
   <h3 id="BotManager_Runtime_IExpression_ExecuteAsync_BotManager_Runtime_RuntimeContext_System_Type_" data-uid="BotManager.Runtime.IExpression.ExecuteAsync(BotManager.Runtime.RuntimeContext,System.Type)">
   ExecuteAsync(RuntimeContext, Type?)
-  
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/bb427a2bc6db6acd287c0fbe59bbf6d8d76fb1c4/BotManager.Runtime/IExpression.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Executes the expression in the given <a class="xref" href="BotManager.Runtime.RuntimeContext.html">RuntimeContext</a>.
@@ -308,7 +314,7 @@ return value.</p>
 
   <h3 id="BotManager_Runtime_IExpression_RegisterExpression_System_Type_" data-uid="BotManager.Runtime.IExpression.RegisterExpression(System.Type)">
   RegisterExpression(Type)
-  
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/bb427a2bc6db6acd287c0fbe59bbf6d8d76fb1c4/BotManager.Runtime/IExpression.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Registers a new type for the serializer.</p>
@@ -341,7 +347,7 @@ return value.</p>
 
   <h3 id="BotManager_Runtime_IExpression_RegisterExpression__1" data-uid="BotManager.Runtime.IExpression.RegisterExpression``1">
   RegisterExpression&lt;T&gt;()
-  
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/bb427a2bc6db6acd287c0fbe59bbf6d8d76fb1c4/BotManager.Runtime/IExpression.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Registers a new type for the serializer.</p>
@@ -374,7 +380,7 @@ return value.</p>
 
   <h3 id="BotManager_Runtime_IExpression_RegisterExpressionsFromAssembly_System_Reflection_Assembly_" data-uid="BotManager.Runtime.IExpression.RegisterExpressionsFromAssembly(System.Reflection.Assembly)">
   RegisterExpressionsFromAssembly(Assembly)
-  
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/bb427a2bc6db6acd287c0fbe59bbf6d8d76fb1c4/BotManager.Runtime/IExpression.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Registers all public <a class="xref" href="BotManager.Runtime.IExpression.html">IExpression</a> types from the serializer in the given assembly.</p>
@@ -407,7 +413,7 @@ return value.</p>
 
   <h3 id="BotManager_Runtime_IExpression_Serialize_System_IO_Stream_BotManager_Runtime_IExpression_" data-uid="BotManager.Runtime.IExpression.Serialize(System.IO.Stream,BotManager.Runtime.IExpression)">
   Serialize(Stream, IExpression)
-  
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/bb427a2bc6db6acd287c0fbe59bbf6d8d76fb1c4/BotManager.Runtime/IExpression.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Serializes an <a class="xref" href="BotManager.Runtime.IExpression.html">IExpression</a> to a json stream.</p>
@@ -443,7 +449,7 @@ return value.</p>
 
   <h3 id="BotManager_Runtime_IExpression_TryGetExpressionInfo_System_String_System_Type__" data-uid="BotManager.Runtime.IExpression.TryGetExpressionInfo(System.String,System.Type@)">
   TryGetExpressionInfo(string, out Type)
-  
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/bb427a2bc6db6acd287c0fbe59bbf6d8d76fb1c4/BotManager.Runtime/IExpression.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Tries to gets a registered schema by it's name.</p>
@@ -485,9 +491,10 @@ return value.</p>
 </article>
 
         <div class="contribution d-print-none">
+          <a href="https://github.com/Arcus92/bot-manager/blob/bb427a2bc6db6acd287c0fbe59bbf6d8d76fb1c4/BotManager.Runtime/IExpression.cs" class="edit-link">Edit this page</a>
         </div>
 
-        
+
       </div>
 
       <div class="affix">
@@ -496,7 +503,7 @@ return value.</p>
     </main>
 
 
-    <footer class="border-top">
+    <footer class="border-top text-secondary">
       <div class="container-xxl">
         <div class="flex-fill">
           <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
