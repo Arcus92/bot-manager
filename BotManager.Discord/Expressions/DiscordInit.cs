@@ -51,6 +51,12 @@ public sealed class DiscordInit : IExpression
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     public DiscordSlashCommand[]? Commands { get; set; }
 
+    /// <summary>
+    /// Gets and sets if commands not listed in <see cref="Commands"/> should be unregistered.
+    /// This can be usefully if commands were renamed or removed.
+    /// </summary>
+    public bool UnregisterUnusedCommands { get; set; }
+
     #endregion Config
     
     /// <summary>
@@ -121,6 +127,10 @@ public sealed class DiscordInit : IExpression
         _context.Logger.Info(Tag, "Discord is ready!");
         
         await RegisterSlashCommandsAsync();
+        if (UnregisterUnusedCommands)
+        {
+            await UnregisterUnusedCommandsAsync();
+        }
     }
     
     #region Helper
@@ -212,7 +222,38 @@ public sealed class DiscordInit : IExpression
             }
             catch (Exception ex)
             {
-                _context.Logger.Error(Tag, $"Failed to register slash command '{command.Name}': " + ex);
+                _context.Logger.Error(Tag, $"Failed to register slash command '{command.Name}': {ex}");
+            }
+        }
+    }
+
+    /// <summary>
+    /// Removes all commands, not defined by <see cref="Commands"/>
+    /// </summary>
+    private async Task UnregisterUnusedCommandsAsync()
+    {
+        var commands = await _client.GetGlobalApplicationCommandsAsync();
+        foreach (var command in commands)
+        {
+            // Command is known
+            if (Commands is not null && Commands.Any(c => c.Name == command.Name)) 
+                continue;
+            
+            // Command was not defined by this bot
+            if (_client.CurrentUser.Id != command.ApplicationId)
+                continue;
+
+            try
+            {
+                _context.Logger.Info(Tag, $"Unregister slash command '{command.Name}'...");
+                
+                await command.DeleteAsync();
+                
+                _context.Logger.Info(Tag, $"Slash command '{command.Name}' was successfully unregistered.");
+            }
+            catch (Exception ex)
+            {
+                _context.Logger.Error(Tag, $"Failed to unregister slash command '{command.Name}': {ex}");
             }
         }
     }

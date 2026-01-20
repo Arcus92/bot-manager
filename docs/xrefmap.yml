@@ -382,6 +382,18 @@ references:
   commentId: Overload:BotManager.Discord.Expressions.DiscordInit.TokenType
   fullName: BotManager.Discord.Expressions.DiscordInit.TokenType
   nameWithType: DiscordInit.TokenType
+- uid: BotManager.Discord.Expressions.DiscordInit.UnregisterUnusedCommands
+  name: UnregisterUnusedCommands
+  href: api/BotManager.Discord.Expressions.DiscordInit.html#BotManager_Discord_Expressions_DiscordInit_UnregisterUnusedCommands
+  commentId: P:BotManager.Discord.Expressions.DiscordInit.UnregisterUnusedCommands
+  fullName: BotManager.Discord.Expressions.DiscordInit.UnregisterUnusedCommands
+  nameWithType: DiscordInit.UnregisterUnusedCommands
+- uid: BotManager.Discord.Expressions.DiscordInit.UnregisterUnusedCommands*
+  name: UnregisterUnusedCommands
+  href: api/BotManager.Discord.Expressions.DiscordInit.html#BotManager_Discord_Expressions_DiscordInit_UnregisterUnusedCommands_
+  commentId: Overload:BotManager.Discord.Expressions.DiscordInit.UnregisterUnusedCommands
+  fullName: BotManager.Discord.Expressions.DiscordInit.UnregisterUnusedCommands
+  nameWithType: DiscordInit.UnregisterUnusedCommands
 - uid: BotManager.Discord.Expressions.DiscordRespond
   name: DiscordRespond
   href: api/BotManager.Discord.Expressions.DiscordRespond.html
