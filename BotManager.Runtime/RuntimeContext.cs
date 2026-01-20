@@ -29,6 +29,7 @@ public sealed class RuntimeContext
         Functions = new Storage<IExpression>(original.Functions);
 
         RootPath = original.RootPath;
+        DateTimeProvider = original.DateTimeProvider;
     }
 
     /// <summary>
