@@ -284,6 +284,20 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/BotManager.OpenAi.Models.OpenAiChatMessageRole.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BotManager.OpenAi.Models.OpenAiChatMessageRole.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BotManager.OpenAi.Models.OpenAiChatMessageRole",
+      "Summary": "<p sourcefile=\"api/BotManager.OpenAi.Models.OpenAiChatMessageRole.yml\" sourcestartlinenumber=\"1\">Defines the role of the chat message for the <xref href=\"BotManager.OpenAi.Expressions.OpenAiChat\" data-throw-if-not-resolved=\"false\"></xref> expression.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/BotManager.OpenAi.Models.yml",
       "output": {
         ".html": {

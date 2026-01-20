@@ -1198,6 +1198,36 @@ references:
   commentId: Overload:BotManager.OpenAi.Models.OpenAiChatMessage.Text
   fullName: BotManager.OpenAi.Models.OpenAiChatMessage.Text
   nameWithType: OpenAiChatMessage.Text
+- uid: BotManager.OpenAi.Models.OpenAiChatMessageRole
+  name: OpenAiChatMessageRole
+  href: api/BotManager.OpenAi.Models.OpenAiChatMessageRole.html
+  commentId: T:BotManager.OpenAi.Models.OpenAiChatMessageRole
+  fullName: BotManager.OpenAi.Models.OpenAiChatMessageRole
+  nameWithType: OpenAiChatMessageRole
+- uid: BotManager.OpenAi.Models.OpenAiChatMessageRole.Assistant
+  name: Assistant
+  href: api/BotManager.OpenAi.Models.OpenAiChatMessageRole.html#BotManager_OpenAi_Models_OpenAiChatMessageRole_Assistant
+  commentId: F:BotManager.OpenAi.Models.OpenAiChatMessageRole.Assistant
+  fullName: BotManager.OpenAi.Models.OpenAiChatMessageRole.Assistant
+  nameWithType: OpenAiChatMessageRole.Assistant
+- uid: BotManager.OpenAi.Models.OpenAiChatMessageRole.System
+  name: System
+  href: api/BotManager.OpenAi.Models.OpenAiChatMessageRole.html#BotManager_OpenAi_Models_OpenAiChatMessageRole_System
+  commentId: F:BotManager.OpenAi.Models.OpenAiChatMessageRole.System
+  fullName: BotManager.OpenAi.Models.OpenAiChatMessageRole.System
+  nameWithType: OpenAiChatMessageRole.System
+- uid: BotManager.OpenAi.Models.OpenAiChatMessageRole.Tool
+  name: Tool
+  href: api/BotManager.OpenAi.Models.OpenAiChatMessageRole.html#BotManager_OpenAi_Models_OpenAiChatMessageRole_Tool
+  commentId: F:BotManager.OpenAi.Models.OpenAiChatMessageRole.Tool
+  fullName: BotManager.OpenAi.Models.OpenAiChatMessageRole.Tool
+  nameWithType: OpenAiChatMessageRole.Tool
+- uid: BotManager.OpenAi.Models.OpenAiChatMessageRole.User
+  name: User
+  href: api/BotManager.OpenAi.Models.OpenAiChatMessageRole.html#BotManager_OpenAi_Models_OpenAiChatMessageRole_User
+  commentId: F:BotManager.OpenAi.Models.OpenAiChatMessageRole.User
+  fullName: BotManager.OpenAi.Models.OpenAiChatMessageRole.User
+  nameWithType: OpenAiChatMessageRole.User
 - uid: BotManager.OpenAi.OpenAiHelper
   name: OpenAiHelper
   href: api/BotManager.OpenAi.OpenAiHelper.html

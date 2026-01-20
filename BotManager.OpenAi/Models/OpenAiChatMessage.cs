@@ -1,6 +1,7 @@
+using System.Text.Json.Serialization;
 using BotManager.OpenAi.Expressions;
 using BotManager.Runtime;
-using OpenAI.Chat;
+using BotManager.Runtime.Converters;
 
 namespace BotManager.OpenAi.Models;
 
@@ -12,9 +13,10 @@ public sealed class OpenAiChatMessage
 {
     /// <summary>
     /// Gets and sets the role of the message.
-    /// See <see cref="ChatMessageRole"/>.
+    /// See <see cref="OpenAiChatMessageRole"/>.
     /// </summary>
-    public ChatMessageRole Role { get; set; } = ChatMessageRole.System;
+    [JsonConverter(typeof(EnumConverter<OpenAiChatMessageRole>))]
+    public OpenAiChatMessageRole Role { get; set; } = OpenAiChatMessageRole.System;
     
     /// <summary>
     /// Gets and sets the message text.

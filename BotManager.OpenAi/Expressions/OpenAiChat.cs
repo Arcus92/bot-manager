@@ -56,16 +56,16 @@ public sealed class OpenAiChat : IExpression
 
             switch (message.Role)
             {
-                case ChatMessageRole.System:
+                case OpenAiChatMessageRole.System:
                     messages.Add(new SystemChatMessage(text));
                     break;
-                case ChatMessageRole.User:
+                case OpenAiChatMessageRole.User:
                     messages.Add(new UserChatMessage(text));
                     break;
-                case ChatMessageRole.Assistant:
+                case OpenAiChatMessageRole.Assistant:
                     messages.Add(new AssistantChatMessage(text));
                     break;
-                case ChatMessageRole.Tool:
+                case OpenAiChatMessageRole.Tool:
                     messages.Add(new ToolChatMessage(text));
                     break;
                 default:

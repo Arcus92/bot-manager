@@ -30,7 +30,7 @@ public sealed class EnumConverter<T> : JsonConverter<T> where T : struct, IConve
             if (s is null)
                 return default;
 
-            if (Enum.TryParse<T>(s, out var value))
+            if (Enum.TryParse<T>(s, ignoreCase: true, out var value))
                 return value;
 
             throw new ArgumentException($"Unknown value '{s}' for '{type.Name}'.");

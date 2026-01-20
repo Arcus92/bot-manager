@@ -32,7 +32,7 @@ public sealed class OpenAiInit : IExpression
     public IExpression? ApiKey { get; set; }
     
     /// <summary>
-    /// Gets and sets the AI model name.
+    /// Gets and sets the AI model name. If not defined, "gpt-4o" is used.
     /// </summary>
     public IExpression? Model { get; set; }
 
@@ -62,7 +62,7 @@ public sealed class OpenAiInit : IExpression
         // Read the model name
         var model = await context.ExecuteAsync<string>(Model);
         if (model is null)
-            throw new ArgumentException("Model is null.");
+            model = "gpt-4o";
 
         // Create the service
         _service = new ChatClient(model, apiKey);
