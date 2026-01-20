@@ -6,7 +6,7 @@
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
       <meta name="title" content="Class OpenAiInit ">
       
-      <meta name="description" content="The OpenAI plugin will connect to the OpenAI api by using the  and allows you to run AI expressions like .   Return type is null.   This json example initials OpenAI and returns null: { &quot;$OpenAiInit&quot;: { &quot;ApiKey&quot;: { &quot;$Env&quot;: &quot;OPENAI_API_KEY&quot; } } }">
+      <meta name="description" content="The OpenAI plugin will connect to the OpenAI api by using the  and allows you to run AI expressions like .   Return type is null.   This json example initials OpenAI and returns null: { &quot;$OpenAiInit&quot;: { &quot;Model&quot;: &quot;gpt-4o&quot;, &quot;ApiKey&quot;: { &quot;$Env&quot;: &quot;OPENAI_API_KEY&quot; } } }">
       <link rel="icon" href="../favicon.ico">
       <link rel="stylesheet" href="../public/docfx.min.css">
       <link rel="stylesheet" href="../public/main.css">
@@ -85,7 +85,7 @@
 
 
   <h1 id="BotManager_OpenAi_Expressions_OpenAiInit" data-uid="BotManager.OpenAi.Expressions.OpenAiInit" class="text-break">
-Class OpenAiInit  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/d8b15242963e1f9e9339c26171e951e44156e971/BotManager.OpenAi/Expressions/OpenAiInit.cs"><i class="bi bi-code-slash"></i></a>
+Class OpenAiInit  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/ff74b6eae3bf42744b5530e4dccccd773b90c50f/BotManager.OpenAi/Expressions/OpenAiInit.cs"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -102,7 +102,7 @@ Return type is <code>null</code>.
 </p>
 <example>
 This json example initials OpenAI and returns <code>null</code>:
-<pre><code class="lang-csharp">{ "$OpenAiInit": { "ApiKey": { "$Env": "OPENAI_API_KEY" } } }</code></pre>
+<pre><code class="lang-csharp">{ "$OpenAiInit": { "Model": "gpt-4o", "ApiKey": { "$Env": "OPENAI_API_KEY" } } }</code></pre>
 </example>
 </div>
   <div class="markdown conceptual"></div>
@@ -166,7 +166,7 @@ This json example initials OpenAI and returns <code>null</code>:
 
   <h3 id="BotManager_OpenAi_Expressions_OpenAiInit__ctor" data-uid="BotManager.OpenAi.Expressions.OpenAiInit.#ctor">
   OpenAiInit()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/d8b15242963e1f9e9339c26171e951e44156e971/BotManager.OpenAi/Expressions/OpenAiInit.cs"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/ff74b6eae3bf42744b5530e4dccccd773b90c50f/BotManager.OpenAi/Expressions/OpenAiInit.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -196,7 +196,7 @@ This json example initials OpenAI and returns <code>null</code>:
 
   <h3 id="BotManager_OpenAi_Expressions_OpenAiInit_ApiKey" data-uid="BotManager.OpenAi.Expressions.OpenAiInit.ApiKey">
   ApiKey
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/d8b15242963e1f9e9339c26171e951e44156e971/BotManager.OpenAi/Expressions/OpenAiInit.cs"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/ff74b6eae3bf42744b5530e4dccccd773b90c50f/BotManager.OpenAi/Expressions/OpenAiInit.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets and sets the OpenAI api key.</p>
@@ -224,20 +224,19 @@ This json example initials OpenAI and returns <code>null</code>:
 
 
 
-  <a id="BotManager_OpenAi_Expressions_OpenAiInit_Service_" data-uid="BotManager.OpenAi.Expressions.OpenAiInit.Service*"></a>
+  <a id="BotManager_OpenAi_Expressions_OpenAiInit_Model_" data-uid="BotManager.OpenAi.Expressions.OpenAiInit.Model*"></a>
 
-  <h3 id="BotManager_OpenAi_Expressions_OpenAiInit_Service" data-uid="BotManager.OpenAi.Expressions.OpenAiInit.Service">
-  Service
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/d8b15242963e1f9e9339c26171e951e44156e971/BotManager.OpenAi/Expressions/OpenAiInit.cs"><i class="bi bi-code-slash"></i></a>
+  <h3 id="BotManager_OpenAi_Expressions_OpenAiInit_Model" data-uid="BotManager.OpenAi.Expressions.OpenAiInit.Model">
+  Model
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/ff74b6eae3bf42744b5530e4dccccd773b90c50f/BotManager.OpenAi/Expressions/OpenAiInit.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
-  <div class="markdown level1 summary"><p>Gets the internal OpenAI service.</p>
+  <div class="markdown level1 summary"><p>Gets and sets the AI model name.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">[JsonIgnore]
-public OpenAIService Service { get; }</code></pre>
+    <pre><code class="lang-csharp hljs">public IExpression? Model { get; set; }</code></pre>
   </div>
 
 
@@ -246,7 +245,40 @@ public OpenAIService Service { get; }</code></pre>
 
   <h4 class="section">Property Value</h4>
   <dl class="parameters">
-    <dt><span class="xref">OpenAIService</span></dt>
+    <dt><a class="xref" href="BotManager.Runtime.IExpression.html">IExpression</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="BotManager_OpenAi_Expressions_OpenAiInit_Service_" data-uid="BotManager.OpenAi.Expressions.OpenAiInit.Service*"></a>
+
+  <h3 id="BotManager_OpenAi_Expressions_OpenAiInit_Service" data-uid="BotManager.OpenAi.Expressions.OpenAiInit.Service">
+  Service
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/ff74b6eae3bf42744b5530e4dccccd773b90c50f/BotManager.OpenAi/Expressions/OpenAiInit.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the internal OpenAI service.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[JsonIgnore]
+public ChatClient Service { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">ChatClient</span></dt>
     <dd></dd>
   </dl>
 
@@ -265,7 +297,7 @@ public OpenAIService Service { get; }</code></pre>
 
   <h3 id="BotManager_OpenAi_Expressions_OpenAiInit_ExecuteAsync_BotManager_Runtime_RuntimeContext_System_Type_" data-uid="BotManager.OpenAi.Expressions.OpenAiInit.ExecuteAsync(BotManager.Runtime.RuntimeContext,System.Type)">
   ExecuteAsync(RuntimeContext, Type?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/d8b15242963e1f9e9339c26171e951e44156e971/BotManager.OpenAi/Expressions/OpenAiInit.cs"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/ff74b6eae3bf42744b5530e4dccccd773b90c50f/BotManager.OpenAi/Expressions/OpenAiInit.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Executes the expression in the given <a class="xref" href="BotManager.Runtime.RuntimeContext.html">RuntimeContext</a>.
@@ -309,7 +341,7 @@ return value.</p>
 </article>
 
         <div class="contribution d-print-none">
-          <a href="https://github.com/Arcus92/bot-manager/blob/d8b15242963e1f9e9339c26171e951e44156e971/BotManager.OpenAi/Expressions/OpenAiInit.cs" class="edit-link">Edit this page</a>
+          <a href="https://github.com/Arcus92/bot-manager/blob/ff74b6eae3bf42744b5530e4dccccd773b90c50f/BotManager.OpenAi/Expressions/OpenAiInit.cs" class="edit-link">Edit this page</a>
         </div>
 
 

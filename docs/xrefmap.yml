@@ -1120,6 +1120,18 @@ references:
   commentId: Overload:BotManager.OpenAi.Expressions.OpenAiInit.ExecuteAsync
   fullName: BotManager.OpenAi.Expressions.OpenAiInit.ExecuteAsync
   nameWithType: OpenAiInit.ExecuteAsync
+- uid: BotManager.OpenAi.Expressions.OpenAiInit.Model
+  name: Model
+  href: api/BotManager.OpenAi.Expressions.OpenAiInit.html#BotManager_OpenAi_Expressions_OpenAiInit_Model
+  commentId: P:BotManager.OpenAi.Expressions.OpenAiInit.Model
+  fullName: BotManager.OpenAi.Expressions.OpenAiInit.Model
+  nameWithType: OpenAiInit.Model
+- uid: BotManager.OpenAi.Expressions.OpenAiInit.Model*
+  name: Model
+  href: api/BotManager.OpenAi.Expressions.OpenAiInit.html#BotManager_OpenAi_Expressions_OpenAiInit_Model_
+  commentId: Overload:BotManager.OpenAi.Expressions.OpenAiInit.Model
+  fullName: BotManager.OpenAi.Expressions.OpenAiInit.Model
+  nameWithType: OpenAiInit.Model
 - uid: BotManager.OpenAi.Expressions.OpenAiInit.Service
   name: Service
   href: api/BotManager.OpenAi.Expressions.OpenAiInit.html#BotManager_OpenAi_Expressions_OpenAiInit_Service

@@ -252,7 +252,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.OpenAi.Expressions.OpenAiInit",
-      "Summary": "<p>\nThe OpenAI plugin will connect to the OpenAI api by using the <xref href=\"BotManager.OpenAi.Expressions.OpenAiInit.ApiKey\" data-throw-if-not-resolved=\"false\"></xref> and allows you to run AI\nexpressions like <xref href=\"BotManager.OpenAi.Expressions.OpenAiChat\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<p>\nReturn type is <code>null</code>.\n</p>\n<example>\nThis json example initials OpenAI and returns <code>null</code>:\n<pre><code class=\"lang-csharp\">{ \"$OpenAiInit\": { \"ApiKey\": { \"$Env\": \"OPENAI_API_KEY\" } } }</code></pre>\n</example>\n"
+      "Summary": "<p>\nThe OpenAI plugin will connect to the OpenAI api by using the <xref href=\"BotManager.OpenAi.Expressions.OpenAiInit.ApiKey\" data-throw-if-not-resolved=\"false\"></xref> and allows you to run AI\nexpressions like <xref href=\"BotManager.OpenAi.Expressions.OpenAiChat\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<p>\nReturn type is <code>null</code>.\n</p>\n<example>\nThis json example initials OpenAI and returns <code>null</code>:\n<pre><code class=\"lang-csharp\">{ \"$OpenAiInit\": { \"Model\": \"gpt-4o\", \"ApiKey\": { \"$Env\": \"OPENAI_API_KEY\" } } }</code></pre>\n</example>\n"
     },
     {
       "type": "ManagedReference",
