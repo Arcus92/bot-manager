@@ -1,7 +1,6 @@
 using System.Text.Json.Serialization;
 using BotManager.Runtime;
-using OpenAI.GPT3;
-using OpenAI.GPT3.Managers;
+using OpenAI.Chat;
 
 namespace BotManager.OpenAi.Expressions;
 
@@ -16,7 +15,7 @@ namespace BotManager.OpenAi.Expressions;
 /// <example>
 /// This json example initials OpenAI and returns <c>null</c>:
 /// <code>
-/// { "$OpenAiInit": { "ApiKey": { "$Env": "OPENAI_API_KEY" } } }
+/// { "$OpenAiInit": { "Model": "gpt-4o", "ApiKey": { "$Env": "OPENAI_API_KEY" } } }
 /// </code>
 /// </example>
 /// </summary>
@@ -31,19 +30,24 @@ public sealed class OpenAiInit : IExpression
     /// Gets and sets the OpenAI api key.
     /// </summary>
     public IExpression? ApiKey { get; set; }
+    
+    /// <summary>
+    /// Gets and sets the AI model name.
+    /// </summary>
+    public IExpression? Model { get; set; }
 
     #endregion Config
 
     /// <summary>
     /// The OpenAI service
     /// </summary>
-    private OpenAIService? _service;
+    private ChatClient? _service;
 
     /// <summary>
     /// Gets the internal OpenAI service.
     /// </summary>
     [JsonIgnore]
-    public OpenAIService Service => _service ?? throw new InvalidOperationException("OpenAI service is not initialized.");
+    public ChatClient Service => _service ?? throw new InvalidOperationException("OpenAI service is not initialized.");
     
     /// <inheritdoc />
     public async Task<object?> ExecuteAsync(RuntimeContext context, Type? returnType)
@@ -54,12 +58,14 @@ public sealed class OpenAiInit : IExpression
         var apiKey = await context.ExecuteAsync<string>(ApiKey);
         if (apiKey is null)
             throw new ArgumentException("ApiKey is null.");
+        
+        // Read the model name
+        var model = await context.ExecuteAsync<string>(Model);
+        if (model is null)
+            throw new ArgumentException("Model is null.");
 
         // Create the service
-        _service = new OpenAIService(new OpenAiOptions()
-        {
-            ApiKey = apiKey
-        });
+        _service = new ChatClient(model, apiKey);
 
         // Register the plugin
         context.Set("openai.plugin", this);

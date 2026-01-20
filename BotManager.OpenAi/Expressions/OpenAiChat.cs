@@ -1,7 +1,6 @@
 using BotManager.OpenAi.Models;
 using BotManager.Runtime;
-using OpenAI.GPT3.ObjectModels;
-using OpenAI.GPT3.ObjectModels.RequestModels;
+using OpenAI.Chat;
 
 namespace BotManager.OpenAi.Expressions;
 
@@ -28,8 +27,8 @@ public sealed class OpenAiChat : IExpression
     /// <summary>
     /// The chat messages to respond to.
     /// <para>
-    /// You should provide your ruleset as a separate <see cref="StaticValues.ChatMessageRoles.System"/> message and not
-    /// concat it with user input. Use a message with <see cref="StaticValues.ChatMessageRoles.User"/> role for user
+    /// You should provide your ruleset as a separate <see cref="ChatMessageRole.System"/> message and not
+    /// concat it with user input. Use a message with <see cref="ChatMessageRole.User"/> role for user
     /// input. This prioritizes your ruleset over the user input and protects against prompt injection.
     /// </para>
     /// </summary>
@@ -54,30 +53,40 @@ public sealed class OpenAiChat : IExpression
             var text = await context.ExecuteAsync<string>(message.Text);
             if (string.IsNullOrEmpty(text))
                 continue;
-            messages.Add(new ChatMessage(message.Role, text));
+
+            switch (message.Role)
+            {
+                case ChatMessageRole.System:
+                    messages.Add(new SystemChatMessage(text));
+                    break;
+                case ChatMessageRole.User:
+                    messages.Add(new UserChatMessage(text));
+                    break;
+                case ChatMessageRole.Assistant:
+                    messages.Add(new AssistantChatMessage(text));
+                    break;
+                case ChatMessageRole.Tool:
+                    messages.Add(new ToolChatMessage(text));
+                    break;
+                default:
+                    context.Logger.Error(OpenAiInit.Tag, $"Unknown chat message role '{message.Role}'!");
+                    break;
+            }
         }
         
-        // Builds the request
-        var request = new ChatCompletionCreateRequest
-        {
-            Messages = messages,
-            Model = OpenAI.GPT3.ObjectModels.Models.ChatGpt3_5Turbo
-        };
-
         // Fetches the result
-        var response = await openAi.Service.CreateCompletion(request);
-        if (!response.Successful)
+        try
+        {
+            var response = await openAi.Service.CompleteChatAsync(messages);
+            
+            var answer = response.Value.Content.First();
+            return answer.Text;
+        }
+        catch (Exception ex)
         {
             context.Logger.Error(OpenAiInit.Tag, "OpenAI chat request failed!");
-            if (response.Error is not null)
-            {
-                context.Logger.Error(OpenAiInit.Tag, $"{response.Error.Code}: {response.Error.Message}");
-            }
-            
+            context.Logger.Error(OpenAiInit.Tag, $"{ex.Message}: {ex}");
             return null;
         }
-
-        var answer = response.Choices.First();
-        return answer.Message.Content;
     }
 }

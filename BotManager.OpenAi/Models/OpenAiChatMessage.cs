@@ -1,6 +1,6 @@
 using BotManager.OpenAi.Expressions;
 using BotManager.Runtime;
-using OpenAI.GPT3.ObjectModels;
+using OpenAI.Chat;
 
 namespace BotManager.OpenAi.Models;
 
@@ -12,10 +12,10 @@ public sealed class OpenAiChatMessage
 {
     /// <summary>
     /// Gets and sets the role of the message.
-    /// See <see cref="StaticValues.ChatMessageRoles"/>.
+    /// See <see cref="ChatMessageRole"/>.
     /// </summary>
-    public string Role { get; set; } = StaticValues.ChatMessageRoles.System;
-
+    public ChatMessageRole Role { get; set; } = ChatMessageRole.System;
+    
     /// <summary>
     /// Gets and sets the message text.
     /// </summary>
