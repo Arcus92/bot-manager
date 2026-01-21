@@ -19,7 +19,7 @@ public sealed class RuntimeContext
     
     /// <summary>
     /// Creates a copy of the <paramref name="original"/> runtime. Use this if you plan to run expression outside the
-    /// current stack. Otherwise multiple expression can mess with the data in parallel.
+    /// current stack. Otherwise, multiple expression can mess with the data in parallel.
     /// </summary>
     /// <param name="original">The original context to copy from.</param>
     public RuntimeContext(RuntimeContext original)

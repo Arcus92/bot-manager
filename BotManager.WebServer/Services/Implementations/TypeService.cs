@@ -150,7 +150,7 @@ public class TypeService : ITypeService
             Register(expressionType);
             var expressionTypeName = typeof(IExpression).FullName;
             if (expressionTypeName is null) throw new ArgumentException("IExpression FullName is null!");
-            result.ParentTypeNames = new[] { expressionTypeName };
+            result.ParentTypeNames = [expressionTypeName];
             result.ExpressionName = $"${type.Name}";
         }
 
@@ -221,7 +221,7 @@ public class TypeService : ITypeService
         if (type.IsAssignableTo(typeof(IList)))
             return Array.Empty<TypePropertyInfo>();
         
-        // Collects all properties with the expression property attribute attribute
+        // Collects all properties with the expression property attribute
         var list = new List<TypePropertyInfo>();
         foreach (var property in type.GetProperties(BindingFlags.Public | BindingFlags.Instance))
         {
