@@ -1,0 +1,32 @@
+#root {
+  @apply w-full;
+}
+
+a {
+  @apply decoration-0;
+  color: var(--text-color);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  @apply mx-0 my-1 p-0;
+}
+
+h1 {
+  @apply text-3xl;
+}
+
+h2 {
+  @apply text-2xl;
+}
+
+h3 {
+  @apply text-xl;
+}
+
+h4 {
+  @apply text-lg;
+}
+
+.lucide {
+  @apply size-4;
+}

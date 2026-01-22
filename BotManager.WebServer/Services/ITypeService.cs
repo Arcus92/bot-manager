@@ -7,5 +7,5 @@ public interface ITypeService
     /// <summary>
     /// Gets all registered types.
     /// </summary>
-    IEnumerable<TypeInfo> Types { get; }
+    IEnumerable<TypeInfo> TypeDefinitions();
 }

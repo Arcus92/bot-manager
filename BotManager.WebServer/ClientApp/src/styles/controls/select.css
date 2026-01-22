@@ -1,0 +1,8 @@
+.select-root {
+  @apply px-4 py-2 outline-none box-border min-w-6;
+
+  background-color: var(--background-color-dark);
+  border: solid 1px var(--background-color-light);
+  box-shadow: 0 0.5em 1em var(--shadow);
+  border-radius: var(--radius);
+}

@@ -23,7 +23,7 @@ foreach (var configPath in args)
     context.Logger.Error(tag, $"Reading and executing '{configPath}'...");
     context.RootPath = Path.GetDirectoryName(configPath);
     
-    var config = IExpression.Deserialize(configPath);
+    var config = await IExpression.DeserializeAsync(configPath);
 
     // Run
     await context.ExecuteAsync(config);

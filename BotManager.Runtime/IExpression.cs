@@ -110,6 +110,17 @@ public interface IExpression
     }
     
     /// <summary>
+    /// Deserialize the given json file to an <see cref="IExpression"/>.
+    /// </summary>
+    /// <param name="fileName">The path to the json file.</param>
+    /// <returns></returns>
+    public static async Task<IExpression?> DeserializeAsync(string fileName)
+    {
+        await using var stream = new FileStream(fileName, FileMode.Open, FileAccess.Read);
+        return await DeserializeAsync(stream);
+    }
+    
+    /// <summary>
     /// Deserialize the given json stream to an <see cref="IExpression"/>.
     /// </summary>
     /// <param name="stream">The input json stream.</param>
@@ -120,6 +131,16 @@ public interface IExpression
     }
     
     /// <summary>
+    /// Deserialize the given json stream to an <see cref="IExpression"/>.
+    /// </summary>
+    /// <param name="stream">The input json stream.</param>
+    /// <returns></returns>
+    public static async Task<IExpression?> DeserializeAsync(Stream stream)
+    {
+        return await JsonSerializer.DeserializeAsync<IExpression>(stream, SerializerOptions);
+    }
+    
+    /// <summary>
     /// Serializes an <see cref="IExpression"/> to a json stream.
     /// </summary>
     /// <param name="stream">The output json stream.</param>
@@ -127,6 +148,16 @@ public interface IExpression
     public static void Serialize(Stream stream, IExpression expression)
     {
         JsonSerializer.Serialize(stream, expression, SerializerOptions);
+    }
+    
+    /// <summary>
+    /// Serializes an <see cref="IExpression"/> to a json stream.
+    /// </summary>
+    /// <param name="stream">The output json stream.</param>
+    /// <param name="expression">The expression to serialize.</param>
+    public static async Task SerializeAsync(Stream stream, IExpression expression)
+    {
+        await JsonSerializer.SerializeAsync(stream, expression, SerializerOptions);
     }
     
     #endregion Deserialize

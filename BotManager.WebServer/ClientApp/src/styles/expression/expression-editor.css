@@ -1,0 +1,33 @@
+.expression-root {
+  .expression-header {
+    @apply flex flex-row gap-2 my-1 items-center;
+
+    .expression-expand-icon {
+      transition: transform 0.2s ease-in-out;
+    }
+    
+    .expression-title {
+      @apply leading-tight grow;
+    }
+  }
+
+  &[data-expanded="true"] > .expression-header > .expression-expand-icon {
+    transform: rotate(90deg);
+  }
+
+  .expression-content {
+    @apply grow flex flex-row;
+
+    > .input-root, > .select-root {
+      @apply grow;
+    }
+  }
+  
+  .expression-children {
+    @apply ml-6 hidden;
+  }
+
+  &[data-expanded="true"] > .expression-children {
+    @apply block;
+  }
+}

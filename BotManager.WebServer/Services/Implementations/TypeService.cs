@@ -16,6 +16,12 @@ public class TypeService : ITypeService
         RegisterFromExpressions();
     }
     
+    /// <inheritdoc />
+    public IEnumerable<TypeInfo> TypeDefinitions()
+    {
+        return _typeMap.Values;
+    }
+    
     #region Documentation
 
     /// <summary>
@@ -69,9 +75,6 @@ public class TypeService : ITypeService
     /// The type register map.
     /// </summary>
     private readonly Dictionary<Type, TypeInfo> _typeMap = new();
-
-    /// <inheritdoc />
-    public IEnumerable<TypeInfo> Types => _typeMap.Values;
     
     /// <summary>
     /// Registers the given type.
@@ -215,11 +218,11 @@ public class TypeService : ITypeService
     /// </summary>
     /// <param name="type">The type.</param>
     /// <returns></returns>
-    private TypePropertyInfo[] GetPropertiesFromType(Type type)
+    private TypePropertyInfo[] GetPropertiesFromType([DynamicallyAccessedMembers(DynamicallyAccessedMemberTypes.PublicProperties)] Type type)
     {
         // Lists don't have any properties.
         if (type.IsAssignableTo(typeof(IList)))
-            return Array.Empty<TypePropertyInfo>();
+            return [];
         
         // Collects all properties with the expression property attribute
         var list = new List<TypePropertyInfo>();

@@ -1,0 +1,3 @@
+.pagination-root {
+    @apply w-full flex flex-row items-stretch justify-center gap-2 text-sm overflow-x-scroll;
+}

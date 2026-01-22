@@ -52,15 +52,15 @@ public class TypeInfo
     /// <summary>
     /// Gets and sets the list of parent types.
     /// </summary>
-    public string[] ParentTypeNames { get; set; } = Array.Empty<string>();
+    public string[] ParentTypeNames { get; set; } = [];
 
     /// <summary>
     /// Gets all available input properties of this expression. 
     /// </summary>
-    public TypePropertyInfo[] Properties { get; set; } = Array.Empty<TypePropertyInfo>();
+    public TypePropertyInfo[] Properties { get; set; } = [];
 
     /// <summary>
     /// Gets all values for an enum type.
     /// </summary>
-    public string[] Values { get; set; } = Array.Empty<string>();
+    public string[] Values { get; set; } = [];
 }
