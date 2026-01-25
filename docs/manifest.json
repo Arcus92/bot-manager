@@ -392,7 +392,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute",
-      "Summary": "<p sourcefile=\"api/BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.yml\" sourcestartlinenumber=\"1\">Defines the return types of an expression.</p>\n"
+      "Summary": "<p sourcefile=\"api/BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.yml\" sourcestartlinenumber=\"1\">Defines the return type of the expression.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -406,7 +406,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.Runtime.Attributes.ExpressionTypeAttribute",
-      "Summary": "<p sourcefile=\"api/BotManager.Runtime.Attributes.ExpressionTypeAttribute.yml\" sourcestartlinenumber=\"1\">Defines the return types of an <xref href=\"BotManager.Runtime.IExpression\" data-throw-if-not-resolved=\"false\"></xref> property.</p>\n"
+      "Summary": "<p sourcefile=\"api/BotManager.Runtime.Attributes.ExpressionTypeAttribute.yml\" sourcestartlinenumber=\"1\">Defines the return type of the <xref href=\"BotManager.Runtime.IExpression\" data-throw-if-not-resolved=\"false\"></xref> property.</p>\n"
     },
     {
       "type": "ManagedReference",

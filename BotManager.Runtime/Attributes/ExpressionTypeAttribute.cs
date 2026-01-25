@@ -1,22 +1,22 @@
 namespace BotManager.Runtime.Attributes;
 
 /// <summary>
-/// Defines the return types of an <see cref="IExpression"/> property.
+/// Defines the return type of the <see cref="IExpression"/> property.
 /// </summary>
 [AttributeUsage(AttributeTargets.Property)]
 public class ExpressionTypeAttribute : Attribute
 {
     /// <summary>
-    /// Gets the list of possible returns type for the expression property.
+    /// Gets the possible return type for the expression property.
     /// </summary>
-    public Type[] Types { get; }
+    public Type Type { get; }
 
     /// <summary>
     /// Creates the return type attribute.
     /// </summary>
-    /// <param name="types">The list of possible return types.</param>
-    public ExpressionTypeAttribute(params Type[] types)
+    /// <param name="type">The possible return type.</param>
+    public ExpressionTypeAttribute(Type type)
     {
-        Types = types;
+        Type = type;
     }
 }

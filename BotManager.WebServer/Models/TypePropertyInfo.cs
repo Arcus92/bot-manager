@@ -26,9 +26,9 @@ public class TypePropertyInfo
     public string? TypeName { get; set; }
     
     /// <summary>
-    /// Gets and sets the list if possible return types if <see cref="TypeName"/> is an <see cref="IExpression"/>.
+    /// Gets and sets the possible return type if <see cref="TypeName"/> is an <see cref="IExpression"/>.
     /// </summary>
-    public string[]? ExpressionValueTypeNames { get; set; }
+    public string? ExpressionValueTypeName { get; set; }
     
     /// <summary>
     /// Gets the documentation for this property.

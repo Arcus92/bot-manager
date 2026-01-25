@@ -6,7 +6,7 @@
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
       <meta name="title" content="Class ExpressionReturnTypeAttribute ">
       
-      <meta name="description" content="Defines the return types of an expression.">
+      <meta name="description" content="Defines the return type of the expression.">
       <link rel="icon" href="../favicon.ico">
       <link rel="stylesheet" href="../public/docfx.min.css">
       <link rel="stylesheet" href="../public/main.css">
@@ -85,7 +85,7 @@
 
 
   <h1 id="BotManager_Runtime_Attributes_ExpressionReturnTypeAttribute" data-uid="BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute" class="text-break">
-Class ExpressionReturnTypeAttribute  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/664bb59138e8f1b4688f34dae7ae8114aaa24d94/BotManager.Runtime/Attributes/ExpressionReturnTypeAttribute.cs"><i class="bi bi-code-slash"></i></a>
+Class ExpressionReturnTypeAttribute  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/00cc7e972c9135ba4dad847612e73152104fb700/BotManager.Runtime/Attributes/ExpressionReturnTypeAttribute.cs"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -93,7 +93,7 @@ Class ExpressionReturnTypeAttribute  <a class="header-action link-secondary" tit
   <dl><dt>Assembly</dt><dd>BotManager.Runtime.dll</dd></dl>
   </div>
 
-  <div class="markdown summary"><p>Defines the return types of an expression.</p>
+  <div class="markdown summary"><p>Defines the return type of the expression.</p>
 </div>
   <div class="markdown conceptual"></div>
 
@@ -258,9 +258,9 @@ public class ExpressionReturnTypeAttribute : Attribute</code></pre>
 
   <a id="BotManager_Runtime_Attributes_ExpressionReturnTypeAttribute__ctor_" data-uid="BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.#ctor*"></a>
 
-  <h3 id="BotManager_Runtime_Attributes_ExpressionReturnTypeAttribute__ctor_System_Type___" data-uid="BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.#ctor(System.Type[])">
-  ExpressionReturnTypeAttribute(params Type[])
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/664bb59138e8f1b4688f34dae7ae8114aaa24d94/BotManager.Runtime/Attributes/ExpressionReturnTypeAttribute.cs"><i class="bi bi-code-slash"></i></a>
+  <h3 id="BotManager_Runtime_Attributes_ExpressionReturnTypeAttribute__ctor_System_Type_" data-uid="BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.#ctor(System.Type)">
+  ExpressionReturnTypeAttribute(Type)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/00cc7e972c9135ba4dad847612e73152104fb700/BotManager.Runtime/Attributes/ExpressionReturnTypeAttribute.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Creates the return type attribute.</p>
@@ -268,13 +268,13 @@ public class ExpressionReturnTypeAttribute : Attribute</code></pre>
   <div class="markdown level1 conceptual"></div>
 
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public ExpressionReturnTypeAttribute(params Type[] types)</code></pre>
+    <pre><code class="lang-csharp hljs">public ExpressionReturnTypeAttribute(Type type)</code></pre>
   </div>
 
   <h4 class="section">Parameters</h4>
   <dl class="parameters">
-    <dt><code>types</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.type">Type</a>[]</dt>
-    <dd><p>The list of possible return types.</p>
+    <dt><code>type</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.type">Type</a></dt>
+    <dd><p>The possible return type.</p>
 </dd>
   </dl>
 
@@ -293,19 +293,19 @@ public class ExpressionReturnTypeAttribute : Attribute</code></pre>
 </h2>
 
 
-  <a id="BotManager_Runtime_Attributes_ExpressionReturnTypeAttribute_Types_" data-uid="BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.Types*"></a>
+  <a id="BotManager_Runtime_Attributes_ExpressionReturnTypeAttribute_Type_" data-uid="BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.Type*"></a>
 
-  <h3 id="BotManager_Runtime_Attributes_ExpressionReturnTypeAttribute_Types" data-uid="BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.Types">
-  Types
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/664bb59138e8f1b4688f34dae7ae8114aaa24d94/BotManager.Runtime/Attributes/ExpressionReturnTypeAttribute.cs"><i class="bi bi-code-slash"></i></a>
+  <h3 id="BotManager_Runtime_Attributes_ExpressionReturnTypeAttribute_Type" data-uid="BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.Type">
+  Type
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/00cc7e972c9135ba4dad847612e73152104fb700/BotManager.Runtime/Attributes/ExpressionReturnTypeAttribute.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
-  <div class="markdown level1 summary"><p>Gets the list of possible returns type for the expression.</p>
+  <div class="markdown level1 summary"><p>Gets the possible return type for the expression.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public Type[] Types { get; }</code></pre>
+    <pre><code class="lang-csharp hljs">public Type Type { get; }</code></pre>
   </div>
 
 
@@ -314,7 +314,7 @@ public class ExpressionReturnTypeAttribute : Attribute</code></pre>
 
   <h4 class="section">Property Value</h4>
   <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.type">Type</a>[]</dt>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.type">Type</a></dt>
     <dd></dd>
   </dl>
 
@@ -329,7 +329,7 @@ public class ExpressionReturnTypeAttribute : Attribute</code></pre>
 </article>
 
         <div class="contribution d-print-none">
-          <a href="https://github.com/Arcus92/bot-manager/blob/664bb59138e8f1b4688f34dae7ae8114aaa24d94/BotManager.Runtime/Attributes/ExpressionReturnTypeAttribute.cs" class="edit-link">Edit this page</a>
+          <a href="https://github.com/Arcus92/bot-manager/blob/00cc7e972c9135ba4dad847612e73152104fb700/BotManager.Runtime/Attributes/ExpressionReturnTypeAttribute.cs" class="edit-link">Edit this page</a>
         </div>
 
 

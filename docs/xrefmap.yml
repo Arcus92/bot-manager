@@ -1354,15 +1354,15 @@ references:
   commentId: T:BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute
   fullName: BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute
   nameWithType: ExpressionReturnTypeAttribute
-- uid: BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.#ctor(System.Type[])
-  name: ExpressionReturnTypeAttribute(params Type[])
-  href: api/BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.html#BotManager_Runtime_Attributes_ExpressionReturnTypeAttribute__ctor_System_Type___
-  commentId: M:BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.#ctor(System.Type[])
-  name.vb: New(ParamArray Type())
-  fullName: BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.ExpressionReturnTypeAttribute(params System.Type[])
-  fullName.vb: BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.New(ParamArray System.Type())
-  nameWithType: ExpressionReturnTypeAttribute.ExpressionReturnTypeAttribute(params Type[])
-  nameWithType.vb: ExpressionReturnTypeAttribute.New(ParamArray Type())
+- uid: BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.#ctor(System.Type)
+  name: ExpressionReturnTypeAttribute(Type)
+  href: api/BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.html#BotManager_Runtime_Attributes_ExpressionReturnTypeAttribute__ctor_System_Type_
+  commentId: M:BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.#ctor(System.Type)
+  name.vb: New(Type)
+  fullName: BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.ExpressionReturnTypeAttribute(System.Type)
+  fullName.vb: BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.New(System.Type)
+  nameWithType: ExpressionReturnTypeAttribute.ExpressionReturnTypeAttribute(Type)
+  nameWithType.vb: ExpressionReturnTypeAttribute.New(Type)
 - uid: BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.#ctor*
   name: ExpressionReturnTypeAttribute
   href: api/BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.html#BotManager_Runtime_Attributes_ExpressionReturnTypeAttribute__ctor_
@@ -1372,33 +1372,33 @@ references:
   fullName.vb: BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.New
   nameWithType: ExpressionReturnTypeAttribute.ExpressionReturnTypeAttribute
   nameWithType.vb: ExpressionReturnTypeAttribute.New
-- uid: BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.Types
-  name: Types
-  href: api/BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.html#BotManager_Runtime_Attributes_ExpressionReturnTypeAttribute_Types
-  commentId: P:BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.Types
-  fullName: BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.Types
-  nameWithType: ExpressionReturnTypeAttribute.Types
-- uid: BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.Types*
-  name: Types
-  href: api/BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.html#BotManager_Runtime_Attributes_ExpressionReturnTypeAttribute_Types_
-  commentId: Overload:BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.Types
-  fullName: BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.Types
-  nameWithType: ExpressionReturnTypeAttribute.Types
+- uid: BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.Type
+  name: Type
+  href: api/BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.html#BotManager_Runtime_Attributes_ExpressionReturnTypeAttribute_Type
+  commentId: P:BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.Type
+  fullName: BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.Type
+  nameWithType: ExpressionReturnTypeAttribute.Type
+- uid: BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.Type*
+  name: Type
+  href: api/BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.html#BotManager_Runtime_Attributes_ExpressionReturnTypeAttribute_Type_
+  commentId: Overload:BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.Type
+  fullName: BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.Type
+  nameWithType: ExpressionReturnTypeAttribute.Type
 - uid: BotManager.Runtime.Attributes.ExpressionTypeAttribute
   name: ExpressionTypeAttribute
   href: api/BotManager.Runtime.Attributes.ExpressionTypeAttribute.html
   commentId: T:BotManager.Runtime.Attributes.ExpressionTypeAttribute
   fullName: BotManager.Runtime.Attributes.ExpressionTypeAttribute
   nameWithType: ExpressionTypeAttribute
-- uid: BotManager.Runtime.Attributes.ExpressionTypeAttribute.#ctor(System.Type[])
-  name: ExpressionTypeAttribute(params Type[])
-  href: api/BotManager.Runtime.Attributes.ExpressionTypeAttribute.html#BotManager_Runtime_Attributes_ExpressionTypeAttribute__ctor_System_Type___
-  commentId: M:BotManager.Runtime.Attributes.ExpressionTypeAttribute.#ctor(System.Type[])
-  name.vb: New(ParamArray Type())
-  fullName: BotManager.Runtime.Attributes.ExpressionTypeAttribute.ExpressionTypeAttribute(params System.Type[])
-  fullName.vb: BotManager.Runtime.Attributes.ExpressionTypeAttribute.New(ParamArray System.Type())
-  nameWithType: ExpressionTypeAttribute.ExpressionTypeAttribute(params Type[])
-  nameWithType.vb: ExpressionTypeAttribute.New(ParamArray Type())
+- uid: BotManager.Runtime.Attributes.ExpressionTypeAttribute.#ctor(System.Type)
+  name: ExpressionTypeAttribute(Type)
+  href: api/BotManager.Runtime.Attributes.ExpressionTypeAttribute.html#BotManager_Runtime_Attributes_ExpressionTypeAttribute__ctor_System_Type_
+  commentId: M:BotManager.Runtime.Attributes.ExpressionTypeAttribute.#ctor(System.Type)
+  name.vb: New(Type)
+  fullName: BotManager.Runtime.Attributes.ExpressionTypeAttribute.ExpressionTypeAttribute(System.Type)
+  fullName.vb: BotManager.Runtime.Attributes.ExpressionTypeAttribute.New(System.Type)
+  nameWithType: ExpressionTypeAttribute.ExpressionTypeAttribute(Type)
+  nameWithType.vb: ExpressionTypeAttribute.New(Type)
 - uid: BotManager.Runtime.Attributes.ExpressionTypeAttribute.#ctor*
   name: ExpressionTypeAttribute
   href: api/BotManager.Runtime.Attributes.ExpressionTypeAttribute.html#BotManager_Runtime_Attributes_ExpressionTypeAttribute__ctor_
@@ -1408,18 +1408,18 @@ references:
   fullName.vb: BotManager.Runtime.Attributes.ExpressionTypeAttribute.New
   nameWithType: ExpressionTypeAttribute.ExpressionTypeAttribute
   nameWithType.vb: ExpressionTypeAttribute.New
-- uid: BotManager.Runtime.Attributes.ExpressionTypeAttribute.Types
-  name: Types
-  href: api/BotManager.Runtime.Attributes.ExpressionTypeAttribute.html#BotManager_Runtime_Attributes_ExpressionTypeAttribute_Types
-  commentId: P:BotManager.Runtime.Attributes.ExpressionTypeAttribute.Types
-  fullName: BotManager.Runtime.Attributes.ExpressionTypeAttribute.Types
-  nameWithType: ExpressionTypeAttribute.Types
-- uid: BotManager.Runtime.Attributes.ExpressionTypeAttribute.Types*
-  name: Types
-  href: api/BotManager.Runtime.Attributes.ExpressionTypeAttribute.html#BotManager_Runtime_Attributes_ExpressionTypeAttribute_Types_
-  commentId: Overload:BotManager.Runtime.Attributes.ExpressionTypeAttribute.Types
-  fullName: BotManager.Runtime.Attributes.ExpressionTypeAttribute.Types
-  nameWithType: ExpressionTypeAttribute.Types
+- uid: BotManager.Runtime.Attributes.ExpressionTypeAttribute.Type
+  name: Type
+  href: api/BotManager.Runtime.Attributes.ExpressionTypeAttribute.html#BotManager_Runtime_Attributes_ExpressionTypeAttribute_Type
+  commentId: P:BotManager.Runtime.Attributes.ExpressionTypeAttribute.Type
+  fullName: BotManager.Runtime.Attributes.ExpressionTypeAttribute.Type
+  nameWithType: ExpressionTypeAttribute.Type
+- uid: BotManager.Runtime.Attributes.ExpressionTypeAttribute.Type*
+  name: Type
+  href: api/BotManager.Runtime.Attributes.ExpressionTypeAttribute.html#BotManager_Runtime_Attributes_ExpressionTypeAttribute_Type_
+  commentId: Overload:BotManager.Runtime.Attributes.ExpressionTypeAttribute.Type
+  fullName: BotManager.Runtime.Attributes.ExpressionTypeAttribute.Type
+  nameWithType: ExpressionTypeAttribute.Type
 - uid: BotManager.Runtime.Attributes.JsonRootPropertyAttribute
   name: JsonRootPropertyAttribute
   href: api/BotManager.Runtime.Attributes.JsonRootPropertyAttribute.html

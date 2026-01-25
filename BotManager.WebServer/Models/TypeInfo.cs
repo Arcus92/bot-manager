@@ -25,9 +25,9 @@ public class TypeInfo
     public string? ExpressionName { get; set; }
 
     /// <summary>
-    /// Gets and sets the list if possible return types of the expression.
+    /// Gets and sets the possible return type of the expression.
     /// </summary>
-    public string[]? ExpressionValueTypeNames { get; set; }
+    public string? ExpressionValueTypeName { get; set; }
     
     /// <summary>
     /// Gets if this type is abstract and can not be instantiated.

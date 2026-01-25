@@ -169,7 +169,7 @@ public class TypeService : ITypeService
             var returnTypes = type.GetCustomAttribute<ExpressionReturnTypeAttribute>();
             if (returnTypes is not null)
             {
-                result.ExpressionValueTypeNames = returnTypes.Types.Select(t => t.FullName!).ToArray();
+                result.ExpressionValueTypeName = returnTypes.Type.FullName;
             }
         }
 
@@ -209,7 +209,7 @@ public class TypeService : ITypeService
         var returnTypes = propertyInfo.GetCustomAttribute<ExpressionTypeAttribute>();
         if (returnTypes is not null)
         {
-            result.ExpressionValueTypeNames = returnTypes.Types.Select(t => t.FullName!).ToArray();
+            result.ExpressionValueTypeName = returnTypes.Type.FullName;
         }
         
         return result;

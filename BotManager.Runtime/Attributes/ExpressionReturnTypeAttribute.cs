@@ -1,22 +1,22 @@
 namespace BotManager.Runtime.Attributes;
 
 /// <summary>
-/// Defines the return types of an expression.
+/// Defines the return type of the expression.
 /// </summary>
 [AttributeUsage(AttributeTargets.Class)]
 public class ExpressionReturnTypeAttribute : Attribute
 {
     /// <summary>
-    /// Gets the list of possible returns type for the expression.
+    /// Gets the possible return type for the expression.
     /// </summary>
-    public Type[] Types { get; }
+    public Type Type { get; }
 
     /// <summary>
     /// Creates the return type attribute.
     /// </summary>
-    /// <param name="types">The list of possible return types.</param>
-    public ExpressionReturnTypeAttribute(params Type[] types)
+    /// <param name="type">The possible return type.</param>
+    public ExpressionReturnTypeAttribute(Type type)
     {
-        Types = types;
+        Type = type;
     }
 }
