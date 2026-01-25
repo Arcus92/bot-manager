@@ -1,5 +1,6 @@
 using System.Text.Json.Serialization;
 using BotManager.Runtime;
+using BotManager.Runtime.Attributes;
 using BotManager.Runtime.Converters;
 using Discord;
 
@@ -25,11 +26,13 @@ public sealed class DiscordActivity : IExpression
     /// <summary>
     /// Gets and sets the expression to resolve the activity name.
     /// </summary>
+    [ExpressionType(typeof(string))]
     public IExpression? Name { get; set; }
     
     /// <summary>
     /// Gets and sets the expression to resolve the stream url of that activity.
     /// </summary>
+    [ExpressionType(typeof(string))]
     public IExpression? StreamUrl { get; set; }
 
     /// <summary>

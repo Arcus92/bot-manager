@@ -25,7 +25,12 @@ public class TypeInfo
     public string? ExpressionName { get; set; }
 
     /// <summary>
-    /// Gets if this type is abstract an can not be instantiated.
+    /// Gets and sets the list if possible return types of the expression.
+    /// </summary>
+    public string[]? ExpressionValueTypeNames { get; set; }
+    
+    /// <summary>
+    /// Gets if this type is abstract and can not be instantiated.
     /// </summary>
     public bool IsAbstract { get; set; }
 
@@ -49,6 +54,11 @@ public class TypeInfo
     /// </summary>
     public bool IsEnum { get; set; }
 
+    /// <summary>
+    /// Gets if this is the native <c>null</c> expression type.
+    /// </summary>
+    public bool IsNull { get; set; }
+    
     /// <summary>
     /// Gets and sets the list of parent types.
     /// </summary>

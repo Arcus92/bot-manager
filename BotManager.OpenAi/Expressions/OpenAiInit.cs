@@ -1,5 +1,6 @@
 using System.Text.Json.Serialization;
 using BotManager.Runtime;
+using BotManager.Runtime.Attributes;
 using OpenAI.Chat;
 
 namespace BotManager.OpenAi.Expressions;
@@ -29,11 +30,13 @@ public sealed class OpenAiInit : IExpression
     /// <summary>
     /// Gets and sets the OpenAI api key.
     /// </summary>
+    [ExpressionType(typeof(string))]
     public IExpression? ApiKey { get; set; }
     
     /// <summary>
     /// Gets and sets the AI model name. If not defined, "gpt-4o" is used.
     /// </summary>
+    [ExpressionType(typeof(string))]
     public IExpression? Model { get; set; }
 
     #endregion Config

@@ -3,6 +3,7 @@ using System.Diagnostics.CodeAnalysis;
 using System.Reflection;
 using System.Text.Json.Serialization;
 using BotManager.Runtime;
+using BotManager.Runtime.Attributes;
 using BotManager.Runtime.Documentations;
 using BotManager.WebServer.Models;
 using TypeInfo = BotManager.WebServer.Models.TypeInfo;
@@ -139,11 +140,13 @@ public class TypeService : ITypeService
         if (type.IsAssignableTo(typeof(IList)))
             result.IsList = true;
 
+        
         // Checks if this is a native type.
-        if (type == typeof(string) ||
-            type == typeof(int) || type == typeof(uint) || type == typeof(long) || type == typeof(ulong) ||
-            type == typeof(bool))
+        if (IExpression.TryGetExpressionInfoByNativeType(type, out var nativeExpressionType))
+        {
             result.IsNative = true;
+            result.ExpressionName = $"${nativeExpressionType.Name}";
+        }
         
         // Handle the expression types
         var expressionType = typeof(IExpression);
@@ -155,6 +158,19 @@ public class TypeService : ITypeService
             if (expressionTypeName is null) throw new ArgumentException("IExpression FullName is null!");
             result.ParentTypeNames = [expressionTypeName];
             result.ExpressionName = $"${type.Name}";
+
+            // Checks if this is the native null type
+            if (type.GetCustomAttribute<ExpressionNativeNullAttribute>() is not null)
+            {
+                result.IsNull = true;              
+            }
+
+            // Adds the return type information
+            var returnTypes = type.GetCustomAttribute<ExpressionReturnTypeAttribute>();
+            if (returnTypes is not null)
+            {
+                result.ExpressionValueTypeNames = returnTypes.Types.Select(t => t.FullName!).ToArray();
+            }
         }
 
         // Handle enums
@@ -189,6 +205,13 @@ public class TypeService : ITypeService
         // Checks if this is a root property.
         result.IsRootProperty = propertyInfo.GetCustomAttribute<JsonRootPropertyAttribute>() is not null;
 
+        // Adds the return type information
+        var returnTypes = propertyInfo.GetCustomAttribute<ExpressionTypeAttribute>();
+        if (returnTypes is not null)
+        {
+            result.ExpressionValueTypeNames = returnTypes.Types.Select(t => t.FullName!).ToArray();
+        }
+        
         return result;
     }
 

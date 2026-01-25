@@ -1,6 +1,7 @@
 using System.Text.Json.Serialization;
 using BotManager.OpenAi.Expressions;
 using BotManager.Runtime;
+using BotManager.Runtime.Attributes;
 using BotManager.Runtime.Converters;
 
 namespace BotManager.OpenAi.Models;
@@ -21,5 +22,6 @@ public sealed class OpenAiChatMessage
     /// <summary>
     /// Gets and sets the message text.
     /// </summary>
+    [ExpressionType(typeof(string))]
     public IExpression? Text { get; set; }
 }

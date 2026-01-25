@@ -1,6 +1,6 @@
 using System.Text.Json.Serialization;
 
-namespace BotManager.Runtime;
+namespace BotManager.Runtime.Attributes;
 
 /// <summary>
 /// Add this attribute to a property in your serializable class, if the property is it's only property .

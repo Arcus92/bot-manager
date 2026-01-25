@@ -1,3 +1,5 @@
+using BotManager.Runtime.Attributes;
+
 namespace BotManager.Runtime.Expressions;
 
 /// <summary>
@@ -36,6 +38,7 @@ public sealed class Cooldown : IExpression
     /// <summary>
     /// Gets and sets the number of milliseconds for the cooldown timer.
     /// </summary>
+    [ExpressionType(typeof(int))]
     public IExpression? Milliseconds { get; set; }
 
     /// <summary>

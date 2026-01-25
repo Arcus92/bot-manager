@@ -1,4 +1,5 @@
 using System.Text.Json.Serialization;
+using BotManager.Runtime.Attributes;
 using BotManager.Runtime.Converters;
 
 namespace BotManager.Runtime.Expressions;
@@ -21,6 +22,8 @@ namespace BotManager.Runtime.Expressions;
 /// </code>
 /// </example>
 /// </summary>
+[ExpressionReturnType(typeof(int))]
+[ExpressionNativeType(typeof(int))]
 [JsonConverter(typeof(Int32Converter))]
 [Serializable]
 public sealed class Int32 : IExpression

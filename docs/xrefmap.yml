@@ -1282,6 +1282,168 @@ references:
   commentId: N:BotManager.Runtime
   fullName: BotManager.Runtime
   nameWithType: BotManager.Runtime
+- uid: BotManager.Runtime.Attributes
+  name: BotManager.Runtime.Attributes
+  href: api/BotManager.Runtime.Attributes.html
+  commentId: N:BotManager.Runtime.Attributes
+  fullName: BotManager.Runtime.Attributes
+  nameWithType: BotManager.Runtime.Attributes
+- uid: BotManager.Runtime.Attributes.ExpressionNativeNullAttribute
+  name: ExpressionNativeNullAttribute
+  href: api/BotManager.Runtime.Attributes.ExpressionNativeNullAttribute.html
+  commentId: T:BotManager.Runtime.Attributes.ExpressionNativeNullAttribute
+  fullName: BotManager.Runtime.Attributes.ExpressionNativeNullAttribute
+  nameWithType: ExpressionNativeNullAttribute
+- uid: BotManager.Runtime.Attributes.ExpressionNativeNullAttribute.#ctor
+  name: ExpressionNativeNullAttribute()
+  href: api/BotManager.Runtime.Attributes.ExpressionNativeNullAttribute.html#BotManager_Runtime_Attributes_ExpressionNativeNullAttribute__ctor
+  commentId: M:BotManager.Runtime.Attributes.ExpressionNativeNullAttribute.#ctor
+  name.vb: New()
+  fullName: BotManager.Runtime.Attributes.ExpressionNativeNullAttribute.ExpressionNativeNullAttribute()
+  fullName.vb: BotManager.Runtime.Attributes.ExpressionNativeNullAttribute.New()
+  nameWithType: ExpressionNativeNullAttribute.ExpressionNativeNullAttribute()
+  nameWithType.vb: ExpressionNativeNullAttribute.New()
+- uid: BotManager.Runtime.Attributes.ExpressionNativeNullAttribute.#ctor*
+  name: ExpressionNativeNullAttribute
+  href: api/BotManager.Runtime.Attributes.ExpressionNativeNullAttribute.html#BotManager_Runtime_Attributes_ExpressionNativeNullAttribute__ctor_
+  commentId: Overload:BotManager.Runtime.Attributes.ExpressionNativeNullAttribute.#ctor
+  name.vb: New
+  fullName: BotManager.Runtime.Attributes.ExpressionNativeNullAttribute.ExpressionNativeNullAttribute
+  fullName.vb: BotManager.Runtime.Attributes.ExpressionNativeNullAttribute.New
+  nameWithType: ExpressionNativeNullAttribute.ExpressionNativeNullAttribute
+  nameWithType.vb: ExpressionNativeNullAttribute.New
+- uid: BotManager.Runtime.Attributes.ExpressionNativeTypeAttribute
+  name: ExpressionNativeTypeAttribute
+  href: api/BotManager.Runtime.Attributes.ExpressionNativeTypeAttribute.html
+  commentId: T:BotManager.Runtime.Attributes.ExpressionNativeTypeAttribute
+  fullName: BotManager.Runtime.Attributes.ExpressionNativeTypeAttribute
+  nameWithType: ExpressionNativeTypeAttribute
+- uid: BotManager.Runtime.Attributes.ExpressionNativeTypeAttribute.#ctor(System.Type)
+  name: ExpressionNativeTypeAttribute(Type)
+  href: api/BotManager.Runtime.Attributes.ExpressionNativeTypeAttribute.html#BotManager_Runtime_Attributes_ExpressionNativeTypeAttribute__ctor_System_Type_
+  commentId: M:BotManager.Runtime.Attributes.ExpressionNativeTypeAttribute.#ctor(System.Type)
+  name.vb: New(Type)
+  fullName: BotManager.Runtime.Attributes.ExpressionNativeTypeAttribute.ExpressionNativeTypeAttribute(System.Type)
+  fullName.vb: BotManager.Runtime.Attributes.ExpressionNativeTypeAttribute.New(System.Type)
+  nameWithType: ExpressionNativeTypeAttribute.ExpressionNativeTypeAttribute(Type)
+  nameWithType.vb: ExpressionNativeTypeAttribute.New(Type)
+- uid: BotManager.Runtime.Attributes.ExpressionNativeTypeAttribute.#ctor*
+  name: ExpressionNativeTypeAttribute
+  href: api/BotManager.Runtime.Attributes.ExpressionNativeTypeAttribute.html#BotManager_Runtime_Attributes_ExpressionNativeTypeAttribute__ctor_
+  commentId: Overload:BotManager.Runtime.Attributes.ExpressionNativeTypeAttribute.#ctor
+  name.vb: New
+  fullName: BotManager.Runtime.Attributes.ExpressionNativeTypeAttribute.ExpressionNativeTypeAttribute
+  fullName.vb: BotManager.Runtime.Attributes.ExpressionNativeTypeAttribute.New
+  nameWithType: ExpressionNativeTypeAttribute.ExpressionNativeTypeAttribute
+  nameWithType.vb: ExpressionNativeTypeAttribute.New
+- uid: BotManager.Runtime.Attributes.ExpressionNativeTypeAttribute.Type
+  name: Type
+  href: api/BotManager.Runtime.Attributes.ExpressionNativeTypeAttribute.html#BotManager_Runtime_Attributes_ExpressionNativeTypeAttribute_Type
+  commentId: P:BotManager.Runtime.Attributes.ExpressionNativeTypeAttribute.Type
+  fullName: BotManager.Runtime.Attributes.ExpressionNativeTypeAttribute.Type
+  nameWithType: ExpressionNativeTypeAttribute.Type
+- uid: BotManager.Runtime.Attributes.ExpressionNativeTypeAttribute.Type*
+  name: Type
+  href: api/BotManager.Runtime.Attributes.ExpressionNativeTypeAttribute.html#BotManager_Runtime_Attributes_ExpressionNativeTypeAttribute_Type_
+  commentId: Overload:BotManager.Runtime.Attributes.ExpressionNativeTypeAttribute.Type
+  fullName: BotManager.Runtime.Attributes.ExpressionNativeTypeAttribute.Type
+  nameWithType: ExpressionNativeTypeAttribute.Type
+- uid: BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute
+  name: ExpressionReturnTypeAttribute
+  href: api/BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.html
+  commentId: T:BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute
+  fullName: BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute
+  nameWithType: ExpressionReturnTypeAttribute
+- uid: BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.#ctor(System.Type[])
+  name: ExpressionReturnTypeAttribute(params Type[])
+  href: api/BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.html#BotManager_Runtime_Attributes_ExpressionReturnTypeAttribute__ctor_System_Type___
+  commentId: M:BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.#ctor(System.Type[])
+  name.vb: New(ParamArray Type())
+  fullName: BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.ExpressionReturnTypeAttribute(params System.Type[])
+  fullName.vb: BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.New(ParamArray System.Type())
+  nameWithType: ExpressionReturnTypeAttribute.ExpressionReturnTypeAttribute(params Type[])
+  nameWithType.vb: ExpressionReturnTypeAttribute.New(ParamArray Type())
+- uid: BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.#ctor*
+  name: ExpressionReturnTypeAttribute
+  href: api/BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.html#BotManager_Runtime_Attributes_ExpressionReturnTypeAttribute__ctor_
+  commentId: Overload:BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.#ctor
+  name.vb: New
+  fullName: BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.ExpressionReturnTypeAttribute
+  fullName.vb: BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.New
+  nameWithType: ExpressionReturnTypeAttribute.ExpressionReturnTypeAttribute
+  nameWithType.vb: ExpressionReturnTypeAttribute.New
+- uid: BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.Types
+  name: Types
+  href: api/BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.html#BotManager_Runtime_Attributes_ExpressionReturnTypeAttribute_Types
+  commentId: P:BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.Types
+  fullName: BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.Types
+  nameWithType: ExpressionReturnTypeAttribute.Types
+- uid: BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.Types*
+  name: Types
+  href: api/BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.html#BotManager_Runtime_Attributes_ExpressionReturnTypeAttribute_Types_
+  commentId: Overload:BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.Types
+  fullName: BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.Types
+  nameWithType: ExpressionReturnTypeAttribute.Types
+- uid: BotManager.Runtime.Attributes.ExpressionTypeAttribute
+  name: ExpressionTypeAttribute
+  href: api/BotManager.Runtime.Attributes.ExpressionTypeAttribute.html
+  commentId: T:BotManager.Runtime.Attributes.ExpressionTypeAttribute
+  fullName: BotManager.Runtime.Attributes.ExpressionTypeAttribute
+  nameWithType: ExpressionTypeAttribute
+- uid: BotManager.Runtime.Attributes.ExpressionTypeAttribute.#ctor(System.Type[])
+  name: ExpressionTypeAttribute(params Type[])
+  href: api/BotManager.Runtime.Attributes.ExpressionTypeAttribute.html#BotManager_Runtime_Attributes_ExpressionTypeAttribute__ctor_System_Type___
+  commentId: M:BotManager.Runtime.Attributes.ExpressionTypeAttribute.#ctor(System.Type[])
+  name.vb: New(ParamArray Type())
+  fullName: BotManager.Runtime.Attributes.ExpressionTypeAttribute.ExpressionTypeAttribute(params System.Type[])
+  fullName.vb: BotManager.Runtime.Attributes.ExpressionTypeAttribute.New(ParamArray System.Type())
+  nameWithType: ExpressionTypeAttribute.ExpressionTypeAttribute(params Type[])
+  nameWithType.vb: ExpressionTypeAttribute.New(ParamArray Type())
+- uid: BotManager.Runtime.Attributes.ExpressionTypeAttribute.#ctor*
+  name: ExpressionTypeAttribute
+  href: api/BotManager.Runtime.Attributes.ExpressionTypeAttribute.html#BotManager_Runtime_Attributes_ExpressionTypeAttribute__ctor_
+  commentId: Overload:BotManager.Runtime.Attributes.ExpressionTypeAttribute.#ctor
+  name.vb: New
+  fullName: BotManager.Runtime.Attributes.ExpressionTypeAttribute.ExpressionTypeAttribute
+  fullName.vb: BotManager.Runtime.Attributes.ExpressionTypeAttribute.New
+  nameWithType: ExpressionTypeAttribute.ExpressionTypeAttribute
+  nameWithType.vb: ExpressionTypeAttribute.New
+- uid: BotManager.Runtime.Attributes.ExpressionTypeAttribute.Types
+  name: Types
+  href: api/BotManager.Runtime.Attributes.ExpressionTypeAttribute.html#BotManager_Runtime_Attributes_ExpressionTypeAttribute_Types
+  commentId: P:BotManager.Runtime.Attributes.ExpressionTypeAttribute.Types
+  fullName: BotManager.Runtime.Attributes.ExpressionTypeAttribute.Types
+  nameWithType: ExpressionTypeAttribute.Types
+- uid: BotManager.Runtime.Attributes.ExpressionTypeAttribute.Types*
+  name: Types
+  href: api/BotManager.Runtime.Attributes.ExpressionTypeAttribute.html#BotManager_Runtime_Attributes_ExpressionTypeAttribute_Types_
+  commentId: Overload:BotManager.Runtime.Attributes.ExpressionTypeAttribute.Types
+  fullName: BotManager.Runtime.Attributes.ExpressionTypeAttribute.Types
+  nameWithType: ExpressionTypeAttribute.Types
+- uid: BotManager.Runtime.Attributes.JsonRootPropertyAttribute
+  name: JsonRootPropertyAttribute
+  href: api/BotManager.Runtime.Attributes.JsonRootPropertyAttribute.html
+  commentId: T:BotManager.Runtime.Attributes.JsonRootPropertyAttribute
+  fullName: BotManager.Runtime.Attributes.JsonRootPropertyAttribute
+  nameWithType: JsonRootPropertyAttribute
+- uid: BotManager.Runtime.Attributes.JsonRootPropertyAttribute.#ctor
+  name: JsonRootPropertyAttribute()
+  href: api/BotManager.Runtime.Attributes.JsonRootPropertyAttribute.html#BotManager_Runtime_Attributes_JsonRootPropertyAttribute__ctor
+  commentId: M:BotManager.Runtime.Attributes.JsonRootPropertyAttribute.#ctor
+  name.vb: New()
+  fullName: BotManager.Runtime.Attributes.JsonRootPropertyAttribute.JsonRootPropertyAttribute()
+  fullName.vb: BotManager.Runtime.Attributes.JsonRootPropertyAttribute.New()
+  nameWithType: JsonRootPropertyAttribute.JsonRootPropertyAttribute()
+  nameWithType.vb: JsonRootPropertyAttribute.New()
+- uid: BotManager.Runtime.Attributes.JsonRootPropertyAttribute.#ctor*
+  name: JsonRootPropertyAttribute
+  href: api/BotManager.Runtime.Attributes.JsonRootPropertyAttribute.html#BotManager_Runtime_Attributes_JsonRootPropertyAttribute__ctor_
+  commentId: Overload:BotManager.Runtime.Attributes.JsonRootPropertyAttribute.#ctor
+  name.vb: New
+  fullName: BotManager.Runtime.Attributes.JsonRootPropertyAttribute.JsonRootPropertyAttribute
+  fullName.vb: BotManager.Runtime.Attributes.JsonRootPropertyAttribute.New
+  nameWithType: JsonRootPropertyAttribute.JsonRootPropertyAttribute
+  nameWithType.vb: JsonRootPropertyAttribute.New
 - uid: BotManager.Runtime.Converters
   name: BotManager.Runtime.Converters
   href: api/BotManager.Runtime.Converters.html
@@ -2202,6 +2364,57 @@ references:
   commentId: Overload:BotManager.Runtime.Converters.NotConverter.To
   fullName: BotManager.Runtime.Converters.NotConverter.To
   nameWithType: NotConverter.To
+- uid: BotManager.Runtime.Converters.NullConverter
+  name: NullConverter
+  href: api/BotManager.Runtime.Converters.NullConverter.html
+  commentId: T:BotManager.Runtime.Converters.NullConverter
+  fullName: BotManager.Runtime.Converters.NullConverter
+  nameWithType: NullConverter
+- uid: BotManager.Runtime.Converters.NullConverter.#ctor
+  name: NullConverter()
+  href: api/BotManager.Runtime.Converters.NullConverter.html#BotManager_Runtime_Converters_NullConverter__ctor
+  commentId: M:BotManager.Runtime.Converters.NullConverter.#ctor
+  name.vb: New()
+  fullName: BotManager.Runtime.Converters.NullConverter.NullConverter()
+  fullName.vb: BotManager.Runtime.Converters.NullConverter.New()
+  nameWithType: NullConverter.NullConverter()
+  nameWithType.vb: NullConverter.New()
+- uid: BotManager.Runtime.Converters.NullConverter.#ctor*
+  name: NullConverter
+  href: api/BotManager.Runtime.Converters.NullConverter.html#BotManager_Runtime_Converters_NullConverter__ctor_
+  commentId: Overload:BotManager.Runtime.Converters.NullConverter.#ctor
+  name.vb: New
+  fullName: BotManager.Runtime.Converters.NullConverter.NullConverter
+  fullName.vb: BotManager.Runtime.Converters.NullConverter.New
+  nameWithType: NullConverter.NullConverter
+  nameWithType.vb: NullConverter.New
+- uid: BotManager.Runtime.Converters.NullConverter.Read(System.Text.Json.Utf8JsonReader@,System.Type,System.Text.Json.JsonSerializerOptions)
+  name: Read(ref Utf8JsonReader, Type, JsonSerializerOptions)
+  href: api/BotManager.Runtime.Converters.NullConverter.html#BotManager_Runtime_Converters_NullConverter_Read_System_Text_Json_Utf8JsonReader__System_Type_System_Text_Json_JsonSerializerOptions_
+  commentId: M:BotManager.Runtime.Converters.NullConverter.Read(System.Text.Json.Utf8JsonReader@,System.Type,System.Text.Json.JsonSerializerOptions)
+  name.vb: Read(Utf8JsonReader, Type, JsonSerializerOptions)
+  fullName: BotManager.Runtime.Converters.NullConverter.Read(ref System.Text.Json.Utf8JsonReader, System.Type, System.Text.Json.JsonSerializerOptions)
+  fullName.vb: BotManager.Runtime.Converters.NullConverter.Read(System.Text.Json.Utf8JsonReader, System.Type, System.Text.Json.JsonSerializerOptions)
+  nameWithType: NullConverter.Read(ref Utf8JsonReader, Type, JsonSerializerOptions)
+  nameWithType.vb: NullConverter.Read(Utf8JsonReader, Type, JsonSerializerOptions)
+- uid: BotManager.Runtime.Converters.NullConverter.Read*
+  name: Read
+  href: api/BotManager.Runtime.Converters.NullConverter.html#BotManager_Runtime_Converters_NullConverter_Read_
+  commentId: Overload:BotManager.Runtime.Converters.NullConverter.Read
+  fullName: BotManager.Runtime.Converters.NullConverter.Read
+  nameWithType: NullConverter.Read
+- uid: BotManager.Runtime.Converters.NullConverter.Write(System.Text.Json.Utf8JsonWriter,BotManager.Runtime.Expressions.Null,System.Text.Json.JsonSerializerOptions)
+  name: Write(Utf8JsonWriter, Null, JsonSerializerOptions)
+  href: api/BotManager.Runtime.Converters.NullConverter.html#BotManager_Runtime_Converters_NullConverter_Write_System_Text_Json_Utf8JsonWriter_BotManager_Runtime_Expressions_Null_System_Text_Json_JsonSerializerOptions_
+  commentId: M:BotManager.Runtime.Converters.NullConverter.Write(System.Text.Json.Utf8JsonWriter,BotManager.Runtime.Expressions.Null,System.Text.Json.JsonSerializerOptions)
+  fullName: BotManager.Runtime.Converters.NullConverter.Write(System.Text.Json.Utf8JsonWriter, BotManager.Runtime.Expressions.Null, System.Text.Json.JsonSerializerOptions)
+  nameWithType: NullConverter.Write(Utf8JsonWriter, Null, JsonSerializerOptions)
+- uid: BotManager.Runtime.Converters.NullConverter.Write*
+  name: Write
+  href: api/BotManager.Runtime.Converters.NullConverter.html#BotManager_Runtime_Converters_NullConverter_Write_
+  commentId: Overload:BotManager.Runtime.Converters.NullConverter.Write
+  fullName: BotManager.Runtime.Converters.NullConverter.Write
+  nameWithType: NullConverter.Write
 - uid: BotManager.Runtime.Converters.StringConverter
   name: StringConverter
   href: api/BotManager.Runtime.Converters.StringConverter.html
@@ -3952,6 +4165,45 @@ references:
   commentId: Overload:BotManager.Runtime.Expressions.Not.Expression
   fullName: BotManager.Runtime.Expressions.Not.Expression
   nameWithType: Not.Expression
+- uid: BotManager.Runtime.Expressions.Null
+  name: "Null"
+  href: api/BotManager.Runtime.Expressions.Null.html
+  commentId: T:BotManager.Runtime.Expressions.Null
+  fullName: BotManager.Runtime.Expressions.Null
+  nameWithType: "Null"
+- uid: BotManager.Runtime.Expressions.Null.#ctor
+  name: Null()
+  href: api/BotManager.Runtime.Expressions.Null.html#BotManager_Runtime_Expressions_Null__ctor
+  commentId: M:BotManager.Runtime.Expressions.Null.#ctor
+  name.vb: New()
+  fullName: BotManager.Runtime.Expressions.Null.Null()
+  fullName.vb: BotManager.Runtime.Expressions.Null.New()
+  nameWithType: Null.Null()
+  nameWithType.vb: Null.New()
+- uid: BotManager.Runtime.Expressions.Null.#ctor*
+  name: "Null"
+  href: api/BotManager.Runtime.Expressions.Null.html#BotManager_Runtime_Expressions_Null__ctor_
+  commentId: Overload:BotManager.Runtime.Expressions.Null.#ctor
+  name.vb: New
+  fullName: BotManager.Runtime.Expressions.Null.Null
+  fullName.vb: BotManager.Runtime.Expressions.Null.New
+  nameWithType: Null.Null
+  nameWithType.vb: Null.New
+- uid: BotManager.Runtime.Expressions.Null.ExecuteAsync(BotManager.Runtime.RuntimeContext,System.Type)
+  name: ExecuteAsync(RuntimeContext, Type?)
+  href: api/BotManager.Runtime.Expressions.Null.html#BotManager_Runtime_Expressions_Null_ExecuteAsync_BotManager_Runtime_RuntimeContext_System_Type_
+  commentId: M:BotManager.Runtime.Expressions.Null.ExecuteAsync(BotManager.Runtime.RuntimeContext,System.Type)
+  name.vb: ExecuteAsync(RuntimeContext, Type)
+  fullName: BotManager.Runtime.Expressions.Null.ExecuteAsync(BotManager.Runtime.RuntimeContext, System.Type?)
+  fullName.vb: BotManager.Runtime.Expressions.Null.ExecuteAsync(BotManager.Runtime.RuntimeContext, System.Type)
+  nameWithType: Null.ExecuteAsync(RuntimeContext, Type?)
+  nameWithType.vb: Null.ExecuteAsync(RuntimeContext, Type)
+- uid: BotManager.Runtime.Expressions.Null.ExecuteAsync*
+  name: ExecuteAsync
+  href: api/BotManager.Runtime.Expressions.Null.html#BotManager_Runtime_Expressions_Null_ExecuteAsync_
+  commentId: Overload:BotManager.Runtime.Expressions.Null.ExecuteAsync
+  fullName: BotManager.Runtime.Expressions.Null.ExecuteAsync
+  nameWithType: Null.ExecuteAsync
 - uid: BotManager.Runtime.Expressions.Or
   name: Or
   href: api/BotManager.Runtime.Expressions.Or.html
@@ -4333,6 +4585,27 @@ references:
   commentId: Overload:BotManager.Runtime.IExpression.Deserialize
   fullName: BotManager.Runtime.IExpression.Deserialize
   nameWithType: IExpression.Deserialize
+- uid: BotManager.Runtime.IExpression.DeserializeAsync(System.IO.Stream)
+  name: DeserializeAsync(Stream)
+  href: api/BotManager.Runtime.IExpression.html#BotManager_Runtime_IExpression_DeserializeAsync_System_IO_Stream_
+  commentId: M:BotManager.Runtime.IExpression.DeserializeAsync(System.IO.Stream)
+  fullName: BotManager.Runtime.IExpression.DeserializeAsync(System.IO.Stream)
+  nameWithType: IExpression.DeserializeAsync(Stream)
+- uid: BotManager.Runtime.IExpression.DeserializeAsync(System.String)
+  name: DeserializeAsync(string)
+  href: api/BotManager.Runtime.IExpression.html#BotManager_Runtime_IExpression_DeserializeAsync_System_String_
+  commentId: M:BotManager.Runtime.IExpression.DeserializeAsync(System.String)
+  name.vb: DeserializeAsync(String)
+  fullName: BotManager.Runtime.IExpression.DeserializeAsync(string)
+  fullName.vb: BotManager.Runtime.IExpression.DeserializeAsync(String)
+  nameWithType: IExpression.DeserializeAsync(string)
+  nameWithType.vb: IExpression.DeserializeAsync(String)
+- uid: BotManager.Runtime.IExpression.DeserializeAsync*
+  name: DeserializeAsync
+  href: api/BotManager.Runtime.IExpression.html#BotManager_Runtime_IExpression_DeserializeAsync_
+  commentId: Overload:BotManager.Runtime.IExpression.DeserializeAsync
+  fullName: BotManager.Runtime.IExpression.DeserializeAsync
+  nameWithType: IExpression.DeserializeAsync
 - uid: BotManager.Runtime.IExpression.ExecuteAsync(BotManager.Runtime.RuntimeContext,System.Type)
   name: ExecuteAsync(RuntimeContext, Type?)
   href: api/BotManager.Runtime.IExpression.html#BotManager_Runtime_IExpression_ExecuteAsync_BotManager_Runtime_RuntimeContext_System_Type_
@@ -4393,6 +4666,18 @@ references:
   commentId: Overload:BotManager.Runtime.IExpression.Serialize
   fullName: BotManager.Runtime.IExpression.Serialize
   nameWithType: IExpression.Serialize
+- uid: BotManager.Runtime.IExpression.SerializeAsync(System.IO.Stream,BotManager.Runtime.IExpression)
+  name: SerializeAsync(Stream, IExpression)
+  href: api/BotManager.Runtime.IExpression.html#BotManager_Runtime_IExpression_SerializeAsync_System_IO_Stream_BotManager_Runtime_IExpression_
+  commentId: M:BotManager.Runtime.IExpression.SerializeAsync(System.IO.Stream,BotManager.Runtime.IExpression)
+  fullName: BotManager.Runtime.IExpression.SerializeAsync(System.IO.Stream, BotManager.Runtime.IExpression)
+  nameWithType: IExpression.SerializeAsync(Stream, IExpression)
+- uid: BotManager.Runtime.IExpression.SerializeAsync*
+  name: SerializeAsync
+  href: api/BotManager.Runtime.IExpression.html#BotManager_Runtime_IExpression_SerializeAsync_
+  commentId: Overload:BotManager.Runtime.IExpression.SerializeAsync
+  fullName: BotManager.Runtime.IExpression.SerializeAsync
+  nameWithType: IExpression.SerializeAsync
 - uid: BotManager.Runtime.IExpression.SerializerOptions
   name: SerializerOptions
   href: api/BotManager.Runtime.IExpression.html#BotManager_Runtime_IExpression_SerializerOptions
@@ -4414,6 +4699,21 @@ references:
   commentId: Overload:BotManager.Runtime.IExpression.TryGetExpressionInfo
   fullName: BotManager.Runtime.IExpression.TryGetExpressionInfo
   nameWithType: IExpression.TryGetExpressionInfo
+- uid: BotManager.Runtime.IExpression.TryGetExpressionInfoByNativeType(System.Type,System.Type@)
+  name: TryGetExpressionInfoByNativeType(Type, out Type)
+  href: api/BotManager.Runtime.IExpression.html#BotManager_Runtime_IExpression_TryGetExpressionInfoByNativeType_System_Type_System_Type__
+  commentId: M:BotManager.Runtime.IExpression.TryGetExpressionInfoByNativeType(System.Type,System.Type@)
+  name.vb: TryGetExpressionInfoByNativeType(Type, Type)
+  fullName: BotManager.Runtime.IExpression.TryGetExpressionInfoByNativeType(System.Type, out System.Type)
+  fullName.vb: BotManager.Runtime.IExpression.TryGetExpressionInfoByNativeType(System.Type, System.Type)
+  nameWithType: IExpression.TryGetExpressionInfoByNativeType(Type, out Type)
+  nameWithType.vb: IExpression.TryGetExpressionInfoByNativeType(Type, Type)
+- uid: BotManager.Runtime.IExpression.TryGetExpressionInfoByNativeType*
+  name: TryGetExpressionInfoByNativeType
+  href: api/BotManager.Runtime.IExpression.html#BotManager_Runtime_IExpression_TryGetExpressionInfoByNativeType_
+  commentId: Overload:BotManager.Runtime.IExpression.TryGetExpressionInfoByNativeType
+  fullName: BotManager.Runtime.IExpression.TryGetExpressionInfoByNativeType
+  nameWithType: IExpression.TryGetExpressionInfoByNativeType
 - uid: BotManager.Runtime.IExpression.Types
   name: Types
   href: api/BotManager.Runtime.IExpression.html#BotManager_Runtime_IExpression_Types

@@ -1,4 +1,5 @@
 using BotManager.Runtime;
+using BotManager.Runtime.Attributes;
 using Discord;
 
 namespace BotManager.Discord.Expressions;
@@ -18,6 +19,7 @@ namespace BotManager.Discord.Expressions;
 /// </code>
 /// </example>
 /// </summary>
+[ExpressionReturnType(typeof(ulong))]
 [Serializable]
 public sealed class DiscordUserId : IExpression
 {

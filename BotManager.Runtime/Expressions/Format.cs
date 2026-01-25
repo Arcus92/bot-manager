@@ -1,3 +1,5 @@
+using BotManager.Runtime.Attributes;
+
 namespace BotManager.Runtime.Expressions;
 
 /// <summary>
@@ -14,6 +16,7 @@ namespace BotManager.Runtime.Expressions;
 /// </code>
 /// </example>
 /// </summary>
+[ExpressionReturnType(typeof(string))]
 [Serializable]
 public sealed class Format : IExpression
 {
@@ -47,6 +50,7 @@ public sealed class Format : IExpression
     /// <summary>
     /// Gets and sets the format text.
     /// </summary>
+    [ExpressionType(typeof(string))]
     public IExpression? Text { get; set; }
 
     /// <summary>

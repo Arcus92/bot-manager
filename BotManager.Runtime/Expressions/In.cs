@@ -1,3 +1,5 @@
+using BotManager.Runtime.Attributes;
+
 namespace BotManager.Runtime.Expressions;
 
 /// <summary>
@@ -18,6 +20,7 @@ namespace BotManager.Runtime.Expressions;
 /// </code>
 /// </example>
 /// </summary>
+[ExpressionReturnType(typeof(bool))]
 [Serializable]
 public sealed class In : IExpression
 {

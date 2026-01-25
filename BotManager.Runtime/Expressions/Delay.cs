@@ -1,4 +1,5 @@
 using System.ComponentModel;
+using BotManager.Runtime.Attributes;
 using BotManager.Runtime.Converters;
 
 namespace BotManager.Runtime.Expressions;
@@ -41,6 +42,7 @@ public sealed class Delay : IExpression
     /// Gets and sets the expression to resolve the number of milliseconds to wait.
     /// </summary>
     [JsonRootProperty]
+    [ExpressionType(typeof(int))]
     public IExpression? Milliseconds { get; set; }
 
     /// <inheritdoc />

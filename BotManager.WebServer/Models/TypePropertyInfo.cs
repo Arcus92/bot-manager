@@ -1,4 +1,5 @@
 using System.Text.Json.Serialization;
+using BotManager.Runtime;
 
 namespace BotManager.WebServer.Models;
 
@@ -23,6 +24,11 @@ public class TypePropertyInfo
     /// Gets the name of the expression parameter type.
     /// </summary>
     public string? TypeName { get; set; }
+    
+    /// <summary>
+    /// Gets and sets the list if possible return types if <see cref="TypeName"/> is an <see cref="IExpression"/>.
+    /// </summary>
+    public string[]? ExpressionValueTypeNames { get; set; }
     
     /// <summary>
     /// Gets the documentation for this property.

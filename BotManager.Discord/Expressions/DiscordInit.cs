@@ -1,6 +1,7 @@
 using System.Text.Json.Serialization;
 using BotManager.Discord.Models;
 using BotManager.Runtime;
+using BotManager.Runtime.Attributes;
 using BotManager.Runtime.Converters;
 using Discord;
 using Discord.WebSocket;
@@ -43,6 +44,7 @@ public sealed class DiscordInit : IExpression
     /// <summary>
     /// Gets and sets the Discord API key.
     /// </summary>
+    [ExpressionType(typeof(string))]
     public IExpression? Token { get; set; }
 
     /// <summary>

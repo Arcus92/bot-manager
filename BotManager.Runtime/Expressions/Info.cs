@@ -1,4 +1,5 @@
 using System.Text.Json.Serialization;
+using BotManager.Runtime.Attributes;
 using BotManager.Runtime.Converters;
 
 namespace BotManager.Runtime.Expressions;
@@ -41,6 +42,7 @@ public sealed class Info : IExpression
     /// Gets and sets the expression to resolve the message to log as information.
     /// </summary>
     [JsonRootProperty]
+    [ExpressionType(typeof(string))]
     public IExpression? Message { get; set; }
 
     /// <inheritdoc />

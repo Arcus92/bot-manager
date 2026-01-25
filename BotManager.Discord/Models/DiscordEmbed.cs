@@ -1,5 +1,6 @@
 using BotManager.Discord.Expressions;
 using BotManager.Runtime;
+using BotManager.Runtime.Attributes;
 using Discord;
 
 namespace BotManager.Discord.Models;
@@ -15,36 +16,43 @@ public sealed class DiscordEmbed
     /// <summary>
     /// Gets and sets the expression to resolve the title.
     /// </summary>
+    [ExpressionType(typeof(string))]
     public IExpression? Title { get; set; }
     
     /// <summary>
     /// Gets and sets the expression to resolve the description.
     /// </summary>
+    [ExpressionType(typeof(string))]
     public IExpression? Description { get; set; }
     
     /// <summary>
     /// Gets and sets the expression to resolve the target url.
     /// </summary>
+    [ExpressionType(typeof(string))]
     public IExpression? Url { get; set; }
     
     /// <summary>
     /// Gets and sets the expression to resolve the image url.
     /// </summary>
+    [ExpressionType(typeof(string))]
     public IExpression? ImageUrl { get; set; }
     
     /// <summary>
     /// Gets and sets the expression to resolve the thumbnail url.
     /// </summary>
+    [ExpressionType(typeof(string))]
     public IExpression? ThumbnailUrl { get; set; }
     
     /// <summary>
     /// Gets and sets the expression to resolve the author name.
     /// </summary>
+    [ExpressionType(typeof(string))]
     public IExpression? Author { get; set; }
     
     /// <summary>
     /// Gets and sets the expression to resolve the footer text.
     /// </summary>
+    [ExpressionType(typeof(string))]
     public IExpression? Footer { get; set; }
 
     /// <summary>

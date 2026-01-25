@@ -1,5 +1,6 @@
 using BotManager.OpenAi.Models;
 using BotManager.Runtime;
+using BotManager.Runtime.Attributes;
 using OpenAI.Chat;
 
 namespace BotManager.OpenAi.Expressions;
@@ -21,6 +22,7 @@ namespace BotManager.OpenAi.Expressions;
 /// </code>
 /// </example>
 /// </summary>
+[ExpressionReturnType(typeof(string))]
 [Serializable]
 public sealed class OpenAiChat : IExpression
 {

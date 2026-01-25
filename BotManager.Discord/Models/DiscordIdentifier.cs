@@ -1,6 +1,7 @@
 using System.Text.Json.Serialization;
 using BotManager.Discord.Converters;
 using BotManager.Runtime;
+using BotManager.Runtime.Attributes;
 using Discord;
 
 namespace BotManager.Discord.Models;

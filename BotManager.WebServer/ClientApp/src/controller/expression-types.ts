@@ -29,6 +29,17 @@ export class ExpressionTypes {
   }
 
   /**
+   * Returns the null type.
+   */
+  public getNullType(): TypeInfoDto | undefined {
+    for (let type of this.types) {
+      if (type.isNull) return type;
+    }
+
+    return undefined;
+  }
+
+  /**
    * Returns the type (if found) by the expression name - including the $.
    */
   public getTypeByExpressionName(
@@ -51,7 +62,7 @@ export class ExpressionTypes {
   ): TypeInfoDto | null | undefined {
     // Null
     if (object == null) {
-      return null;
+      return this.getNullType();
     }
 
     // String

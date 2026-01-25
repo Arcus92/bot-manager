@@ -354,6 +354,90 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/BotManager.Runtime.Attributes.ExpressionNativeNullAttribute.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BotManager.Runtime.Attributes.ExpressionNativeNullAttribute.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BotManager.Runtime.Attributes.ExpressionNativeNullAttribute",
+      "Summary": "<p sourcefile=\"api/BotManager.Runtime.Attributes.ExpressionNativeNullAttribute.yml\" sourcestartlinenumber=\"1\">Marks the <xref href=\"BotManager.Runtime.IExpression\" data-throw-if-not-resolved=\"false\"></xref> as native <code>null</code> value.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BotManager.Runtime.Attributes.ExpressionNativeTypeAttribute.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BotManager.Runtime.Attributes.ExpressionNativeTypeAttribute.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BotManager.Runtime.Attributes.ExpressionNativeTypeAttribute",
+      "Summary": "<p sourcefile=\"api/BotManager.Runtime.Attributes.ExpressionNativeTypeAttribute.yml\" sourcestartlinenumber=\"1\">Links an <xref href=\"BotManager.Runtime.IExpression\" data-throw-if-not-resolved=\"false\"></xref> with a native .NET type.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute",
+      "Summary": "<p sourcefile=\"api/BotManager.Runtime.Attributes.ExpressionReturnTypeAttribute.yml\" sourcestartlinenumber=\"1\">Defines the return types of an expression.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BotManager.Runtime.Attributes.ExpressionTypeAttribute.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BotManager.Runtime.Attributes.ExpressionTypeAttribute.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BotManager.Runtime.Attributes.ExpressionTypeAttribute",
+      "Summary": "<p sourcefile=\"api/BotManager.Runtime.Attributes.ExpressionTypeAttribute.yml\" sourcestartlinenumber=\"1\">Defines the return types of an <xref href=\"BotManager.Runtime.IExpression\" data-throw-if-not-resolved=\"false\"></xref> property.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BotManager.Runtime.Attributes.JsonRootPropertyAttribute.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BotManager.Runtime.Attributes.JsonRootPropertyAttribute.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BotManager.Runtime.Attributes.JsonRootPropertyAttribute",
+      "Summary": "<p sourcefile=\"api/BotManager.Runtime.Attributes.JsonRootPropertyAttribute.yml\" sourcestartlinenumber=\"1\">Add this attribute to a property in your serializable class, if the property is it's only property .\nIf this is present in a class, the json object with the property list is skipped and only the value of this\nproperty is returned.\nYou will still need a <xref href=\"System.Text.Json.Serialization.JsonConverter\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BotManager.Runtime.Attributes.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BotManager.Runtime.Attributes.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BotManager.Runtime.Attributes",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/BotManager.Runtime.Converters.AsyncConverter.yml",
       "output": {
         ".html": {
@@ -575,6 +659,20 @@
       "IsMRef": true,
       "Title": "BotManager.Runtime.Converters.NotConverter",
       "Summary": "<p sourcefile=\"api/BotManager.Runtime.Converters.NotConverter.yml\" sourcestartlinenumber=\"1\">The <xref href=\"System.Text.Json.Serialization.JsonConverter\" data-throw-if-not-resolved=\"false\"></xref> for <xref href=\"BotManager.Runtime.Expressions.Not\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BotManager.Runtime.Converters.NullConverter.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BotManager.Runtime.Converters.NullConverter.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BotManager.Runtime.Converters.NullConverter",
+      "Summary": "<p sourcefile=\"api/BotManager.Runtime.Converters.NullConverter.yml\" sourcestartlinenumber=\"1\">The <xref href=\"System.Text.Json.Serialization.JsonConverter\" data-throw-if-not-resolved=\"false\"></xref> for <xref href=\"BotManager.Runtime.Expressions.Null\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -995,6 +1093,20 @@
       "IsMRef": true,
       "Title": "BotManager.Runtime.Expressions.Not",
       "Summary": "<p>\nInverts the given boolean expression.\n</p>\n<p>\nReturn type is <xref href=\"System.Boolean\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<example>\nThis json example returns <code>false</code>:\n<pre><code class=\"lang-csharp\">{ \"$Not\": true }</code></pre>\nThis json example returns <code>true</code>:\n<pre><code class=\"lang-csharp\">{ \"$Not\": false }</code></pre>\n</example>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BotManager.Runtime.Expressions.Null.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BotManager.Runtime.Expressions.Null.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BotManager.Runtime.Expressions.Null",
+      "Summary": "<p>\nA static <code>null</code> value.\n</p>\n<p>\nReturn type is <xref href=\"System.Object\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<example>\nThis json example returns <code>null</code>:\n<pre><code class=\"lang-csharp\">null</code></pre>\n</example>\n"
     },
     {
       "type": "ManagedReference",

@@ -85,7 +85,7 @@
 
 
   <h1 id="BotManager_Discord_Expressions_DiscordInit" data-uid="BotManager.Discord.Expressions.DiscordInit" class="text-break">
-Class DiscordInit  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/a932c64358cb8c7fb18f212380a17856ea5b9c46/BotManager.Discord/Expressions/DiscordInit.cs"><i class="bi bi-code-slash"></i></a>
+Class DiscordInit  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/664bb59138e8f1b4688f34dae7ae8114aaa24d94/BotManager.Discord/Expressions/DiscordInit.cs"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -166,7 +166,7 @@ This json example initials OpenAI and returns <code>null</code>:
 
   <h3 id="BotManager_Discord_Expressions_DiscordInit__ctor" data-uid="BotManager.Discord.Expressions.DiscordInit.#ctor">
   DiscordInit()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/a932c64358cb8c7fb18f212380a17856ea5b9c46/BotManager.Discord/Expressions/DiscordInit.cs"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/664bb59138e8f1b4688f34dae7ae8114aaa24d94/BotManager.Discord/Expressions/DiscordInit.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -196,7 +196,7 @@ This json example initials OpenAI and returns <code>null</code>:
 
   <h3 id="BotManager_Discord_Expressions_DiscordInit_Client" data-uid="BotManager.Discord.Expressions.DiscordInit.Client">
   Client
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/a932c64358cb8c7fb18f212380a17856ea5b9c46/BotManager.Discord/Expressions/DiscordInit.cs"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/664bb59138e8f1b4688f34dae7ae8114aaa24d94/BotManager.Discord/Expressions/DiscordInit.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets the Discord client interface.</p>
@@ -229,7 +229,7 @@ public DiscordSocketClient Client { get; }</code></pre>
 
   <h3 id="BotManager_Discord_Expressions_DiscordInit_Commands" data-uid="BotManager.Discord.Expressions.DiscordInit.Commands">
   Commands
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/a932c64358cb8c7fb18f212380a17856ea5b9c46/BotManager.Discord/Expressions/DiscordInit.cs"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/664bb59138e8f1b4688f34dae7ae8114aaa24d94/BotManager.Discord/Expressions/DiscordInit.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets and sets the slash commands.</p>
@@ -262,7 +262,7 @@ public DiscordSlashCommand[]? Commands { get; set; }</code></pre>
 
   <h3 id="BotManager_Discord_Expressions_DiscordInit_Token" data-uid="BotManager.Discord.Expressions.DiscordInit.Token">
   Token
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/a932c64358cb8c7fb18f212380a17856ea5b9c46/BotManager.Discord/Expressions/DiscordInit.cs"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/664bb59138e8f1b4688f34dae7ae8114aaa24d94/BotManager.Discord/Expressions/DiscordInit.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets and sets the Discord API key.</p>
@@ -270,7 +270,8 @@ public DiscordSlashCommand[]? Commands { get; set; }</code></pre>
   <div class="markdown level1 conceptual"></div>
 
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public IExpression? Token { get; set; }</code></pre>
+    <pre><code class="lang-csharp hljs">[ExpressionType(new Type[] { typeof(string) })]
+public IExpression? Token { get; set; }</code></pre>
   </div>
 
 
@@ -294,7 +295,7 @@ public DiscordSlashCommand[]? Commands { get; set; }</code></pre>
 
   <h3 id="BotManager_Discord_Expressions_DiscordInit_TokenType" data-uid="BotManager.Discord.Expressions.DiscordInit.TokenType">
   TokenType
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/a932c64358cb8c7fb18f212380a17856ea5b9c46/BotManager.Discord/Expressions/DiscordInit.cs"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/664bb59138e8f1b4688f34dae7ae8114aaa24d94/BotManager.Discord/Expressions/DiscordInit.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets and sets the <a class="xref" href="BotManager.Discord.Expressions.DiscordInit.html#BotManager_Discord_Expressions_DiscordInit_Token">Token</a> type.</p>
@@ -327,7 +328,7 @@ public TokenType TokenType { get; set; }</code></pre>
 
   <h3 id="BotManager_Discord_Expressions_DiscordInit_UnregisterUnusedCommands" data-uid="BotManager.Discord.Expressions.DiscordInit.UnregisterUnusedCommands">
   UnregisterUnusedCommands
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/a932c64358cb8c7fb18f212380a17856ea5b9c46/BotManager.Discord/Expressions/DiscordInit.cs"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/664bb59138e8f1b4688f34dae7ae8114aaa24d94/BotManager.Discord/Expressions/DiscordInit.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets and sets if commands not listed in <a class="xref" href="BotManager.Discord.Expressions.DiscordInit.html#BotManager_Discord_Expressions_DiscordInit_Commands">Commands</a> should be unregistered.
@@ -364,7 +365,7 @@ This can be usefully if commands were renamed or removed.</p>
 
   <h3 id="BotManager_Discord_Expressions_DiscordInit_ExecuteAsync_BotManager_Runtime_RuntimeContext_System_Type_" data-uid="BotManager.Discord.Expressions.DiscordInit.ExecuteAsync(BotManager.Runtime.RuntimeContext,System.Type)">
   ExecuteAsync(RuntimeContext, Type?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/a932c64358cb8c7fb18f212380a17856ea5b9c46/BotManager.Discord/Expressions/DiscordInit.cs"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/664bb59138e8f1b4688f34dae7ae8114aaa24d94/BotManager.Discord/Expressions/DiscordInit.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Executes the expression in the given <a class="xref" href="BotManager.Runtime.RuntimeContext.html">RuntimeContext</a>.
@@ -408,7 +409,7 @@ return value.</p>
 
   <h3 id="BotManager_Discord_Expressions_DiscordInit_GetGuild_BotManager_Discord_Models_DiscordIdentifier_" data-uid="BotManager.Discord.Expressions.DiscordInit.GetGuild(BotManager.Discord.Models.DiscordIdentifier)">
   GetGuild(DiscordIdentifier)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/a932c64358cb8c7fb18f212380a17856ea5b9c46/BotManager.Discord/Expressions/DiscordInit.cs"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/664bb59138e8f1b4688f34dae7ae8114aaa24d94/BotManager.Discord/Expressions/DiscordInit.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Returns the guild by the given identifier</p>
@@ -445,7 +446,7 @@ return value.</p>
 
   <h3 id="BotManager_Discord_Expressions_DiscordInit_GetGuild_System_UInt64_" data-uid="BotManager.Discord.Expressions.DiscordInit.GetGuild(System.UInt64)">
   GetGuild(ulong)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/a932c64358cb8c7fb18f212380a17856ea5b9c46/BotManager.Discord/Expressions/DiscordInit.cs"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/664bb59138e8f1b4688f34dae7ae8114aaa24d94/BotManager.Discord/Expressions/DiscordInit.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Returns the guild by the given identifier</p>
@@ -482,7 +483,7 @@ return value.</p>
 </article>
 
         <div class="contribution d-print-none">
-          <a href="https://github.com/Arcus92/bot-manager/blob/a932c64358cb8c7fb18f212380a17856ea5b9c46/BotManager.Discord/Expressions/DiscordInit.cs" class="edit-link">Edit this page</a>
+          <a href="https://github.com/Arcus92/bot-manager/blob/664bb59138e8f1b4688f34dae7ae8114aaa24d94/BotManager.Discord/Expressions/DiscordInit.cs" class="edit-link">Edit this page</a>
         </div>
 
 

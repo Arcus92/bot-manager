@@ -1,5 +1,6 @@
 using BotManager.Discord.Models;
 using BotManager.Runtime;
+using BotManager.Runtime.Attributes;
 using Discord;
 
 namespace BotManager.Discord.Expressions;
@@ -24,6 +25,7 @@ public sealed class DiscordSend : IExpression
     /// <summary>
     /// Gets and sets the expression to resolve the message.
     /// </summary>
+    [ExpressionType(typeof(string))]
     public IExpression? Message { get; set; }
     
     /// <summary>

@@ -2,6 +2,7 @@ using System.Diagnostics.CodeAnalysis;
 using System.Reflection;
 using System.Text.Json;
 using System.Text.Json.Serialization;
+using BotManager.Runtime.Attributes;
 using BotManager.Runtime.Converters;
 
 namespace BotManager.Runtime;
@@ -36,6 +37,11 @@ public interface IExpression
     private static readonly Dictionary<string, Type> ExpressionMap = new();
 
     /// <summary>
+    /// The internal map to link a native .NET type to an expression type.
+    /// </summary>
+    private static readonly Dictionary<Type, Type> ExpressionNativeMap = new();
+
+    /// <summary>
     /// Returns a list of all registered expression types.
     /// </summary>
     /// <returns></returns>
@@ -57,6 +63,12 @@ public interface IExpression
     public static void RegisterExpression(Type type) 
     {
         ExpressionMap.Add(type.Name, type);
+
+        var nativeType = type.GetCustomAttribute<ExpressionNativeTypeAttribute>();
+        if (nativeType is not null)
+        {
+            ExpressionNativeMap.Add(nativeType.Type, type);
+        }
     }
     
     /// <summary>
@@ -76,7 +88,7 @@ public interface IExpression
     }
 
     /// <summary>
-    /// Tries to gets a registered schema by it's name.
+    /// Tries to get a registered schema by its name.
     /// </summary>
     /// <param name="typeName">The name of the type.</param>
     /// <param name="type">The returned type.</param>
@@ -84,6 +96,17 @@ public interface IExpression
     public static bool TryGetExpressionInfo(string typeName, [MaybeNullWhen(false)] out Type type)
     {
         return ExpressionMap.TryGetValue(typeName, out type);
+    }
+
+    /// <summary>
+    /// Tries to get a registered schema by its native .NET type.
+    /// </summary>
+    /// <param name="nativeType">The .NET type.</param>
+    /// <param name="type">The returned type.</param>
+    /// <returns>Returns <c>true</c> if a type was found.</returns>
+    public static bool TryGetExpressionInfoByNativeType(Type nativeType, [MaybeNullWhen(false)] out Type type)
+    {
+        return ExpressionNativeMap.TryGetValue(nativeType, out type);
     }
     
     #endregion Type map

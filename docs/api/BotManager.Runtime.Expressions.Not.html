@@ -85,7 +85,7 @@
 
 
   <h1 id="BotManager_Runtime_Expressions_Not" data-uid="BotManager.Runtime.Expressions.Not" class="text-break">
-Class Not  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/a932c64358cb8c7fb18f212380a17856ea5b9c46/BotManager.Runtime/Expressions/Not.cs"><i class="bi bi-code-slash"></i></a>
+Class Not  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/664bb59138e8f1b4688f34dae7ae8114aaa24d94/BotManager.Runtime/Expressions/Not.cs"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -109,7 +109,8 @@ This json example returns <code>true</code>:
   <div class="markdown conceptual"></div>
 
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">[JsonConverter(typeof(NotConverter))]
+    <pre><code class="lang-csharp hljs">[ExpressionReturnType(new Type[] { typeof(bool) })]
+[JsonConverter(typeof(NotConverter))]
 public sealed class Not : IExpression</code></pre>
   </div>
 
@@ -168,7 +169,7 @@ public sealed class Not : IExpression</code></pre>
 
   <h3 id="BotManager_Runtime_Expressions_Not__ctor" data-uid="BotManager.Runtime.Expressions.Not.#ctor">
   Not()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/a932c64358cb8c7fb18f212380a17856ea5b9c46/BotManager.Runtime/Expressions/Not.cs"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/664bb59138e8f1b4688f34dae7ae8114aaa24d94/BotManager.Runtime/Expressions/Not.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Empty constructor for serialization.</p>
@@ -195,7 +196,7 @@ public sealed class Not : IExpression</code></pre>
 
   <h3 id="BotManager_Runtime_Expressions_Not__ctor_BotManager_Runtime_IExpression_" data-uid="BotManager.Runtime.Expressions.Not.#ctor(BotManager.Runtime.IExpression)">
   Not(IExpression?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/a932c64358cb8c7fb18f212380a17856ea5b9c46/BotManager.Runtime/Expressions/Not.cs"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/664bb59138e8f1b4688f34dae7ae8114aaa24d94/BotManager.Runtime/Expressions/Not.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Creates an expression that inverts the given <code class="paramref">expression</code>.</p>
@@ -231,7 +232,7 @@ public sealed class Not : IExpression</code></pre>
 
   <h3 id="BotManager_Runtime_Expressions_Not_Expression" data-uid="BotManager.Runtime.Expressions.Not.Expression">
   Expression
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/a932c64358cb8c7fb18f212380a17856ea5b9c46/BotManager.Runtime/Expressions/Not.cs"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/664bb59138e8f1b4688f34dae7ae8114aaa24d94/BotManager.Runtime/Expressions/Not.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets and sets the expression</p>
@@ -268,7 +269,7 @@ public IExpression? Expression { get; set; }</code></pre>
 
   <h3 id="BotManager_Runtime_Expressions_Not_ExecuteAsync_BotManager_Runtime_RuntimeContext_System_Type_" data-uid="BotManager.Runtime.Expressions.Not.ExecuteAsync(BotManager.Runtime.RuntimeContext,System.Type)">
   ExecuteAsync(RuntimeContext, Type?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/a932c64358cb8c7fb18f212380a17856ea5b9c46/BotManager.Runtime/Expressions/Not.cs"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Arcus92/bot-manager/blob/664bb59138e8f1b4688f34dae7ae8114aaa24d94/BotManager.Runtime/Expressions/Not.cs"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Executes the expression in the given <a class="xref" href="BotManager.Runtime.RuntimeContext.html">RuntimeContext</a>.
@@ -312,7 +313,7 @@ return value.</p>
 </article>
 
         <div class="contribution d-print-none">
-          <a href="https://github.com/Arcus92/bot-manager/blob/a932c64358cb8c7fb18f212380a17856ea5b9c46/BotManager.Runtime/Expressions/Not.cs" class="edit-link">Edit this page</a>
+          <a href="https://github.com/Arcus92/bot-manager/blob/664bb59138e8f1b4688f34dae7ae8114aaa24d94/BotManager.Runtime/Expressions/Not.cs" class="edit-link">Edit this page</a>
         </div>
 
 
