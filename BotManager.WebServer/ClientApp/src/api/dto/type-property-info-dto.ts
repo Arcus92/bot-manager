@@ -1,7 +1,7 @@
 export interface TypePropertyInfoDto {
   name: string;
   typeName: string;
-  expressionValueTypeNames?: string[];
+  expressionValueTypeName?: string;
   documentationXml?: string;
   isRootProperty: boolean;
 }

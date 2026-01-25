@@ -1,4 +1,5 @@
 import type { TypeInfoDto } from "../api/dto/type-info-dto.ts";
+import type { TypePropertyInfoDto } from "../api/dto/type-property-info-dto.ts";
 
 /**
  * Describes the data class for a
@@ -9,8 +10,8 @@ export type ExpressionNode = {
   type?: TypeInfoDto;
   targetType?: TypeInfoDto;
   documentationXml?: string;
-  isProperty: boolean;
   isList: boolean;
+  property?: TypePropertyInfoDto;
   children?: ExpressionNode[];
   parent?: ExpressionNode;
 };

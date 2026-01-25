@@ -6,6 +6,7 @@ import { Select } from "../controls/select.tsx";
 import { Button } from "../controls/button.tsx";
 import { ChevronRight, Minus, Plus, Settings } from "lucide-react";
 import type { ExpressionTypes } from "../../controller/expression-types.ts";
+import type { TypeInfoDto } from "../../api/dto/type-info-dto.ts";
 
 type Props = {
   node: ExpressionNode;
@@ -132,10 +133,15 @@ export function ExpressionNodeEditor({ node, types, level }: Props) {
   const onChangeTypeClicked = () => {
     if (!types || !node.targetType) return;
 
-    // TODO: Select type
-    for (const type of types.getAssignableTypes(node.targetType)) {
-      console.log(type.typeName);
+    let assignableTypes: TypeInfoDto[];
+    if (node.property) {
+      assignableTypes = types.getAssignableTypesForProperty(node.property);
+    } else {
+      assignableTypes = types.getAssignableTypes(node.targetType);
     }
+
+    // TODO: Select type
+    console.log("assignableTypes", assignableTypes);
   };
 
   return (
@@ -158,7 +164,7 @@ export function ExpressionNodeEditor({ node, types, level }: Props) {
 
         <div className="expression-title">
           {node.name}
-          {node.isProperty && node.type?.expressionName && (
+          {node.property && node.type?.expressionName && (
             <span className="subtitle">({node.type?.expressionName})</span>
           )}
         </div>

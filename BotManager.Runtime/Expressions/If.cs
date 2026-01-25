@@ -1,3 +1,5 @@
+using BotManager.Runtime.Attributes;
+
 namespace BotManager.Runtime.Expressions;
 
 /// <summary>
@@ -25,6 +27,7 @@ public sealed class If : IExpression
     /// <summary>
     /// Gets and sets the condition to check.
     /// </summary>
+    [ExpressionType(typeof(bool))]
     public IExpression? Condition { get; set; }
     
     /// <summary>

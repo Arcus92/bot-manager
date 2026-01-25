@@ -142,6 +142,28 @@ export class ExpressionTypes {
   }
 
   /**
+   * Returns all possible types for the given property.
+   * @param propertyInfo The property.
+   */
+  public getAssignableTypesForProperty(
+    propertyInfo: TypePropertyInfoDto,
+  ): TypeInfoDto[] {
+    const propertyType = this.getTypeByTypeName(propertyInfo.typeName);
+    if (!propertyType) return [];
+
+    const assignableTypes = this.getAssignableTypes(propertyType);
+
+    if (!propertyInfo.expressionValueTypeName) return assignableTypes;
+    if (!this.isExpressionType(propertyType)) return assignableTypes;
+
+    // Only return the expressions with the matching value type
+    return assignableTypes.filter(
+      (type) =>
+        type.expressionValueTypeName === propertyInfo.expressionValueTypeName,
+    );
+  }
+
+  /**
    * Returns if the given type is an IExpression.
    */
   public isExpressionType(type: TypeInfoDto | null | undefined): boolean {
@@ -292,7 +314,7 @@ export class ExpressionTypes {
       type: type,
       targetType: targetType,
       documentationXml: type?.documentationXml,
-      isProperty: false,
+      property: undefined,
       isList: false,
     };
 
@@ -319,7 +341,7 @@ export class ExpressionTypes {
               propertyType?.typeName,
               node,
             );
-            propertyNode.isProperty = true;
+            propertyNode.property = property;
             propertyNode.name = property.name;
             propertyNode.documentationXml = property.documentationXml;
             node.children.push(propertyNode);
