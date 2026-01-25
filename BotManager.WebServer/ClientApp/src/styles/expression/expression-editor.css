@@ -1,22 +1,42 @@
+.expression-editor-root {
+  @apply mx-4;
+}
+
 .expression-root {
+  @apply outline;
+  outline-color: var(--background-color-light);
+  
+  &:first-child {
+    @apply rounded-tl-sm;
+  }
+  
   .expression-header {
     @apply flex flex-row gap-2 my-1 items-center;
 
+    .expression-expand-icon-area {
+      @apply w-8;
+    }
+    
     .expression-expand-icon {
+      @apply cursor-pointer flex items-center justify-center;
       transition: transform 0.2s ease-in-out;
     }
     
     .expression-title {
       @apply leading-tight grow;
+      
+      .subtitle {
+        @apply ml-2 italic text-sm opacity-50;
+      }
     }
   }
 
-  &[data-expanded="true"] > .expression-header > .expression-expand-icon {
+  &[data-expanded="true"] > .expression-header > .expression-expand-icon-area > .expression-expand-icon {
     transform: rotate(90deg);
   }
 
   .expression-content {
-    @apply grow flex flex-row;
+    @apply ml-8 p-2 grow flex flex-row;
 
     > .input-root, > .select-root {
       @apply grow;
@@ -24,10 +44,10 @@
   }
   
   .expression-children {
-    @apply ml-6 hidden;
+    @apply ml-8 hidden flex-col;
   }
 
   &[data-expanded="true"] > .expression-children {
-    @apply block;
+    @apply flex;
   }
 }

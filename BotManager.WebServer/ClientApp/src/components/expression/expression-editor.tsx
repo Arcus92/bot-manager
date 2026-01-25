@@ -18,8 +18,8 @@ export function ExpressionEditor({ expression, types }: Props) {
   const node = types.buildNode(expression, targetType?.typeName, undefined);
 
   return (
-    <div className="expression-root">
-      <ExpressionNodeEditor node={node} />
+    <div className="expression-editor-root">
+      <ExpressionNodeEditor node={node} types={types} level={0} />
     </div>
   );
 }

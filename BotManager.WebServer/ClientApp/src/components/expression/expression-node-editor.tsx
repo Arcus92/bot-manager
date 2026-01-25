@@ -5,12 +5,15 @@ import { Toggle } from "../controls/toggle.tsx";
 import { Select } from "../controls/select.tsx";
 import { Button } from "../controls/button.tsx";
 import { ChevronRight, Minus, Plus, Settings } from "lucide-react";
+import type { ExpressionTypes } from "../../controller/expression-types.ts";
 
 type Props = {
   node: ExpressionNode;
+  types: ExpressionTypes;
+  level: number;
 };
 
-export function ExpressionNodeEditor({ node }: Props) {
+export function ExpressionNodeEditor({ node, types, level }: Props) {
   /**
    * Gets and sets if the node's children are expanded.
    */
@@ -74,60 +77,137 @@ export function ExpressionNodeEditor({ node }: Props) {
     [node],
   );
 
+  const hasContent = useMemo(
+    () => isNull || isEnum || isInput || isCheckbox,
+    [isNull, isEnum, isInput, isCheckbox],
+  );
+
+  /**
+   * Returns the input type for the given node.
+   */
+  const inputType = useMemo(() => {
+    switch (node.type?.typeName) {
+      case "System.String":
+        return "text";
+      case "System.Int32":
+      case "System.UInt32":
+      case "System.Int64":
+      case "System.UInt64":
+        return "number";
+    }
+    return "text";
+  }, [node]);
+
+  /**
+   * Creates and adds a new node to the given list.
+   */
+  const onAddNodeClicked = () => {
+    if (!node.type) return;
+
+    const elementType = types.getListElementType(node.type);
+
+    // TODO: Select type
+
+    const instance = types.createInstance(elementType);
+    const child = types.buildNode(instance, elementType?.typeName, node);
+    node.children?.push(child);
+
+    //this.updateTree();
+  };
+
+  /**
+   * Removes the node from the parent list.
+   */
+  const onRemoveNodeClicked = () => {
+    if (!node.parent?.children) return;
+    const index = node.parent.children.indexOf(node);
+    if (index < 0) return;
+    node.parent.children.splice(index, 1);
+    //this.updateTree();
+  };
+
+  /**
+   * Changes the type of node by replacing it.
+   */
+  const onChangeTypeClicked = () => {
+    if (!types || !node.targetType) return;
+
+    // TODO: Select type
+    for (const type of types.getAssignableTypes(node.targetType)) {
+      console.log(type.typeName);
+    }
+  };
+
   return (
-    <div className="expression-root" data-expanded={expanded}>
+    <div
+      className="expression-root"
+      data-expanded={expanded}
+      data-level={level}
+    >
       <div className="expression-header">
-        {isExpandable && (
-          <div
-            className="expression-expand-icon"
-            onClick={() => setExpanded((expanded) => !expanded)}
-          >
-            <ChevronRight />
-          </div>
-        )}
+        <div className="expression-expand-icon-area">
+          {isExpandable && (
+            <div
+              className="expression-expand-icon"
+              onClick={() => setExpanded((expanded) => !expanded)}
+            >
+              <ChevronRight />
+            </div>
+          )}
+        </div>
 
-        <div className="expression-title">{node.name}</div>
-
+        <div className="expression-title">
+          {node.name}
+          {node.isProperty && node.type?.expressionName && (
+            <span className="subtitle">({node.type?.expressionName})</span>
+          )}
+        </div>
         {isList && (
-          <Button>
+          <Button onClick={onAddNodeClicked}>
             <Plus />
           </Button>
         )}
 
         {isListItem && (
-          <Button>
+          <Button onClick={onRemoveNodeClicked}>
             <Minus />
           </Button>
         )}
 
         {canChangeType && (
-          <Button>
+          <Button onClick={onChangeTypeClicked}>
             <Settings />
           </Button>
         )}
       </div>
 
-      <div className="expression-content">
-        {isNull && <Input placeholder="(null)" disabled={true} />}
+      {hasContent && (
+        <div className="expression-content">
+          {isNull && <Input placeholder="(null)" disabled={true} />}
 
-        {isEnum && (
-          <Select value={node.value}>
-            {node.targetType?.values &&
-              node.targetType.values.map((option) => (
-                <option value={option}>{option}</option>
-              ))}
-          </Select>
-        )}
+          {isEnum && (
+            <Select value={node.value}>
+              {node.targetType?.values &&
+                node.targetType.values.map((option) => (
+                  <option value={option}>{option}</option>
+                ))}
+            </Select>
+          )}
 
-        {isInput && <Input value={node.value} disabled={true} />}
+          {isInput && <Input value={node.value} type={inputType} />}
 
-        {isCheckbox && <Toggle checked={node.value} />}
-      </div>
+          {isCheckbox && <Toggle checked={node.value} />}
+        </div>
+      )}
 
       {node.children && (
         <div className="expression-children">
           {node.children.map((child) => (
-            <ExpressionNodeEditor node={child} />
+            <ExpressionNodeEditor
+              node={child}
+              types={types}
+              level={level + 1}
+            />
           ))}
         </div>
       )}

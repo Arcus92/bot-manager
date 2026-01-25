@@ -308,6 +308,7 @@ export class ExpressionTypes {
               propertyType?.typeName,
               node,
             );
+            propertyNode.isProperty = true;
             propertyNode.name = property.name;
             propertyNode.documentationXml = property.documentationXml;
             node.children.push(propertyNode);
