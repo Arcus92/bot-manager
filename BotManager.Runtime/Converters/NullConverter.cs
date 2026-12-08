@@ -5,7 +5,7 @@ using BotManager.Runtime.Expressions;
 namespace BotManager.Runtime.Converters;
 
 /// <summary>
-/// The <see cref="JsonConverter"/> for <see cref="Expressions.Null"/>.
+///     The <see cref="JsonConverter" /> for <see cref="Expressions.Null" />.
 /// </summary>
 public sealed class NullConverter : JsonConverter<Null>
 {

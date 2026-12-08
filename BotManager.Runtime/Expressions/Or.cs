@@ -5,23 +5,24 @@ using BotManager.Runtime.Converters;
 namespace BotManager.Runtime.Expressions;
 
 /// <summary>
-/// <para>
-/// Logical or operator. It returns <c>true</c> if any expression in this list is <c>true</c> or if the list is empty.
-/// Execution is stopped, once the first entry returns <c>true</c>.
-/// </para>
-/// <para>
-/// Return type is <see cref="bool"/>.
-/// </para>
-/// <example>
-/// This json example returns <c>true</c>:
-/// <code>
+///     <para>
+///         Logical or operator. It returns <c>true</c> if any expression in this list is <c>true</c> or if the list is
+///         empty.
+///         Execution is stopped, once the first entry returns <c>true</c>.
+///     </para>
+///     <para>
+///         Return type is <see cref="bool" />.
+///     </para>
+///     <example>
+///         This json example returns <c>true</c>:
+///         <code>
 /// { "$Or": [ true, false ] }
 /// </code>
-/// This json example returns <c>false</c>:
-/// <code>
+///         This json example returns <c>false</c>:
+///         <code>
 /// { "$Or": [ false, false ] }
 /// </code>
-/// </example>
+///     </example>
 /// </summary>
 [ExpressionReturnType(typeof(bool))]
 [JsonConverter(typeof(ListConverter<Or>))]
@@ -33,7 +34,7 @@ public sealed class Or : List<IExpression?>, IExpression
     {
         if (Count == 0)
             return true;
-        
+
         foreach (var operation in this)
         {
             var result = await context.ExecuteAsync<bool>(operation);

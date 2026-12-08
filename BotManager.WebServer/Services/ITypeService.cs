@@ -5,7 +5,7 @@ namespace BotManager.WebServer.Services;
 public interface ITypeService
 {
     /// <summary>
-    /// Gets all registered types.
+    ///     Gets all registered types.
     /// </summary>
     IEnumerable<TypeInfo> TypeDefinitions();
 }

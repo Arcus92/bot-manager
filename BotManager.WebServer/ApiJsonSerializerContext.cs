@@ -8,7 +8,7 @@ namespace BotManager.WebServer;
     PropertyNameCaseInsensitive = true,
     UseStringEnumConverter = true,
     NumberHandling = JsonNumberHandling.AllowReadingFromString
-    )]
+)]
 [JsonSerializable(typeof(TypeInfo))]
 [JsonSerializable(typeof(IEnumerable<TypeInfo>))]
 [JsonSerializable(typeof(IExpression))]

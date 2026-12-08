@@ -5,22 +5,22 @@ using BotManager.Runtime.Converters;
 namespace BotManager.Runtime.Expressions;
 
 /// <summary>
-/// <para>
-/// A static <see cref="string"/> value.
-/// </para>
-/// <para>
-/// Returns type is <see cref="string"/>.
-/// </para>
-/// <example>
-/// This json example returns <c>"Hello"</c>:
-/// <code>
+///     <para>
+///         A static <see cref="string" /> value.
+///     </para>
+///     <para>
+///         Returns type is <see cref="string" />.
+///     </para>
+///     <example>
+///         This json example returns <c>"Hello"</c>:
+///         <code>
 /// { "$String": "Hello" }
 /// </code>
-/// Or even shorter:
-/// <code>
+///         Or even shorter:
+///         <code>
 /// "Hello"
 /// </code>
-/// </example>
+///     </example>
 /// </summary>
 [ExpressionReturnType(typeof(string))]
 [ExpressionNativeType(typeof(string))]
@@ -29,24 +29,24 @@ namespace BotManager.Runtime.Expressions;
 public sealed class String : IExpression
 {
     /// <summary>
-    /// Empty constructor for serialization.
+    ///     Empty constructor for serialization.
     /// </summary>
     public String()
     {
         Value = string.Empty;
     }
-    
+
     /// <summary>
-    /// Creates a <see cref="string"/> expression.
+    ///     Creates a <see cref="string" /> expression.
     /// </summary>
     /// <param name="value">The value.</param>
     public String(string value)
     {
         Value = value;
     }
-    
+
     /// <summary>
-    /// Gets and sets the value.
+    ///     Gets and sets the value.
     /// </summary>
     [JsonRootProperty]
     public string Value { get; set; }

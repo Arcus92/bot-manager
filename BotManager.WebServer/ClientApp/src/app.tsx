@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Route, Routes } from "react-router-dom";
 import { HomePage } from "./routes/home-page.tsx";
 import { Header } from "./components/page/header.tsx";
 import { Footer } from "./components/page/footer.tsx";

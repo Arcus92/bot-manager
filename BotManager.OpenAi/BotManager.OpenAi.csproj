@@ -10,19 +10,19 @@
     </PropertyGroup>
 
     <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
-      <DocumentationFile>bin\Debug\net7.0\BotManager.OpenAi.xml</DocumentationFile>
+        <DocumentationFile>bin\Debug\net7.0\BotManager.OpenAi.xml</DocumentationFile>
     </PropertyGroup>
 
     <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
-      <DocumentationFile>bin\Release\net7.0\BotManager.OpenAi.xml</DocumentationFile>
+        <DocumentationFile>bin\Release\net7.0\BotManager.OpenAi.xml</DocumentationFile>
     </PropertyGroup>
 
     <ItemGroup>
-      <PackageReference Include="OpenAI" Version="2.8.0" />
+        <PackageReference Include="OpenAI" Version="2.8.0"/>
     </ItemGroup>
 
     <ItemGroup>
-      <ProjectReference Include="..\BotManager.Runtime\BotManager.Runtime.csproj" />
+        <ProjectReference Include="..\BotManager.Runtime\BotManager.Runtime.csproj"/>
     </ItemGroup>
 
 

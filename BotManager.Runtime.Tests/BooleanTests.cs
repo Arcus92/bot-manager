@@ -10,7 +10,7 @@ public class BooleanTests
         Assert.IsInstanceOfType(result, typeof(bool));
         Assert.IsTrue((bool?)result);
     }
-    
+
     [TestMethod]
     public async Task TestBooleanIsFalse()
     {
@@ -18,7 +18,7 @@ public class BooleanTests
         Assert.IsInstanceOfType(result, typeof(bool));
         Assert.IsFalse((bool?)result);
     }
-    
+
     [TestMethod]
     public async Task TestBooleanShortIsTrue()
     {
@@ -26,7 +26,7 @@ public class BooleanTests
         Assert.IsInstanceOfType(result, typeof(bool));
         Assert.IsTrue((bool?)result);
     }
-    
+
     [TestMethod]
     public async Task TestBooleanShortIsFalse()
     {

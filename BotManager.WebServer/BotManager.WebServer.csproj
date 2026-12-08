@@ -18,11 +18,11 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageReference Include="Microsoft.AspNetCore.SpaProxy" Version="10.0.0" />
-        <PackageReference Include="Microsoft.AspNetCore.SpaServices.Extensions" Version="10.0.0" />
-        <PackageReference Include="Swashbuckle.AspNetCore.Swagger" Version="10.0.1" />
-        <PackageReference Include="Swashbuckle.AspNetCore.SwaggerGen" Version="10.0.1" />
-        <PackageReference Include="Swashbuckle.AspNetCore.SwaggerUI" Version="10.0.1" />
+        <PackageReference Include="Microsoft.AspNetCore.SpaProxy" Version="10.0.0"/>
+        <PackageReference Include="Microsoft.AspNetCore.SpaServices.Extensions" Version="10.0.0"/>
+        <PackageReference Include="Swashbuckle.AspNetCore.Swagger" Version="10.0.1"/>
+        <PackageReference Include="Swashbuckle.AspNetCore.SwaggerGen" Version="10.0.1"/>
+        <PackageReference Include="Swashbuckle.AspNetCore.SwaggerUI" Version="10.0.1"/>
     </ItemGroup>
 
     <ItemGroup>
@@ -33,19 +33,19 @@
     </ItemGroup>
 
     <ItemGroup>
-      <_ContentIncludedByDefault Remove="ClientApp\public\locales\de.json" />
-      <_ContentIncludedByDefault Remove="ClientApp\public\locales\en.json" />
-      <_ContentIncludedByDefault Remove="ClientApp\public\mock\recipe.json" />
+        <_ContentIncludedByDefault Remove="ClientApp\public\locales\de.json"/>
+        <_ContentIncludedByDefault Remove="ClientApp\public\locales\en.json"/>
+        <_ContentIncludedByDefault Remove="ClientApp\public\mock\recipe.json"/>
     </ItemGroup>
 
     <ItemGroup>
-      <Folder Include="Models\" />
+        <Folder Include="Models\"/>
     </ItemGroup>
 
     <ItemGroup>
-      <ProjectReference Include="..\BotManager.Discord\BotManager.Discord.csproj" />
-      <ProjectReference Include="..\BotManager.OpenAi\BotManager.OpenAi.csproj" />
-      <ProjectReference Include="..\BotManager.Runtime\BotManager.Runtime.csproj" />
+        <ProjectReference Include="..\BotManager.Discord\BotManager.Discord.csproj"/>
+        <ProjectReference Include="..\BotManager.OpenAi\BotManager.OpenAi.csproj"/>
+        <ProjectReference Include="..\BotManager.Runtime\BotManager.Runtime.csproj"/>
     </ItemGroup>
 
     <Target Name="DebugEnsureNodeEnv" BeforeTargets="Build" Condition=" '$(Configuration)' == 'Debug' And !Exists('$(SpaRoot)node_modules') ">

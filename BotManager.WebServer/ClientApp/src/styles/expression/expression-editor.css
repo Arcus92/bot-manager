@@ -5,26 +5,26 @@
 .expression-root {
   @apply outline;
   outline-color: var(--background-color-light);
-  
+
   &:first-child {
     @apply rounded-tl-sm;
   }
-  
+
   .expression-header {
     @apply flex flex-row gap-2 my-1 items-center;
 
     .expression-expand-icon-area {
       @apply w-8;
     }
-    
+
     .expression-expand-icon {
       @apply cursor-pointer flex items-center justify-center;
       transition: transform 0.2s ease-in-out;
     }
-    
+
     .expression-title {
       @apply leading-tight grow;
-      
+
       .subtitle {
         @apply ml-2 italic text-sm opacity-50;
       }
@@ -42,7 +42,7 @@
       @apply grow;
     }
   }
-  
+
   .expression-children {
     @apply ml-8 hidden flex-col;
   }

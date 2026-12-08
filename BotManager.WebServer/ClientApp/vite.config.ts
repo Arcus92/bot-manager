@@ -1,4 +1,4 @@
-import { type UserConfig, defineConfig } from "vite";
+import { defineConfig, type UserConfig } from "vite";
 import { spawn } from "child_process";
 import fs from "fs";
 import path from "path";

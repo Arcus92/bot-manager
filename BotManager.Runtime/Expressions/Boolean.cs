@@ -5,22 +5,22 @@ using BotManager.Runtime.Converters;
 namespace BotManager.Runtime.Expressions;
 
 /// <summary>
-/// <para>
-/// A static <see cref="bool"/> value.
-/// </para>
-/// <para>
-/// Returns type is <see cref="bool"/>.
-/// </para>
-/// <example>
-/// This json example returns <c>true</c>:
-/// <code>
+///     <para>
+///         A static <see cref="bool" /> value.
+///     </para>
+///     <para>
+///         Returns type is <see cref="bool" />.
+///     </para>
+///     <example>
+///         This json example returns <c>true</c>:
+///         <code>
 /// { "$Boolean": true }
 /// </code>
-/// Or even shorter:
-/// <code>
+///         Or even shorter:
+///         <code>
 /// true
 /// </code>
-/// </example>
+///     </example>
 /// </summary>
 [ExpressionNativeType(typeof(bool))]
 [ExpressionReturnType(typeof(bool))]
@@ -29,23 +29,23 @@ namespace BotManager.Runtime.Expressions;
 public sealed class Boolean : IExpression
 {
     /// <summary>
-    /// Empty constructor for serialization.
+    ///     Empty constructor for serialization.
     /// </summary>
     public Boolean()
     {
     }
-    
+
     /// <summary>
-    /// Creates a <see cref="bool"/> expression.
+    ///     Creates a <see cref="bool" /> expression.
     /// </summary>
     /// <param name="value">The value.</param>
     public Boolean(bool value)
     {
         Value = value;
     }
-    
+
     /// <summary>
-    /// Gets and sets the value.
+    ///     Gets and sets the value.
     /// </summary>
     [JsonRootProperty]
     public bool Value { get; set; }

@@ -5,42 +5,42 @@ using BotManager.Runtime.Converters;
 namespace BotManager.Runtime.Expressions;
 
 /// <summary>
-/// <para>
-/// Returns the value of a variable from the current <see cref="RuntimeContext"/>.
-/// </para>
-/// <para>
-/// Return type is the type of the variable.
-/// </para>
-/// <example>
-/// This json example returns the value of the "MyVar" variable:
-/// <code>
+///     <para>
+///         Returns the value of a variable from the current <see cref="RuntimeContext" />.
+///     </para>
+///     <para>
+///         Return type is the type of the variable.
+///     </para>
+///     <example>
+///         This json example returns the value of the "MyVar" variable:
+///         <code>
 /// { "$Get": "MyVar" }
 /// </code>
-/// </example>
+///     </example>
 /// </summary>
 [JsonConverter(typeof(GetConverter))]
 [Serializable]
 public sealed class Get : IExpression
 {
     /// <summary>
-    /// Empty constructor for serialization.
+    ///     Empty constructor for serialization.
     /// </summary>
     public Get()
     {
         Name = string.Empty;
     }
-    
+
     /// <summary>
-    /// Creates an expression that returns a variable from the current <see cref="RuntimeContext"/>. 
+    ///     Creates an expression that returns a variable from the current <see cref="RuntimeContext" />.
     /// </summary>
     /// <param name="name">The variable name.</param>
     public Get(string name)
     {
         Name = name;
     }
-    
+
     /// <summary>
-    /// Gets and sets the name of the variable.
+    ///     Gets and sets the name of the variable.
     /// </summary>
     [JsonRootProperty]
     public string Name { get; set; }

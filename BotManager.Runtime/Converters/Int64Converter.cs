@@ -5,7 +5,7 @@ using Int64 = BotManager.Runtime.Expressions.Int64;
 namespace BotManager.Runtime.Converters;
 
 /// <summary>
-/// The <see cref="JsonConverter"/> for <see cref="Expressions.Int64"/>.
+///     The <see cref="JsonConverter" /> for <see cref="Expressions.Int64" />.
 /// </summary>
 public sealed class Int64Converter : JsonConverter<Int64>
 {

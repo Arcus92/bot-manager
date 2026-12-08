@@ -4,7 +4,7 @@ using System.Text.Json.Serialization;
 namespace BotManager.Runtime.Converters;
 
 /// <summary>
-/// The generic <see cref="JsonConverter"/> for <see cref="Expressions.List"/>s.
+///     The generic <see cref="JsonConverter" /> for <see cref="Expressions.List" />s.
 /// </summary>
 /// <typeparam name="T"></typeparam>
 public sealed class ListConverter<T> : JsonConverter<T> where T : class, IList<IExpression?>, new()
@@ -22,7 +22,7 @@ public sealed class ListConverter<T> : JsonConverter<T> where T : class, IList<I
     }
 
     /// <summary>
-    /// Reads an <see cref="Expressions.List"/> type from json.
+    ///     Reads an <see cref="Expressions.List" /> type from json.
     /// </summary>
     /// <param name="reader">The json reader.</param>
     /// <param name="options">The json options.</param>
@@ -46,12 +46,12 @@ public sealed class ListConverter<T> : JsonConverter<T> where T : class, IList<I
             var item = JsonSerializer.Deserialize<IExpression?>(ref reader, options);
             list.Add(item);
         }
-        
+
         return list;
     }
 
     /// <summary>
-    /// Writes the <see cref="Expressions.List"/> to json.
+    ///     Writes the <see cref="Expressions.List" /> to json.
     /// </summary>
     /// <param name="writer">The json writer.</param>
     /// <param name="value">The list instance.</param>
@@ -64,12 +64,9 @@ public sealed class ListConverter<T> : JsonConverter<T> where T : class, IList<I
             writer.WriteNullValue();
             return;
         }
-        
+
         writer.WriteStartArray();
-        foreach (var item in value)
-        {
-            JsonSerializer.Serialize(writer, item, options);
-        }
+        foreach (var item in value) JsonSerializer.Serialize(writer, item, options);
         writer.WriteEndArray();
     }
 }

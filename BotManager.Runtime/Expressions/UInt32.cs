@@ -5,18 +5,18 @@ using BotManager.Runtime.Converters;
 namespace BotManager.Runtime.Expressions;
 
 /// <summary>
-/// <para>
-/// A static <see cref="uint"/> value.
-/// </para>
-/// <para>
-/// Return type is <see cref="uint"/>.
-/// </para>
-/// <example>
-/// This json example returns <c>10</c>:
-/// <code>
+///     <para>
+///         A static <see cref="uint" /> value.
+///     </para>
+///     <para>
+///         Return type is <see cref="uint" />.
+///     </para>
+///     <example>
+///         This json example returns <c>10</c>:
+///         <code>
 /// { "$UInt32": 10 }
 /// </code>
-/// </example>
+///     </example>
 /// </summary>
 [ExpressionReturnType(typeof(uint))]
 [ExpressionNativeType(typeof(uint))]
@@ -25,23 +25,23 @@ namespace BotManager.Runtime.Expressions;
 public sealed class UInt32 : IExpression
 {
     /// <summary>
-    /// Empty constructor for serialization.
+    ///     Empty constructor for serialization.
     /// </summary>
     public UInt32()
     {
     }
-    
+
     /// <summary>
-    /// Creates a <see cref="uint"/> expression.
+    ///     Creates a <see cref="uint" /> expression.
     /// </summary>
     /// <param name="value">The value.</param>
     public UInt32(uint value)
     {
         Value = value;
     }
-    
+
     /// <summary>
-    /// Gets and sets the value.
+    ///     Gets and sets the value.
     /// </summary>
     [JsonRootProperty]
     public uint Value { get; set; }

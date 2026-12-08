@@ -5,7 +5,7 @@ using Int32 = BotManager.Runtime.Expressions.Int32;
 namespace BotManager.Runtime.Converters;
 
 /// <summary>
-/// The <see cref="JsonConverter"/> for <see cref="Expressions.Int32"/>.
+///     The <see cref="JsonConverter" /> for <see cref="Expressions.Int32" />.
 /// </summary>
 public sealed class Int32Converter : JsonConverter<Int32>
 {

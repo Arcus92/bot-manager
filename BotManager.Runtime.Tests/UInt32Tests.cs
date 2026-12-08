@@ -7,7 +7,7 @@ public class UInt32Tests
     public async Task TestUInt32()
     {
         var result = await TestHelper.RunAsync(""" {"$UInt32": 10} """);
-        Assert.IsInstanceOfType(result, typeof(UInt32));
-        Assert.AreEqual((UInt32)10, result);
+        Assert.IsInstanceOfType(result, typeof(uint));
+        Assert.AreEqual((uint)10, result);
     }
 }

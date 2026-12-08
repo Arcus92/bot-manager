@@ -3,11 +3,11 @@
   background-color: var(--background-color-light);
   box-shadow: 0 0.5em 1em var(--shadow);
   border-radius: var(--radius);
-  
+
   &:hover {
     background-color: var(--background-color);
   }
-  
+
   &.primary {
     background-color: var(--primary-color);
   }

@@ -9,19 +9,19 @@ using Discord.WebSocket;
 namespace BotManager.Discord.Expressions;
 
 /// <summary>
-/// <para>
-/// The Discord plugin will connect to the Discord api using the given <see cref="Token"/>.
-/// You can register <see cref="Commands"/> that will run an expression once a user executes them.
-/// </para>
-/// <para>
-/// Return type is <c>null</c>.
-/// </para>
-/// <example>
-/// This json example initials OpenAI and returns <c>null</c>:
-/// <code>
+///     <para>
+///         The Discord plugin will connect to the Discord api using the given <see cref="Token" />.
+///         You can register <see cref="Commands" /> that will run an expression once a user executes them.
+///     </para>
+///     <para>
+///         Return type is <c>null</c>.
+///     </para>
+///     <example>
+///         This json example initials OpenAI and returns <c>null</c>:
+///         <code>
 /// { "$OpenAiInit": { "TokenType": "Bot", "Token": { "$Env": "DISCORD_TOKEN" } } }
 /// </code>
-/// </example>
+///     </example>
 /// </summary>
 [Serializable]
 public sealed class DiscordInit : IExpression
@@ -29,60 +29,32 @@ public sealed class DiscordInit : IExpression
     internal const string Tag = "Discord";
 
     /// <summary>
-    /// The operation context the plugin was initialized with.
-    /// </summary>
-    private RuntimeContext _context = new();
-    
-    #region Config
-
-    /// <summary>
-    /// Gets and sets the <see cref="Token"/> type.
-    /// </summary>
-    [JsonConverter(typeof(EnumConverter<TokenType>))]
-    public TokenType TokenType { get; set; } = TokenType.Bot;
-
-    /// <summary>
-    /// Gets and sets the Discord API key.
-    /// </summary>
-    [ExpressionType(typeof(string))]
-    public IExpression? Token { get; set; }
-
-    /// <summary>
-    /// Gets and sets the slash commands.
-    /// </summary>
-    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
-    public DiscordSlashCommand[]? Commands { get; set; }
-
-    /// <summary>
-    /// Gets and sets if commands not listed in <see cref="Commands"/> should be unregistered.
-    /// This can be usefully if commands were renamed or removed.
-    /// </summary>
-    public bool UnregisterUnusedCommands { get; set; }
-
-    #endregion Config
-    
-    /// <summary>
-    /// The Discord client.
+    ///     The Discord client.
     /// </summary>
     private readonly DiscordSocketClient _client = new();
 
     /// <summary>
-    /// Gets the Discord client interface.
+    ///     The operation context the plugin was initialized with.
+    /// </summary>
+    private RuntimeContext _context = new();
+
+    /// <summary>
+    ///     Gets the Discord client interface.
     /// </summary>
     [JsonIgnore]
     public DiscordSocketClient Client => _client;
-    
+
     /// <inheritdoc />
     public async Task<object?> ExecuteAsync(RuntimeContext context, Type? returnType)
     {
         _context = context;
         context.Logger.Info(Tag, "Initialize Discord plugin...");
-        
+
         // Read the token
         var token = await context.ExecuteAsync<string>(Token);
         if (token is null)
             throw new ArgumentException("Token is null.");
-        
+
         _client.Log += OnLog;
         _client.Ready += OnReady;
         _client.SlashCommandExecuted += OnSlashCommandExecuted;
@@ -92,16 +64,16 @@ public sealed class DiscordInit : IExpression
         await _client.StartAsync();
 
         // Guilds are still not loaded here. We need to wait for OnClientReady.
-        
-        
+
+
         // Register the plugin
         context.Set("discord.plugin", this);
-        
+
         return null;
     }
 
     /// <summary>
-    /// Discord logs a message
+    ///     Discord logs a message
     /// </summary>
     /// <param name="arg"></param>
     /// <returns></returns>
@@ -117,28 +89,54 @@ public sealed class DiscordInit : IExpression
                 _context.Logger.Info(Tag, arg.ToString());
                 break;
         }
+
         return Task.CompletedTask;
     }
 
     /// <summary>
-    /// Discord is ready and all guilds are loaded
+    ///     Discord is ready and all guilds are loaded
     /// </summary>
     /// <returns></returns>
     private async Task OnReady()
     {
         _context.Logger.Info(Tag, "Discord is ready!");
-        
+
         await RegisterSlashCommandsAsync();
-        if (UnregisterUnusedCommands)
-        {
-            await UnregisterUnusedCommandsAsync();
-        }
+        if (UnregisterUnusedCommands) await UnregisterUnusedCommandsAsync();
     }
-    
-    #region Helper
-    
+
+    #region Config
+
     /// <summary>
-    /// Returns the guild by the given identifier
+    ///     Gets and sets the <see cref="Token" /> type.
+    /// </summary>
+    [JsonConverter(typeof(EnumConverter<TokenType>))]
+    public TokenType TokenType { get; set; } = TokenType.Bot;
+
+    /// <summary>
+    ///     Gets and sets the Discord API key.
+    /// </summary>
+    [ExpressionType(typeof(string))]
+    public IExpression? Token { get; set; }
+
+    /// <summary>
+    ///     Gets and sets the slash commands.
+    /// </summary>
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public DiscordSlashCommand[]? Commands { get; set; }
+
+    /// <summary>
+    ///     Gets and sets if commands not listed in <see cref="Commands" /> should be unregistered.
+    ///     This can be usefully if commands were renamed or removed.
+    /// </summary>
+    public bool UnregisterUnusedCommands { get; set; }
+
+    #endregion Config
+
+    #region Helper
+
+    /// <summary>
+    ///     Returns the guild by the given identifier
     /// </summary>
     /// <param name="identifier"></param>
     /// <returns></returns>
@@ -150,7 +148,7 @@ public sealed class DiscordInit : IExpression
     }
 
     /// <summary>
-    /// Returns the guild by the given identifier
+    ///     Returns the guild by the given identifier
     /// </summary>
     /// <param name="id"></param>
     /// <returns></returns>
@@ -158,19 +156,19 @@ public sealed class DiscordInit : IExpression
     {
         return _client.GetGuild(id);
     }
-    
+
     #endregion Helper
-    
+
     #region Slash command
 
     /// <summary>
-    /// Registers the slash commands
+    ///     Registers the slash commands
     /// </summary>
     private async Task RegisterSlashCommandsAsync()
     {
         if (Commands is null)
             return;
-        
+
         foreach (var command in Commands)
         {
             // Ignore empty name
@@ -188,18 +186,14 @@ public sealed class DiscordInit : IExpression
 
                 // Register the parameters
                 if (command.Options is not null)
-                {
                     foreach (var option in command.Options)
-                    {
                         builder.AddOption(option.Name, option.Type, option.Description, option.IsRequired);
-                    }
-                }
 
                 var build = builder.Build();
                 if (command.Guild.HasValue)
                 {
                     _context.Logger.Info(Tag, $"Register slash command '{command.Name}' in '{command.Guild}'...");
-                    
+
                     // Guild commands
                     var guild = GetGuild(command.Guild.Value);
                     if (guild is not null)
@@ -208,18 +202,19 @@ public sealed class DiscordInit : IExpression
                     }
                     else
                     {
-                        _context.Logger.Error(Tag, $"Could not find guild '{command.Guild}'. Skipping slash command...");
+                        _context.Logger.Error(Tag,
+                            $"Could not find guild '{command.Guild}'. Skipping slash command...");
                         continue;
                     }
                 }
                 else
                 {
                     _context.Logger.Info(Tag, $"Register global slash command '{command.Name}'...");
-                    
+
                     // Global commands
                     await _client.CreateGlobalApplicationCommandAsync(build);
                 }
-                
+
                 _context.Logger.Info(Tag, $"Slash command '{command.Name}' was successfully registered.");
             }
             catch (Exception ex)
@@ -230,7 +225,7 @@ public sealed class DiscordInit : IExpression
     }
 
     /// <summary>
-    /// Removes all commands, not defined by <see cref="Commands"/>
+    ///     Removes all commands, not defined by <see cref="Commands" />
     /// </summary>
     private async Task UnregisterUnusedCommandsAsync()
     {
@@ -238,9 +233,9 @@ public sealed class DiscordInit : IExpression
         foreach (var command in commands)
         {
             // Command is known
-            if (Commands is not null && Commands.Any(c => c.Name == command.Name)) 
+            if (Commands is not null && Commands.Any(c => c.Name == command.Name))
                 continue;
-            
+
             // Command was not defined by this bot
             if (_client.CurrentUser.Id != command.ApplicationId)
                 continue;
@@ -248,9 +243,9 @@ public sealed class DiscordInit : IExpression
             try
             {
                 _context.Logger.Info(Tag, $"Unregister slash command '{command.Name}'...");
-                
+
                 await command.DeleteAsync();
-                
+
                 _context.Logger.Info(Tag, $"Slash command '{command.Name}' was successfully unregistered.");
             }
             catch (Exception ex)
@@ -261,7 +256,7 @@ public sealed class DiscordInit : IExpression
     }
 
     /// <summary>
-    /// A slash command was executed
+    ///     A slash command was executed
     /// </summary>
     /// <param name="slashCommand"></param>
     private async Task OnSlashCommandExecuted(SocketSlashCommand slashCommand)
@@ -277,19 +272,17 @@ public sealed class DiscordInit : IExpression
         var command = Commands.FirstOrDefault(c => c.Name == slashCommand.CommandName);
         if (command is null)
             return;
-        
+
         _context.Logger.Info(Tag, $"Handle slash command '{command.Name}...'");
 
         // Clones the context
         var context = new RuntimeContext(_context);
-        
+
         // Register all the options
         context.Set("discord.command", slashCommand);
         foreach (var option in slashCommand.Data.Options)
-        {
             context.Set($"discord.command.options.{option.Name}", option.Value);
-        }
-        
+
         // Sets the guild
         if (slashCommand.GuildId.HasValue)
         {
@@ -323,8 +316,7 @@ public sealed class DiscordInit : IExpression
         {
             _context.Logger.Error(Tag, $"Exception while executing slash command '{command.Name}': " + ex);
         }
-        
     }
-    
+
     #endregion Slash command
 }

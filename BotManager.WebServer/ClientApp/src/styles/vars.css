@@ -1,15 +1,15 @@
 :root {
-    --radius: 0.5em;
-    --background-color: #0e0e0e;
-    --background-color-dark: #000000;
-    --background-color-light: #161616;
-    --background-color-alert: #a63642;
+  --radius: 0.5em;
+  --background-color: #0e0e0e;
+  --background-color-dark: #000000;
+  --background-color-light: #161616;
+  --background-color-alert: #a63642;
 
-    --primary-color: #2dae10;
-    
-    --text-color: #ffffff;
-    --text-color-light: #999999;
-    --text-color-alert: #a63642;
-    
-    --shadow: rgba(0, 0, 0, 0.2);
+  --primary-color: #2dae10;
+
+  --text-color: #ffffff;
+  --text-color-light: #999999;
+  --text-color-alert: #a63642;
+
+  --shadow: rgba(0, 0, 0, 0.2);
 }

@@ -7,36 +7,37 @@ using Discord;
 namespace BotManager.Discord.Expressions;
 
 /// <summary>
-/// <para>
-/// Sets the status activity shown in the current bot users profile. The <see cref="DiscordInit"/> must be initialized.
-/// </para>
-/// <para>
-/// Return type is <c>null</c>.
-/// </para>
-/// <example>
-/// This json example sets the Discord status to "is playing The Game" and returns <c>null</c>:
-/// <code>
+///     <para>
+///         Sets the status activity shown in the current bot users profile. The <see cref="DiscordInit" /> must be
+///         initialized.
+///     </para>
+///     <para>
+///         Return type is <c>null</c>.
+///     </para>
+///     <example>
+///         This json example sets the Discord status to "is playing The Game" and returns <c>null</c>:
+///         <code>
 /// { "$DiscordActivity": { "Name": "The Game", "Activity": "Playing" } }
 /// </code>
-/// </example>
+///     </example>
 /// </summary>
 [Serializable]
 public sealed class DiscordActivity : IExpression
 {
     /// <summary>
-    /// Gets and sets the expression to resolve the activity name.
+    ///     Gets and sets the expression to resolve the activity name.
     /// </summary>
     [ExpressionType(typeof(string))]
     public IExpression? Name { get; set; }
-    
+
     /// <summary>
-    /// Gets and sets the expression to resolve the stream url of that activity.
+    ///     Gets and sets the expression to resolve the stream url of that activity.
     /// </summary>
     [ExpressionType(typeof(string))]
     public IExpression? StreamUrl { get; set; }
 
     /// <summary>
-    /// Gets and sets the activity type. See <see cref="ActivityType"/>.
+    ///     Gets and sets the activity type. See <see cref="ActivityType" />.
     /// </summary>
     [JsonConverter(typeof(EnumConverter<ActivityType>))]
     public ActivityType Activity { get; set; }
@@ -51,10 +52,10 @@ public sealed class DiscordActivity : IExpression
         // Resolve the name
         var name = await context.ExecuteAsync<string>(Name);
         var streamUrl = await context.ExecuteAsync<string>(StreamUrl);
-        
+
         context.Logger.Info(DiscordInit.Tag, $"Setting Discord activity to [{Activity}] '{name}'...");
-        
-        await discord.Client.SetGameAsync(name, streamUrl: streamUrl, type: Activity);
+
+        await discord.Client.SetGameAsync(name, streamUrl, Activity);
         return null;
     }
 }

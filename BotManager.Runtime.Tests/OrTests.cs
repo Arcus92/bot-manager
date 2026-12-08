@@ -10,7 +10,7 @@ public class OrTests
         Assert.IsInstanceOfType(result, typeof(bool));
         Assert.IsTrue((bool?)result);
     }
-    
+
     [TestMethod]
     public async Task TestOrIsFalse()
     {
@@ -18,7 +18,7 @@ public class OrTests
         Assert.IsInstanceOfType(result, typeof(bool));
         Assert.IsFalse((bool?)result);
     }
-    
+
     [TestMethod]
     public async Task TestEmptyOrIsTrue()
     {

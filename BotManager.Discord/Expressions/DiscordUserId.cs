@@ -5,35 +5,35 @@ using Discord;
 namespace BotManager.Discord.Expressions;
 
 /// <summary>
-/// <para>
-/// Returns the Discord user id of the user in the guild with the given username.
-/// The <see cref="DiscordInit"/> must be initialized.
-/// </para>
-/// <para>
-/// Return type is <c>ulong</c>.
-/// </para>
-/// <example>
-/// This json example sends a Discord message to a channel and returns the user id as <c>ulong</c>:
-/// <code>
+///     <para>
+///         Returns the Discord user id of the user in the guild with the given username.
+///         The <see cref="DiscordInit" /> must be initialized.
+///     </para>
+///     <para>
+///         Return type is <c>ulong</c>.
+///     </para>
+///     <example>
+///         This json example sends a Discord message to a channel and returns the user id as <c>ulong</c>:
+///         <code>
 /// { "DiscordUserId": { "User": "JohnDoe_1337", "Guild": "MyServer" } }
 /// </code>
-/// </example>
+///     </example>
 /// </summary>
 [ExpressionReturnType(typeof(ulong))]
 [Serializable]
 public sealed class DiscordUserId : IExpression
 {
     /// <summary>
-    /// Gets and sets the user to get the id from. This can be the username of a command user-parameter.
+    ///     Gets and sets the user to get the id from. This can be the username of a command user-parameter.
     /// </summary>
     public IExpression? User { get; set; }
 
     /// <summary>
-    /// Gets and sets the target guild to find the username in. If not defined, it will use the guild from the current
-    /// runtime context.
+    ///     Gets and sets the target guild to find the username in. If not defined, it will use the guild from the current
+    ///     runtime context.
     /// </summary>
     public IExpression? Guild { get; set; }
-    
+
     /// <inheritdoc />
     public async Task<object?> ExecuteAsync(RuntimeContext context, Type? returnType)
     {
@@ -59,7 +59,7 @@ public sealed class DiscordUserId : IExpression
                 foreach (var guildUser in guildUsers)
                 {
                     if (!guildUser.Username.Equals(userName)) continue;
-            
+
                     return guildUser.Id;
                 }
 

@@ -5,22 +5,22 @@ using BotManager.Runtime.Converters;
 namespace BotManager.Runtime.Expressions;
 
 /// <summary>
-/// <para>
-/// Inverts the given boolean expression.
-/// </para>
-/// <para>
-/// Return type is <see cref="bool"/>.
-/// </para>
-/// <example>
-/// This json example returns <c>false</c>:
-/// <code>
+///     <para>
+///         Inverts the given boolean expression.
+///     </para>
+///     <para>
+///         Return type is <see cref="bool" />.
+///     </para>
+///     <example>
+///         This json example returns <c>false</c>:
+///         <code>
 /// { "$Not": true }
 /// </code>
-/// This json example returns <c>true</c>:
-/// <code>
+///         This json example returns <c>true</c>:
+///         <code>
 /// { "$Not": false }
 /// </code>
-/// </example>
+///     </example>
 /// </summary>
 [ExpressionReturnType(typeof(bool))]
 [JsonConverter(typeof(NotConverter))]
@@ -28,23 +28,23 @@ namespace BotManager.Runtime.Expressions;
 public sealed class Not : IExpression
 {
     /// <summary>
-    /// Empty constructor for serialization.
+    ///     Empty constructor for serialization.
     /// </summary>
     public Not()
     {
     }
-    
+
     /// <summary>
-    /// Creates an expression that inverts the given <paramref name="expression"/>.
+    ///     Creates an expression that inverts the given <paramref name="expression" />.
     /// </summary>
     /// <param name="expression"></param>
     public Not(IExpression? expression)
     {
         Expression = expression;
     }
-    
+
     /// <summary>
-    /// Gets and sets the expression
+    ///     Gets and sets the expression
     /// </summary>
     [JsonRootProperty]
     public IExpression? Expression { get; set; }

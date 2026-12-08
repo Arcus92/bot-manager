@@ -5,7 +5,7 @@ using Boolean = BotManager.Runtime.Expressions.Boolean;
 namespace BotManager.Runtime.Converters;
 
 /// <summary>
-/// The <see cref="JsonConverter"/> for <see cref="Boolean"/>.
+///     The <see cref="JsonConverter" /> for <see cref="Boolean" />.
 /// </summary>
 public sealed class BooleanConverter : JsonConverter<Boolean>
 {
@@ -14,7 +14,7 @@ public sealed class BooleanConverter : JsonConverter<Boolean>
     {
         if (reader.TokenType != JsonTokenType.True && reader.TokenType != JsonTokenType.False)
             throw new JsonException($"Unexpected token '{reader.TokenType}'. Expected 'True' or 'False'.");
-        
+
         return new Boolean(reader.TokenType == JsonTokenType.True);
     }
 

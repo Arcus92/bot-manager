@@ -8,14 +8,14 @@ import type { TypePropertyInfoDto } from "../api/dto/type-property-info-dto.ts";
  * It provides methods to find a type by name, expression name or the object itself.
  */
 export class ExpressionTypes {
-  public constructor(types: TypeInfoDto[]) {
-    this.types = types;
-  }
-
   /**
    * All registered types.
    */
   private readonly types: TypeInfoDto[] = [];
+
+  public constructor(types: TypeInfoDto[]) {
+    this.types = types;
+  }
 
   /**
    * Returns the type (if found) by the full type name.

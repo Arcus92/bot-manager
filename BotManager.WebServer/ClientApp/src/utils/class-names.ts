@@ -3,7 +3,7 @@
  * @param classNames The array of class names.
  */
 export function classNames(
-    ...classNames: Array<string | Boolean | null | undefined>
+  ...classNames: Array<string | Boolean | null | undefined>
 ): string {
-    return classNames.filter(Boolean).join(" ");
+  return classNames.filter(Boolean).join(" ");
 }

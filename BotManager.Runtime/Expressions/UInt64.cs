@@ -5,18 +5,18 @@ using BotManager.Runtime.Converters;
 namespace BotManager.Runtime.Expressions;
 
 /// <summary>
-/// <para>
-/// A static <see cref="ulong"/> value.
-/// </para>
-/// <para>
-/// Return type is <see cref="ulong"/>.
-/// </para>
-/// <example>
-/// This json example returns <c>10</c>:
-/// <code>
+///     <para>
+///         A static <see cref="ulong" /> value.
+///     </para>
+///     <para>
+///         Return type is <see cref="ulong" />.
+///     </para>
+///     <example>
+///         This json example returns <c>10</c>:
+///         <code>
 /// { "$UInt64": 10 }
 /// </code>
-/// </example>
+///     </example>
 /// </summary>
 [ExpressionReturnType(typeof(ulong))]
 [ExpressionNativeType(typeof(ulong))]
@@ -25,23 +25,23 @@ namespace BotManager.Runtime.Expressions;
 public sealed class UInt64 : IExpression
 {
     /// <summary>
-    /// Empty constructor for serialization.
+    ///     Empty constructor for serialization.
     /// </summary>
     public UInt64()
     {
     }
-    
+
     /// <summary>
-    /// Creates a <see cref="ulong"/> expression.
+    ///     Creates a <see cref="ulong" /> expression.
     /// </summary>
     /// <param name="value">The value.</param>
     public UInt64(ulong value)
     {
         Value = value;
     }
-    
+
     /// <summary>
-    /// Gets and sets the value.
+    ///     Gets and sets the value.
     /// </summary>
     [JsonRootProperty]
     public ulong Value { get; set; }

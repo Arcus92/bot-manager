@@ -5,41 +5,41 @@ using BotManager.Runtime.Converters;
 namespace BotManager.Runtime.Expressions;
 
 /// <summary>
-/// <para>
-/// Holds execution and waits the defined number of milliseconds.
-/// </para>
-/// <para>
-/// Return type is <c>null</c>.
-/// </para>
-/// <example>
-/// This json example waits three seconds and returns <c>null</c>:
-/// <code>
+///     <para>
+///         Holds execution and waits the defined number of milliseconds.
+///     </para>
+///     <para>
+///         Return type is <c>null</c>.
+///     </para>
+///     <example>
+///         This json example waits three seconds and returns <c>null</c>:
+///         <code>
 /// { "$Delay": 3000 }
 /// </code>
-/// </example>
+///     </example>
 /// </summary>
 [TypeConverter(typeof(DelayConverter))]
 [Serializable]
 public sealed class Delay : IExpression
 {
     /// <summary>
-    /// Empty constructor for serialization.
+    ///     Empty constructor for serialization.
     /// </summary>
     public Delay()
     {
     }
-    
+
     /// <summary>
-    /// Creates an expression that holds execution and waits the defined number of milliseconds.
+    ///     Creates an expression that holds execution and waits the defined number of milliseconds.
     /// </summary>
     /// <param name="milliseconds">The expression to resolve the number of milliseconds to wait.</param>
     public Delay(IExpression? milliseconds)
     {
         Milliseconds = milliseconds;
     }
-    
+
     /// <summary>
-    /// Gets and sets the expression to resolve the number of milliseconds to wait.
+    ///     Gets and sets the expression to resolve the number of milliseconds to wait.
     /// </summary>
     [JsonRootProperty]
     [ExpressionType(typeof(int))]
@@ -54,7 +54,7 @@ public sealed class Delay : IExpression
 
         // Resolve the time
         var milliseconds = await context.ExecuteAsync<int>(Milliseconds);
-        
+
         await Task.Delay(milliseconds);
         return null;
     }

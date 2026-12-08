@@ -1,20 +1,19 @@
 using System.Text.Json.Serialization;
 using BotManager.Discord.Converters;
-using BotManager.Runtime;
 using BotManager.Runtime.Attributes;
 using Discord;
 
 namespace BotManager.Discord.Models;
 
 /// <summary>
-/// Identifies a guild, channel or user either by name or id.
+///     Identifies a guild, channel or user either by name or id.
 /// </summary>
 [JsonConverter(typeof(DiscordIdentifierConverter))]
 [Serializable]
 public readonly struct DiscordIdentifier
 {
     /// <summary>
-    /// Creates the identifier by an unknown type.
+    ///     Creates the identifier by an unknown type.
     /// </summary>
     /// <param name="value">The name or id.</param>
     /// <exception cref="ArgumentException"></exception>
@@ -35,11 +34,14 @@ public readonly struct DiscordIdentifier
             Name = null;
             Id = l;
         }
-        else throw new ArgumentException($"Unsupported type '{value.GetType()}'.");
+        else
+        {
+            throw new ArgumentException($"Unsupported type '{value.GetType()}'.");
+        }
     }
-    
+
     /// <summary>
-    /// Creates the identifier by a name.
+    ///     Creates the identifier by a name.
     /// </summary>
     /// <param name="name">The name.</param>
     public DiscordIdentifier(string name)
@@ -47,9 +49,9 @@ public readonly struct DiscordIdentifier
         Name = name;
         Id = 0;
     }
-    
+
     /// <summary>
-    /// Creates the identifier by an id number.
+    ///     Creates the identifier by an id number.
     /// </summary>
     /// <param name="id">The id number.</param>
     public DiscordIdentifier(ulong id)
@@ -57,20 +59,20 @@ public readonly struct DiscordIdentifier
         Name = null;
         Id = id;
     }
-    
+
     /// <summary>
-    /// Gets the name. If this is <c>null</c>, the <see cref="Id"/> is used instead.
+    ///     Gets the name. If this is <c>null</c>, the <see cref="Id" /> is used instead.
     /// </summary>
     [JsonRootProperty]
     public string? Name { get; }
 
     /// <summary>
-    /// Gets the id.
+    ///     Gets the id.
     /// </summary>
     public ulong Id { get; }
 
     /// <summary>
-    /// Returns the name of the identifier.
+    ///     Returns the name of the identifier.
     /// </summary>
     /// <returns></returns>
     public override string ToString()
@@ -81,7 +83,7 @@ public readonly struct DiscordIdentifier
     }
 
     /// <summary>
-    /// Gets the guild
+    ///     Gets the guild
     /// </summary>
     /// <param name="list"></param>
     /// <typeparam name="T"></typeparam>
@@ -94,9 +96,9 @@ public readonly struct DiscordIdentifier
             return list.FirstOrDefault(g => g.Name == name);
         return list.FirstOrDefault(g => g.Id == id);
     }
-    
+
     /// <summary>
-    /// Gets the guild
+    ///     Gets the guild
     /// </summary>
     /// <param name="list"></param>
     /// <typeparam name="T"></typeparam>
@@ -109,9 +111,9 @@ public readonly struct DiscordIdentifier
             return list.FirstOrDefault(g => g.Name == name);
         return list.FirstOrDefault(g => g.Id == id);
     }
-    
+
     /// <summary>
-    /// Gets the guild
+    ///     Gets the guild
     /// </summary>
     /// <param name="list"></param>
     /// <typeparam name="T"></typeparam>

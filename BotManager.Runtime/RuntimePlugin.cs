@@ -1,12 +1,12 @@
 namespace BotManager.Runtime;
 
 /// <summary>
-/// The runtime plugin hosts the <see cref="IExpression"/> runtime.
+///     The runtime plugin hosts the <see cref="IExpression" /> runtime.
 /// </summary>
 public static class RuntimePlugin
 {
     /// <summary>
-    /// Registers all expressions from the runtime plugin.
+    ///     Registers all expressions from the runtime plugin.
     /// </summary>
     public static void Register()
     {

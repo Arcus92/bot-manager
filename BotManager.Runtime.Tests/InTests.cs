@@ -18,7 +18,7 @@ public class InTests
         Assert.IsInstanceOfType(result, typeof(bool));
         Assert.IsFalse((bool?)result);
     }
-    
+
     [TestMethod]
     public async Task TestInStringIsTrue()
     {

@@ -4,7 +4,7 @@ using System.Text.Json.Serialization;
 namespace BotManager.Runtime.Converters;
 
 /// <summary>
-/// A generic <see cref="JsonConverter"/> for enum types. It can read enums by its number value or by its value name.
+///     A generic <see cref="JsonConverter" /> for enum types. It can read enums by its number value or by its value name.
 /// </summary>
 /// <typeparam name="T"></typeparam>
 public sealed class EnumConverter<T> : JsonConverter<T> where T : struct, IConvertible
@@ -15,14 +15,14 @@ public sealed class EnumConverter<T> : JsonConverter<T> where T : struct, IConve
         var type = typeof(T);
         if (!type.IsEnum)
             throw new ArgumentException($"Unexpected T type in EnumConverter '{type.Name}'. Expected 'enum'.");
-        
+
         // Handle numbers as enum index
         if (reader.TokenType == JsonTokenType.Number)
         {
             var i = reader.GetInt32();
             return (T)(object)i;
         }
-        
+
         // Handle string as enum name
         if (reader.TokenType == JsonTokenType.String)
         {
@@ -30,7 +30,7 @@ public sealed class EnumConverter<T> : JsonConverter<T> where T : struct, IConve
             if (s is null)
                 return default;
 
-            if (Enum.TryParse<T>(s, ignoreCase: true, out var value))
+            if (Enum.TryParse<T>(s, true, out var value))
                 return value;
 
             throw new ArgumentException($"Unknown value '{s}' for '{type.Name}'.");
@@ -45,7 +45,7 @@ public sealed class EnumConverter<T> : JsonConverter<T> where T : struct, IConve
         var type = typeof(T);
         if (!type.IsEnum)
             throw new ArgumentException($"Unexpected T type in EnumConverter '{type.Name}'. Expected 'enum'.");
-        
+
         // We may want to handle flags differently in future.
         writer.WriteStringValue(value.ToString());
     }

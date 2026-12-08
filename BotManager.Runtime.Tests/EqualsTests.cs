@@ -18,7 +18,7 @@ public class EqualsTests
         Assert.IsInstanceOfType(result, typeof(bool));
         Assert.IsFalse((bool?)result);
     }
-    
+
     [TestMethod]
     public async Task TestEqualsStringIsTrue()
     {

@@ -7,7 +7,7 @@ public class UInt64Tests
     public async Task TestUInt64()
     {
         var result = await TestHelper.RunAsync(""" {"$UInt64": 10} """);
-        Assert.IsInstanceOfType(result, typeof(UInt64));
-        Assert.AreEqual((UInt64)10, result);
+        Assert.IsInstanceOfType(result, typeof(ulong));
+        Assert.AreEqual((ulong)10, result);
     }
 }

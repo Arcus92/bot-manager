@@ -5,7 +5,7 @@ using BotManager.Discord.Models;
 namespace BotManager.Discord.Converters;
 
 /// <summary>
-/// The <see cref="JsonConverter"/> for <see cref="DiscordIdentifier"/>.
+///     The <see cref="JsonConverter" /> for <see cref="DiscordIdentifier" />.
 /// </summary>
 public sealed class DiscordIdentifierConverter : JsonConverter<DiscordIdentifier>
 {
@@ -19,7 +19,7 @@ public sealed class DiscordIdentifierConverter : JsonConverter<DiscordIdentifier
             if (s is null) return default;
             return new DiscordIdentifier(s);
         }
-        
+
         // Handle id
         if (reader.TokenType == JsonTokenType.Number)
         {
@@ -46,7 +46,7 @@ public sealed class DiscordIdentifierConverter : JsonConverter<DiscordIdentifier
             writer.WriteNumberValue(value.Id);
             return;
         }
-        
+
         writer.WriteNullValue();
     }
 }

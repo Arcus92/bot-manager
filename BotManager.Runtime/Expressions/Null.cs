@@ -5,18 +5,18 @@ using BotManager.Runtime.Converters;
 namespace BotManager.Runtime.Expressions;
 
 /// <summary>
-/// <para>
-/// A static <c>null</c> value.
-/// </para>
-/// <para>
-/// Return type is <see cref="object"/>.
-/// </para>
-/// <example>
-/// This json example returns <c>null</c>:
-/// <code>
+///     <para>
+///         A static <c>null</c> value.
+///     </para>
+///     <para>
+///         Return type is <see cref="object" />.
+///     </para>
+///     <example>
+///         This json example returns <c>null</c>:
+///         <code>
 /// null
 /// </code>
-/// </example>
+///     </example>
 /// </summary>
 [ExpressionNativeNull]
 [JsonConverter(typeof(NullConverter))]
@@ -24,7 +24,7 @@ namespace BotManager.Runtime.Expressions;
 public sealed class Null : IExpression
 {
     /// <summary>
-    /// Empty constructor.
+    ///     Empty constructor.
     /// </summary>
     public Null()
     {

@@ -7,23 +7,23 @@ using System.Xml.Serialization;
 namespace BotManager.Runtime.Documentations;
 
 /// <summary>
-/// This class can read the .NET documentation .xml files and access the <see cref="Members"/> in runtime.
+///     This class can read the .NET documentation .xml files and access the <see cref="Members" /> in runtime.
 /// </summary>
 [XmlRoot("doc")]
 public sealed class AssemblyDocumentation : IXmlSerializable
 {
     /// <summary>
-    /// Gets and sets the assembly name.
+    ///     Gets and sets the assembly name.
     /// </summary>
     public string Name { get; set; } = "";
 
     /// <summary>
-    /// Gets the list of all members in this assembly.
+    ///     Gets the list of all members in this assembly.
     /// </summary>
     public List<AssemblyMember> Members { get; } = new();
 
     /// <summary>
-    /// Returns the member with the given type and name.
+    ///     Returns the member with the given type and name.
     /// </summary>
     /// <param name="type">The required type.</param>
     /// <param name="name">The required name.</param>
@@ -41,9 +41,9 @@ public sealed class AssemblyDocumentation : IXmlSerializable
         member = default;
         return false;
     }
-    
+
     #region Xml
-    
+
     /// <inheritdoc />
     public XmlSchema? GetSchema()
     {
@@ -53,9 +53,7 @@ public sealed class AssemblyDocumentation : IXmlSerializable
     /// <inheritdoc />
     public void ReadXml(XmlReader reader)
     {
-        
         while (reader.Read())
-        {
             switch (reader.Name)
             {
                 case "assembly" when reader.NodeType == XmlNodeType.Element:
@@ -65,7 +63,7 @@ public sealed class AssemblyDocumentation : IXmlSerializable
                     {
                         if (reader.NodeType == XmlNodeType.EndElement)
                             break;
-                        
+
                         switch (reader.Name)
                         {
                             case "name" when reader.NodeType == XmlNodeType.Element:
@@ -78,25 +76,25 @@ public sealed class AssemblyDocumentation : IXmlSerializable
                     }
 
                     break;
-                
+
                 case "members" when reader.NodeType == XmlNodeType.Element:
                     if (reader.MoveToContent() == XmlNodeType.None)
                         break;
-                    
+
                     var skipNextRead = false;
                     while (skipNextRead || reader.Read())
                     {
                         skipNextRead = false;
                         if (reader.NodeType == XmlNodeType.EndElement)
                             break;
-                        
+
                         switch (reader.Name)
                         {
                             case "member" when reader.NodeType == XmlNodeType.Element:
                                 var member = new AssemblyMember();
                                 member.ReadXml(reader);
                                 Members.Add(member);
-                                
+
                                 // ReadInnerXml reads past the end of the element, so we need to ignore the next
                                 skipNextRead = true;
                                 break;
@@ -105,12 +103,12 @@ public sealed class AssemblyDocumentation : IXmlSerializable
                                 break;
                         }
                     }
+
                     break;
                 default:
                     reader.Skip();
                     break;
             }
-        }
     }
 
     /// <inheritdoc />
@@ -119,13 +117,13 @@ public sealed class AssemblyDocumentation : IXmlSerializable
         // Not needed right now.
         throw new NotSupportedException();
     }
-    
+
     #endregion Xml
-    
+
     #region Static
 
     /// <summary>
-    /// Reads an assembly documentation xml from a file.
+    ///     Reads an assembly documentation xml from a file.
     /// </summary>
     /// <param name="path">The file path to the xml.</param>
     /// <returns>Returns the documentation instance.</returns>
@@ -134,9 +132,9 @@ public sealed class AssemblyDocumentation : IXmlSerializable
         using var stream = new FileStream(path, FileMode.Open, FileAccess.Read);
         return Read(stream);
     }
-    
+
     /// <summary>
-    /// Reads an assembly documentation xml from a stream.
+    ///     Reads an assembly documentation xml from a stream.
     /// </summary>
     /// <param name="stream">The stream to the xml.</param>
     /// <returns>Returns the documentation instance.</returns>
@@ -146,10 +144,10 @@ public sealed class AssemblyDocumentation : IXmlSerializable
         var serializer = new XmlSerializer(typeof(AssemblyDocumentation));
         return (AssemblyDocumentation)serializer.Deserialize(reader)!;
     }
-    
+
     /// <summary>
-    /// Returns the expected documentation xml path for the given assembly.
-    /// It is not checked if this file does actually exists.
+    ///     Returns the expected documentation xml path for the given assembly.
+    ///     It is not checked if this file does actually exists.
     /// </summary>
     /// <param name="assembly">The assembly.</param>
     /// <returns>The expected path.</returns>
@@ -159,6 +157,6 @@ public sealed class AssemblyDocumentation : IXmlSerializable
         var assemblyName = Path.GetFileNameWithoutExtension(assembly.Location);
         return Path.Combine(assemblyPath!, $"{assemblyName}.xml");
     }
-    
+
     #endregion Static
 }

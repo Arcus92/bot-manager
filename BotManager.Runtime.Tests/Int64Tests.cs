@@ -7,7 +7,7 @@ public class Int64Tests
     public async Task TestInt64()
     {
         var result = await TestHelper.RunAsync(""" {"$Int64": 10} """);
-        Assert.IsInstanceOfType(result, typeof(Int64));
-        Assert.AreEqual((Int64)10, result);
+        Assert.IsInstanceOfType(result, typeof(long));
+        Assert.AreEqual((long)10, result);
     }
 }

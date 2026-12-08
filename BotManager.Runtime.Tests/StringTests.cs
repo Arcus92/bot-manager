@@ -10,7 +10,7 @@ public class StringTests
         Assert.IsInstanceOfType(result, typeof(string));
         Assert.AreEqual("Test", result);
     }
-    
+
     [TestMethod]
     public async Task TestStringShort()
     {

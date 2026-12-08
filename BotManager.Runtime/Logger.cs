@@ -1,12 +1,12 @@
 namespace BotManager.Runtime;
 
 /// <summary>
-/// A simple logger class that writers to the std/err output.
+///     A simple logger class that writers to the std/err output.
 /// </summary>
 public sealed class Logger
 {
     /// <summary>
-    /// Writes a message to the standard output.
+    ///     Writes a message to the standard output.
     /// </summary>
     /// <param name="tag">A log tag.</param>
     /// <param name="message">The message.</param>
@@ -16,7 +16,7 @@ public sealed class Logger
     }
 
     /// <summary>
-    /// Writes a message to the error output.
+    ///     Writes a message to the error output.
     /// </summary>
     /// <param name="tag">A log tag.</param>
     /// <param name="message">The message.</param>

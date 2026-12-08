@@ -4,7 +4,8 @@ namespace BotManager.WebServer.Utils;
 
 public static class HttpClientExtension
 {
-    public static async Task<T?> GetFromJsonAsync<T>(this HttpClient httpClient, HttpRequestMessage request, JsonTypeInfo<T> jsonTypeInfo)
+    public static async Task<T?> GetFromJsonAsync<T>(this HttpClient httpClient, HttpRequestMessage request,
+        JsonTypeInfo<T> jsonTypeInfo)
     {
         var response = await httpClient.SendAsync(request);
         response.EnsureSuccessStatusCode();

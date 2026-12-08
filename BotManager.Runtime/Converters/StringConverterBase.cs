@@ -4,25 +4,25 @@ using System.Text.Json.Serialization;
 namespace BotManager.Runtime.Converters;
 
 /// <summary>
-/// The base <see cref="JsonConverter"/> for <see cref="IExpression"/> that take only one <see cref="string"/>.
+///     The base <see cref="JsonConverter" /> for <see cref="IExpression" /> that take only one <see cref="string" />.
 /// </summary>
 /// <typeparam name="T"></typeparam>
 public abstract class StringConverterBase<T> : JsonConverter<T>
 {
     /// <summary>
-    /// Creates the instance from the string.
+    ///     Creates the instance from the string.
     /// </summary>
     /// <param name="value"></param>
     /// <returns></returns>
     protected abstract T From(string value);
 
     /// <summary>
-    /// Returns the string from the instance.
+    ///     Returns the string from the instance.
     /// </summary>
     /// <param name="value"></param>
     /// <returns></returns>
     protected abstract string To(T value);
-    
+
     /// <inheritdoc />
     public override T? Read(ref Utf8JsonReader reader, Type typeToConvert, JsonSerializerOptions options)
     {
@@ -47,7 +47,7 @@ public abstract class StringConverterBase<T> : JsonConverter<T>
             writer.WriteNullValue();
             return;
         }
-        
+
         writer.WriteStringValue(To(value));
     }
 }

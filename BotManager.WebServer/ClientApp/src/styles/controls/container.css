@@ -1,6 +1,6 @@
 .container-root {
   background-color: var(--background-color);
-  
+
   & > .container {
     @apply m-auto p-8;
     max-width: 1280px;
@@ -9,22 +9,25 @@
       padding: 1em;
     }
   }
-  
+
   &.light,
   &.dark,
   &.alert {
     box-shadow: inset 0 0.5em 1em var(--shadow);
   }
+
   &.light {
     background-color: var(--background-color-light);
   }
+
   &.dark {
     background-color: var(--background-color-dark);
   }
+
   &.alert {
     background-color: var(--background-color-alert);
   }
-  
+
   &.slim {
     & > .container {
       @apply py-4;
