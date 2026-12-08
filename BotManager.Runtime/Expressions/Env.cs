@@ -12,7 +12,7 @@ namespace BotManager.Runtime.Expressions;
 ///         Return type is <see cref="string" />.
 ///     </para>
 ///     <example>
-///         This json example returns the value of the environment variable "MY_VAR":
+///         This JSON example returns the value of the environment variable "MY_VAR":
 ///         <code>
 /// { "$Env": "MY_VAR" }
 /// </code>

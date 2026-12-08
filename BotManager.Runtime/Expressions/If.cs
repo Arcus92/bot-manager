@@ -11,11 +11,11 @@ namespace BotManager.Runtime.Expressions;
 ///         Returns the value of the executed branch.
 ///     </para>
 ///     <example>
-///         This json example returns <c>10</c>:
+///         This JSON example returns <c>10</c>:
 ///         <code>
 /// { "$If": { "Condition": true, "Then": 10, "Else": 20 } }
 /// </code>
-///         This json example returns <c>20</c>:
+///         This JSON example returns <c>20</c>:
 ///         <code>
 /// { "$If": { "Condition": false, "Then": 10, "Else": 20 } }
 /// </code>

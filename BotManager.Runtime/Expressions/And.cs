@@ -14,11 +14,11 @@ namespace BotManager.Runtime.Expressions;
 ///         Return type is <see cref="bool" />.
 ///     </para>
 ///     <example>
-///         This json example returns <c>true</c>:
+///         This JSON example returns <c>true</c>:
 ///         <code>
 /// { "$And": [ true, true ] }
 /// </code>
-///         This json example returns <c>false</c>:
+///         This JSON example returns <c>false</c>:
 ///         <code>
 /// { "$And": [ true, false ] }
 /// </code>

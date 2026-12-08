@@ -8,7 +8,7 @@ using BotManager.Runtime.Converters;
 namespace BotManager.Runtime;
 
 /// <summary>
-///     The expression interface defines one operation that can be serialized in a json file.
+///     The expression interface defines one operation that can be serialized in a JSON file.
 ///     Use the <see cref="RuntimeContext" /> to execute these expressions.
 /// </summary>
 [JsonConverter(typeof(ExpressionConverter))]
@@ -112,7 +112,7 @@ public interface IExpression
     #region Deserialize
 
     /// <summary>
-    ///     Gets the default json serializer options for the expression interface.
+    ///     Gets the default JSON serializer options for the expression interface.
     /// </summary>
     public static readonly JsonSerializerOptions SerializerOptions = new()
     {
@@ -120,9 +120,9 @@ public interface IExpression
     };
 
     /// <summary>
-    ///     Deserialize the given json file to an <see cref="IExpression" />.
+    ///     Deserialize the given JSON file to an <see cref="IExpression" />.
     /// </summary>
-    /// <param name="fileName">The path to the json file.</param>
+    /// <param name="fileName">The path to the JSON file.</param>
     /// <returns></returns>
     public static IExpression? Deserialize(string fileName)
     {
@@ -131,9 +131,9 @@ public interface IExpression
     }
 
     /// <summary>
-    ///     Deserialize the given json file to an <see cref="IExpression" />.
+    ///     Deserialize the given JSON file to an <see cref="IExpression" />.
     /// </summary>
-    /// <param name="fileName">The path to the json file.</param>
+    /// <param name="fileName">The path to the JSON file.</param>
     /// <returns></returns>
     public static async Task<IExpression?> DeserializeAsync(string fileName)
     {
@@ -142,9 +142,9 @@ public interface IExpression
     }
 
     /// <summary>
-    ///     Deserialize the given json stream to an <see cref="IExpression" />.
+    ///     Deserialize the given JSON stream to an <see cref="IExpression" />.
     /// </summary>
-    /// <param name="stream">The input json stream.</param>
+    /// <param name="stream">The input JSON stream.</param>
     /// <returns></returns>
     public static IExpression? Deserialize(Stream stream)
     {
@@ -152,9 +152,9 @@ public interface IExpression
     }
 
     /// <summary>
-    ///     Deserialize the given json stream to an <see cref="IExpression" />.
+    ///     Deserialize the given JSON stream to an <see cref="IExpression" />.
     /// </summary>
-    /// <param name="stream">The input json stream.</param>
+    /// <param name="stream">The input JSON stream.</param>
     /// <returns></returns>
     public static async Task<IExpression?> DeserializeAsync(Stream stream)
     {
@@ -162,9 +162,9 @@ public interface IExpression
     }
 
     /// <summary>
-    ///     Serializes an <see cref="IExpression" /> to a json stream.
+    ///     Serializes an <see cref="IExpression" /> to a JSON stream.
     /// </summary>
-    /// <param name="stream">The output json stream.</param>
+    /// <param name="stream">The output JSON stream.</param>
     /// <param name="expression">The expression to serialize.</param>
     public static void Serialize(Stream stream, IExpression expression)
     {
@@ -172,9 +172,9 @@ public interface IExpression
     }
 
     /// <summary>
-    ///     Serializes an <see cref="IExpression" /> to a json stream.
+    ///     Serializes an <see cref="IExpression" /> to a JSON stream.
     /// </summary>
-    /// <param name="stream">The output json stream.</param>
+    /// <param name="stream">The output JSON stream.</param>
     /// <param name="expression">The expression to serialize.</param>
     public static async Task SerializeAsync(Stream stream, IExpression expression)
     {

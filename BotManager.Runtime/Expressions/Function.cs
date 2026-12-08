@@ -8,7 +8,7 @@ namespace BotManager.Runtime.Expressions;
 ///         Return type is <c>null</c>.
 ///     </para>
 ///     <example>
-///         This json example executes registers a user-defined function "MyFunction":
+///         This JSON example executes registers a user-defined function "MyFunction":
 ///         <code>
 /// { "$Function": { "Name": "MyFunction", "Action": 10 } }
 /// </code>

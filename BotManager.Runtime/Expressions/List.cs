@@ -12,7 +12,7 @@ namespace BotManager.Runtime.Expressions;
 ///         Return type is <see cref="Array" /> or <c>null</c>.
 ///     </para>
 ///     <example>
-///         This json example returns a list with the values <c>1</c>, <c>2</c>, <c>3</c>:
+///         This JSON example returns a list with the values <c>1</c>, <c>2</c>, <c>3</c>:
 ///         <code>
 /// [ 1, 2, 3 ]
 /// </code>

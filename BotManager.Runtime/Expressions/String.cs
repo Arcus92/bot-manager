@@ -12,7 +12,7 @@ namespace BotManager.Runtime.Expressions;
 ///         Returns type is <see cref="string" />.
 ///     </para>
 ///     <example>
-///         This json example returns <c>"Hello"</c>:
+///         This JSON example returns <c>"Hello"</c>:
 ///         <code>
 /// { "$String": "Hello" }
 /// </code>

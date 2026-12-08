@@ -14,7 +14,7 @@ namespace BotManager.OpenAi.Expressions;
 ///         Return type is <c>null</c>.
 ///     </para>
 ///     <example>
-///         This json example initials OpenAI and returns <c>null</c>:
+///         This JSON example initials OpenAI and returns <c>null</c>:
 ///         <code>
 /// { "$OpenAiInit": { "Model": "gpt-4o", "ApiKey": { "$Env": "OPENAI_API_KEY" } } }
 /// </code>

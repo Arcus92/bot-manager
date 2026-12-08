@@ -13,7 +13,7 @@ namespace BotManager.Discord.Expressions;
 ///         Return type is <c>null</c>.
 ///     </para>
 ///     <example>
-///         This json example sends a Discord message to a channel and returns <c>null</c>:
+///         This JSON example sends a Discord message to a channel and returns <c>null</c>:
 ///         <code>
 /// { "$DiscordSend": { "Message": "Hello World!", "Guild": "MyServer", "Channel": "MyChannel" } }
 /// </code>

@@ -12,7 +12,7 @@ namespace BotManager.Runtime.Expressions;
 ///         Return type is <see cref="ulong" />.
 ///     </para>
 ///     <example>
-///         This json example returns <c>10</c>:
+///         This JSON example returns <c>10</c>:
 ///         <code>
 /// { "$UInt64": 10 }
 /// </code>

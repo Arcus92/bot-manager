@@ -6,14 +6,14 @@ namespace BotManager.Runtime.Expressions;
 
 /// <summary>
 ///     <para>
-///         Includes and executes an external json config.
+///         Includes and executes an external JSON config.
 ///         The included file is only read and parsed once on the first execution.
 ///     </para>
 ///     <para>
 ///         Returns the value that is returned by the executed file.
 ///     </para>
 ///     <example>
-///         This json example executes the expression in the "inc.json" file and returns its value:
+///         This JSON example executes the expression in the "inc.json" file and returns its value:
 ///         <code>
 /// { "$Include": "inc.json" }
 /// </code>
@@ -45,16 +45,16 @@ public sealed class Include : IExpression
     }
 
     /// <summary>
-    ///     Creates an expression includes another json file and runs it.
+    ///     Creates an expression includes another JSON file and runs it.
     /// </summary>
-    /// <param name="fileName">The filename of the json file to execute.</param>
+    /// <param name="fileName">The filename of the JSON file to execute.</param>
     public Include(string fileName)
     {
         FileName = fileName;
     }
 
     /// <summary>
-    ///     Gets and sets the filename of the json file to execute.
+    ///     Gets and sets the filename of the JSON file to execute.
     ///     The file path can be absolute or relative to the root config file.
     /// </summary>
     [JsonRootProperty]

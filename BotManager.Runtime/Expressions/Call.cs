@@ -13,7 +13,7 @@ namespace BotManager.Runtime.Expressions;
 ///         Returns the value of the executed function.
 ///     </para>
 ///     <example>
-///         This json example executes the user-defined function "MyFunction" and returns its value:
+///         This JSON example executes the user-defined function "MyFunction" and returns its value:
 ///         <code>
 /// { "$Call": "MyFunction" }
 /// </code>

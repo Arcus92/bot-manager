@@ -8,7 +8,7 @@ namespace BotManager.Runtime.Expressions;
 ///         Returns type is the type of the variable.
 ///     </para>
 ///     <example>
-///         This json example set the variable "MyVar" to <c>10</c> and returns this value:
+///         This JSON example set the variable "MyVar" to <c>10</c> and returns this value:
 ///         <code>
 /// { "$Set": { "Name": "MyVar", "Value": 10 } }
 /// </code>

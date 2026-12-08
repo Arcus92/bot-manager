@@ -12,7 +12,7 @@ namespace BotManager.Runtime.Expressions;
 ///         Return type is <see cref="object" />.
 ///     </para>
 ///     <example>
-///         This json example returns <c>null</c>:
+///         This JSON example returns <c>null</c>:
 ///         <code>
 /// null
 /// </code>

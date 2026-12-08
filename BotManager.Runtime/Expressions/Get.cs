@@ -12,7 +12,7 @@ namespace BotManager.Runtime.Expressions;
 ///         Return type is the type of the variable.
 ///     </para>
 ///     <example>
-///         This json example returns the value of the "MyVar" variable:
+///         This JSON example returns the value of the "MyVar" variable:
 ///         <code>
 /// { "$Get": "MyVar" }
 /// </code>

@@ -13,7 +13,7 @@ namespace BotManager.OpenAi.Expressions;
 ///         Return type is <see cref="string" />.
 ///     </para>
 ///     <example>
-///         This json example sends an OpenAI chat request and returns the result:
+///         This JSON example sends an OpenAI chat request and returns the result:
 ///         <code>
 /// { "$OpenAiChat": { "Messages": [
 ///   { "Role": "System", "Text": "Create a recipe suggestion for the following ingredient list:" },

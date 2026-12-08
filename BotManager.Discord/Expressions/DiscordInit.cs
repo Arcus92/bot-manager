@@ -17,7 +17,7 @@ namespace BotManager.Discord.Expressions;
 ///         Return type is <c>null</c>.
 ///     </para>
 ///     <example>
-///         This json example initials Discord and returns <c>null</c>:
+///         This JSON example initials Discord and returns <c>null</c>:
 ///         <code>
 /// { "$DiscordInit": { "TokenType": "Bot", "Token": { "$Env": "DISCORD_TOKEN" } } }
 /// </code>

@@ -12,7 +12,7 @@ namespace BotManager.Runtime.Expressions;
 ///         Return type is <see cref="long" />.
 ///     </para>
 ///     <example>
-///         This json example returns <c>10</c>:
+///         This JSON example returns <c>10</c>:
 ///         <code>
 /// { "$Int64": 10 }
 /// </code>

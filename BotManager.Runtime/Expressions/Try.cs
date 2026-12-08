@@ -11,7 +11,7 @@ namespace BotManager.Runtime.Expressions;
 ///         Returns the value of the executed branch.
 ///     </para>
 ///     <example>
-///         This json example returns <c>10</c>:
+///         This JSON example returns <c>10</c>:
 ///         <code>
 /// { "$Try": { "Expression": 10, "Catch": -10 } }
 /// </code>

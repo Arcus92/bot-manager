@@ -3,7 +3,7 @@ using BotManager.Runtime;
 namespace BotManager.OpenAi;
 
 /// <summary>
-///     Static plugin class for the OpenAi extension.
+///     Static plugin class for the OpenAI extension.
 /// </summary>
 public static class OpenAiPlugin
 {

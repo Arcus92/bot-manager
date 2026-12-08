@@ -11,7 +11,7 @@ namespace BotManager.Runtime.Expressions;
 ///         Return type is the type of the chosen item.
 ///     </para>
 ///     <example>
-///         This json example returns either <c>1</c>, <c>2</c> or <c>3</c> chosen randomly:
+///         This JSON example returns either <c>1</c>, <c>2</c> or <c>3</c> chosen randomly:
 ///         <code>
 /// { "$Choose": [ 1, 2, 3 ] }
 /// </code>

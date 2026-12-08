@@ -15,7 +15,7 @@ namespace BotManager.Discord.Expressions;
 ///         Return type is <c>null</c>.
 ///     </para>
 ///     <example>
-///         This json example sets the Discord status to "is playing The Game" and returns <c>null</c>:
+///         This JSON example sets the Discord status to "is playing The Game" and returns <c>null</c>:
 ///         <code>
 /// { "$DiscordActivity": { "Name": "The Game", "Activity": "Playing" } }
 /// </code>

@@ -12,7 +12,7 @@ namespace BotManager.Runtime.Expressions;
 ///         Return type is <c>null</c>.
 ///     </para>
 ///     <example>
-///         This json example waits 5 seconds in a async thread, but doesn't block the main thread and returns <c>null</c>:
+///         This JSON example waits 5 seconds in a async thread, but doesn't block the main thread and returns <c>null</c>:
 ///         <code>
 /// { "$Async": { "$Delay": 5000 } }
 /// </code>

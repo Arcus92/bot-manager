@@ -12,7 +12,7 @@ namespace BotManager.Runtime.Expressions;
 ///         Return type is <c>null</c>.
 ///     </para>
 ///     <example>
-///         This json example waits three seconds and returns <c>null</c>:
+///         This JSON example waits three seconds and returns <c>null</c>:
 ///         <code>
 /// { "$Delay": 3000 }
 /// </code>

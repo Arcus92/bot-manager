@@ -22,10 +22,10 @@ public sealed class ListConverter<T> : JsonConverter<T> where T : class, IList<I
     }
 
     /// <summary>
-    ///     Reads an <see cref="Expressions.List" /> type from json.
+    ///     Reads an <see cref="Expressions.List" /> type from JSON.
     /// </summary>
-    /// <param name="reader">The json reader.</param>
-    /// <param name="options">The json options.</param>
+    /// <param name="reader">The JSON reader.</param>
+    /// <param name="options">The JSON options.</param>
     /// <returns>Returns the list instance.</returns>
     public static T? StaticRead(ref Utf8JsonReader reader, JsonSerializerOptions options)
     {
@@ -51,11 +51,11 @@ public sealed class ListConverter<T> : JsonConverter<T> where T : class, IList<I
     }
 
     /// <summary>
-    ///     Writes the <see cref="Expressions.List" /> to json.
+    ///     Writes the <see cref="Expressions.List" /> to JSON.
     /// </summary>
-    /// <param name="writer">The json writer.</param>
+    /// <param name="writer">The JSON writer.</param>
     /// <param name="value">The list instance.</param>
-    /// <param name="options">The json options.</param>
+    /// <param name="options">The JSON options.</param>
     public static void StaticWrite(Utf8JsonWriter writer, T? value, JsonSerializerOptions options)
     {
         // Handle null

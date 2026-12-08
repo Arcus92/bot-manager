@@ -13,9 +13,9 @@ namespace BotManager.Discord.Expressions;
 ///         Return type is <c>ulong</c>.
 ///     </para>
 ///     <example>
-///         This json example sends a Discord message to a channel and returns the user id as <c>ulong</c>:
+///         This JSON example sends a Discord message to a channel and returns the user id as <c>ulong</c>:
 ///         <code>
-/// { "DiscordUserId": { "User": "JohnDoe_1337", "Guild": "MyServer" } }
+/// { "$DiscordUserId": { "User": "JohnDoe_1337", "Guild": "MyServer" } }
 /// </code>
 ///     </example>
 /// </summary>

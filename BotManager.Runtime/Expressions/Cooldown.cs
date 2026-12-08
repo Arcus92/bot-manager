@@ -19,7 +19,7 @@ namespace BotManager.Runtime.Expressions;
 ///         Returns the value of the executed branch.
 ///     </para>
 ///     <example>
-///         This json example will return <c>10</c>, but when called again withing 5 minutes will return <c>0</c>:
+///         This JSON example will return <c>10</c>, but when called again withing 5 minutes will return <c>0</c>:
 ///         <code>
 /// { "$Cooldown": { "Action": 10, "Fallback": 0, "Milliseconds": 300000 } }
 /// </code>

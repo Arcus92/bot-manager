@@ -10,11 +10,11 @@ namespace BotManager.Runtime.Expressions;
 ///         Return type is <see cref="bool" />.
 ///     </para>
 ///     <example>
-///         This json example returns <c>true</c>:
+///         This JSON example returns <c>true</c>:
 ///         <code>
 /// { "$In": { "Value": 10, "List": [ 1, 2, 10 ] } }
 /// </code>
-///         This json example returns <c>false</c>:
+///         This JSON example returns <c>false</c>:
 ///         <code>
 /// { "$In": { "Value": 10, "List": [ 1, 2, 3 ] } }
 /// </code>

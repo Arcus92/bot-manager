@@ -10,11 +10,11 @@ namespace BotManager.Runtime.Expressions;
 ///         Returns type os <see cref="bool" />.
 ///     </para>
 ///     <example>
-///         This json example returns <c>true</c>:
+///         This JSON example returns <c>true</c>:
 ///         <code>
 /// { "$Equals": { "A": 10, "B": 10 } }
 /// </code>
-///         This json example returns <c>false</c>:
+///         This JSON example returns <c>false</c>:
 ///         <code>
 /// { "$Equals": { "A": 10, "B": 100 } }
 /// </code>

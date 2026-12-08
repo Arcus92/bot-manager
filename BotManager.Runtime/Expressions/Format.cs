@@ -10,7 +10,7 @@ namespace BotManager.Runtime.Expressions;
 ///         Return type is <see cref="string" />.
 ///     </para>
 ///     <example>
-///         This json example returns <c>"Hello World! 1 + 2 = 3"</c>:
+///         This JSON example returns <c>"Hello World! 1 + 2 = 3"</c>:
 ///         <code>
 /// { "$Format": { "Text": "Hello {0}! {1} + {2} = {3}", "Parameters": [ "World", 1, 2, 3 ] } }
 /// </code>

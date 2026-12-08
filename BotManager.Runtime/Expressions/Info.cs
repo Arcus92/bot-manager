@@ -12,7 +12,7 @@ namespace BotManager.Runtime.Expressions;
 ///         Return type is <c>null</c>.
 ///     </para>
 ///     <example>
-///         This json example writes an info message to the output and returns <c>null</c>:
+///         This JSON example writes an info message to the output and returns <c>null</c>:
 ///         <code>
 /// { "$Info": "This is an info!" }
 /// </code>
