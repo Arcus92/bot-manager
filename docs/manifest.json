@@ -61,6 +61,20 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/BotManager.Discord.DiscordRuntimeExtensions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BotManager.Discord.DiscordRuntimeExtensions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BotManager.Discord.DiscordRuntimeExtensions",
+      "Summary": "<p sourcefile=\"api/BotManager.Discord.DiscordRuntimeExtensions.yml\" sourcestartlinenumber=\"1\">A helper class for the Discord plugin.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/BotManager.Discord.Expressions.DiscordActivity.yml",
       "output": {
         ".html": {
@@ -71,7 +85,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.Discord.Expressions.DiscordActivity",
-      "Summary": "<p>\nSets the status activity shown in the current bot users profile. The <xref href=\"BotManager.Discord.Expressions.DiscordInit\" data-throw-if-not-resolved=\"false\"></xref> must be initialized.\n</p>\n<p>\nReturn type is <code>null</code>.\n</p>\n<example>\nThis json example sets the Discord status to \"is playing The Game\" and returns <code>null</code>:\n<pre><code class=\"lang-csharp\">{ \"$DiscordActivity\": { \"Name\": \"The Game\", \"Activity\": \"Playing\" } }</code></pre>\n</example>\n"
+      "Summary": "<p>\n    Sets the status activity shown in the current bot users profile. The <xref href=\"BotManager.Discord.Expressions.DiscordInit\" data-throw-if-not-resolved=\"false\"></xref> must be\n    initialized.\n</p>\n<p>\n    Return type is <code>null</code>.\n</p>\n<example>\n    This JSON example sets the Discord status to \"is playing The Game\" and returns <code>null</code>:\n<pre><code class=\"lang-csharp\">{ \"$DiscordActivity\": { \"Name\": \"The Game\", \"Activity\": \"Playing\" } }</code></pre>\n</example>\n"
     },
     {
       "type": "ManagedReference",
@@ -85,7 +99,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.Discord.Expressions.DiscordInit",
-      "Summary": "<p>\nThe Discord plugin will connect to the Discord api using the given <xref href=\"BotManager.Discord.Expressions.DiscordInit.Token\" data-throw-if-not-resolved=\"false\"></xref>.\nYou can register <xref href=\"BotManager.Discord.Expressions.DiscordInit.Commands\" data-throw-if-not-resolved=\"false\"></xref> that will run an expression once a user executes them.\n</p>\n<p>\nReturn type is <code>null</code>.\n</p>\n<example>\nThis json example initials OpenAI and returns <code>null</code>:\n<pre><code class=\"lang-csharp\">{ \"$OpenAiInit\": { \"TokenType\": \"Bot\", \"Token\": { \"$Env\": \"DISCORD_TOKEN\" } } }</code></pre>\n</example>\n"
+      "Summary": "<p>\n    The Discord plugin will connect to the Discord api using the given <xref href=\"BotManager.Discord.Expressions.DiscordInit.Token\" data-throw-if-not-resolved=\"false\"></xref>.\n    You can register <xref href=\"BotManager.Discord.Expressions.DiscordInit.Commands\" data-throw-if-not-resolved=\"false\"></xref> that will run an expression once a user executes them.\n</p>\n<p>\n    Return type is <code>null</code>.\n</p>\n<example>\n    This JSON example initials Discord and returns <code>null</code>:\n<pre><code class=\"lang-csharp\">{ \"$DiscordInit\": { \"TokenType\": \"Bot\", \"Token\": { \"$Env\": \"DISCORD_TOKEN\" } } }</code></pre>\n</example>\n"
     },
     {
       "type": "ManagedReference",
@@ -99,7 +113,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.Discord.Expressions.DiscordRespond",
-      "Summary": "<p>\nResponds with a text message on a <xref href=\"BotManager.Discord.Models.DiscordSlashCommand\" data-throw-if-not-resolved=\"false\"></xref>. The <xref href=\"BotManager.Discord.Expressions.DiscordInit\" data-throw-if-not-resolved=\"false\"></xref> must be\ninitialized.\n</p>\n<p>\nReturn type is <code>null</code>.\n</p>\n<example>\nThis json example sends a Discord message as a command response and returns <code>null</code>:\n<pre><code class=\"lang-csharp\">{ \"$DiscordRespond\": { \"Message\": \"Got your command!\" } }</code></pre>\n</example>\n"
+      "Summary": "<p>\n    Responds with a text message on a <xref href=\"BotManager.Discord.Models.DiscordSlashCommand\" data-throw-if-not-resolved=\"false\"></xref>. The <xref href=\"BotManager.Discord.Expressions.DiscordInit\" data-throw-if-not-resolved=\"false\"></xref> must be\n    initialized.\n</p>\n<p>\n    Return type is <code>null</code>.\n</p>\n<example>\n    This JSON example sends a Discord message as a command response and returns <code>null</code>:\n<pre><code class=\"lang-csharp\">{ \"$DiscordRespond\": { \"Message\": \"Got your command!\" } }</code></pre>\n</example>\n"
     },
     {
       "type": "ManagedReference",
@@ -113,7 +127,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.Discord.Expressions.DiscordSend",
-      "Summary": "<p>\nSends a text message to a Discord channel. The <xref href=\"BotManager.Discord.Expressions.DiscordInit\" data-throw-if-not-resolved=\"false\"></xref> must be initialized.\n</p>\n<p>\nReturn type is <code>null</code>.\n</p>\n<example>\nThis json example sends a Discord message to a channel and returns <code>null</code>:\n<pre><code class=\"lang-csharp\">{ \"$DiscordSend\": { \"Message\": \"Hello World!\", \"Guild\": \"MyServer\", \"Channel\": \"MyChannel\" } }</code></pre>\n</example>\n"
+      "Summary": "<p>\n    Sends a text message to a Discord channel. The <xref href=\"BotManager.Discord.Expressions.DiscordInit\" data-throw-if-not-resolved=\"false\"></xref> must be initialized.\n</p>\n<p>\n    Return type is <code>null</code>.\n</p>\n<example>\n    This JSON example sends a Discord message to a channel and returns <code>null</code>:\n<pre><code class=\"lang-csharp\">{ \"$DiscordSend\": { \"Message\": \"Hello World!\", \"Guild\": \"MyServer\", \"Channel\": \"MyChannel\" } }</code></pre>\n</example>\n"
     },
     {
       "type": "ManagedReference",
@@ -127,7 +141,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.Discord.Expressions.DiscordUserId",
-      "Summary": "<p>\nReturns the Discord user id of the user in the guild with the given username.\nThe <xref href=\"BotManager.Discord.Expressions.DiscordInit\" data-throw-if-not-resolved=\"false\"></xref> must be initialized.\n</p>\n<p>\nReturn type is <code>ulong</code>.\n</p>\n<example>\nThis json example sends a Discord message to a channel and returns the user id as <code>ulong</code>:\n<pre><code class=\"lang-csharp\">{ \"DiscordUserId\": { \"User\": \"JohnDoe_1337\", \"Guild\": \"MyServer\" } }</code></pre>\n</example>\n"
+      "Summary": "<p>\n    Returns the Discord user id of the user in the guild with the given username.\n    The <xref href=\"BotManager.Discord.Expressions.DiscordInit\" data-throw-if-not-resolved=\"false\"></xref> must be initialized.\n</p>\n<p>\n    Return type is <code>ulong</code>.\n</p>\n<example>\n    This JSON example sends a Discord message to a channel and returns the user id as <code>ulong</code>:\n<pre><code class=\"lang-csharp\">{ \"$DiscordUserId\": { \"User\": \"JohnDoe_1337\", \"Guild\": \"MyServer\" } }</code></pre>\n</example>\n"
     },
     {
       "type": "ManagedReference",
@@ -239,7 +253,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.OpenAi.Expressions.OpenAiChat",
-      "Summary": "<p>\nExecutes a char request to the OpenAI api. The <xref href=\"BotManager.OpenAi.Expressions.OpenAiInit\" data-throw-if-not-resolved=\"false\"></xref> must be initialized.\n</p>\n<p>\nReturn type is <xref href=\"System.String\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<example>\nThis json example sends an OpenAI chat request and returns the result:\n<pre><code class=\"lang-csharp\">{ \"$OpenAiChat\": { \"Messages\": [\n  { \"Role\": \"System\", \"Text\": \"Create a recipe suggestion for the following ingredient list:\" },\n  { \"Role\": \"User\", \"Text\": \"Cheesecake\" }\n] } }</code></pre>\n</example>\n"
+      "Summary": "<p>\n    Executes a char request to the OpenAI api. The <xref href=\"BotManager.OpenAi.Expressions.OpenAiInit\" data-throw-if-not-resolved=\"false\"></xref> must be initialized.\n</p>\n<p>\n    Return type is <xref href=\"System.String\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<example>\n    This JSON example sends an OpenAI chat request and returns the result:\n<pre><code class=\"lang-csharp\">{ \"$OpenAiChat\": { \"Messages\": [\n  { \"Role\": \"System\", \"Text\": \"Create a recipe suggestion for the following ingredient list:\" },\n  { \"Role\": \"User\", \"Text\": \"Cheesecake\" }\n] } }</code></pre>\n</example>\n"
     },
     {
       "type": "ManagedReference",
@@ -253,7 +267,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.OpenAi.Expressions.OpenAiInit",
-      "Summary": "<p>\nThe OpenAI plugin will connect to the OpenAI api by using the <xref href=\"BotManager.OpenAi.Expressions.OpenAiInit.ApiKey\" data-throw-if-not-resolved=\"false\"></xref> and allows you to run AI\nexpressions like <xref href=\"BotManager.OpenAi.Expressions.OpenAiChat\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<p>\nReturn type is <code>null</code>.\n</p>\n<example>\nThis json example initials OpenAI and returns <code>null</code>:\n<pre><code class=\"lang-csharp\">{ \"$OpenAiInit\": { \"Model\": \"gpt-4o\", \"ApiKey\": { \"$Env\": \"OPENAI_API_KEY\" } } }</code></pre>\n</example>\n"
+      "Summary": "<p>\n    The OpenAI plugin will connect to the OpenAI api by using the <xref href=\"BotManager.OpenAi.Expressions.OpenAiInit.ApiKey\" data-throw-if-not-resolved=\"false\"></xref> and allows you to run AI\n    expressions like <xref href=\"BotManager.OpenAi.Expressions.OpenAiChat\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<p>\n    Return type is <code>null</code>.\n</p>\n<example>\n    This JSON example initials OpenAI and returns <code>null</code>:\n<pre><code class=\"lang-csharp\">{ \"$OpenAiInit\": { \"Model\": \"gpt-4o\", \"ApiKey\": { \"$Env\": \"OPENAI_API_KEY\" } } }</code></pre>\n</example>\n"
     },
     {
       "type": "ManagedReference",
@@ -337,7 +351,21 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.OpenAi.OpenAiPlugin",
-      "Summary": "<p sourcefile=\"api/BotManager.OpenAi.OpenAiPlugin.yml\" sourcestartlinenumber=\"1\">Static plugin class for the OpenAi extension.</p>\n"
+      "Summary": "<p sourcefile=\"api/BotManager.OpenAi.OpenAiPlugin.yml\" sourcestartlinenumber=\"1\">Static plugin class for the OpenAI extension.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BotManager.OpenAi.OpenAiRuntimeExtensions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BotManager.OpenAi.OpenAiRuntimeExtensions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BotManager.OpenAi.OpenAiRuntimeExtensions",
+      "Summary": "<p sourcefile=\"api/BotManager.OpenAi.OpenAiRuntimeExtensions.yml\" sourcestartlinenumber=\"1\">A helper class for the OpenAI plugin.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -421,7 +449,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.Runtime.Attributes.JsonRootPropertyAttribute",
-      "Summary": "<p sourcefile=\"api/BotManager.Runtime.Attributes.JsonRootPropertyAttribute.yml\" sourcestartlinenumber=\"1\">Add this attribute to a property in your serializable class, if the property is it's only property .\nIf this is present in a class, the json object with the property list is skipped and only the value of this\nproperty is returned.\nYou will still need a <xref href=\"System.Text.Json.Serialization.JsonConverter\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
+      "Summary": "<p sourcefile=\"api/BotManager.Runtime.Attributes.JsonRootPropertyAttribute.yml\" sourcestartlinenumber=\"1\">Add this attribute to a property in your serializable class, if the property is it's only property .\nIf this is present in a class, the JSON object with the property list is skipped and only the value of this\nproperty is returned.\nYou will still need a <xref href=\"System.Text.Json.Serialization.JsonConverter\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -813,7 +841,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.Runtime.Expressions.And",
-      "Summary": "<p>\nLogical and operator. It returns <code>true</code> if all expression in this list are <code>true</code> or if the list is empty.\nExecution is stopped, once the first entry returns <code>false</code>.\n</p>\n<p>\nReturn type is <xref href=\"System.Boolean\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<example>\nThis json example returns <code>true</code>:\n<pre><code class=\"lang-csharp\">{ \"$And\": [ true, true ] }</code></pre>\n<p sourcefile=\"api/BotManager.Runtime.Expressions.And.yml\" sourcestartlinenumber=\"13\">This json example returns <code>false</code>:</p>\n<pre><code class=\"lang-csharp\">{ \"$And\": [ true, false ] }</code></pre>\n</example>\n"
+      "Summary": "<p>\n    Logical and operator. It returns <code>true</code> if all expression in this list are <code>true</code> or if the list is\n    empty.\n    Execution is stopped, once the first entry returns <code>false</code>.\n</p>\n<p>\n    Return type is <xref href=\"System.Boolean\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<example>\n    This JSON example returns <code>true</code>:\n<pre><code class=\"lang-csharp\">{ \"$And\": [ true, true ] }</code></pre>\n<pre><code sourcefile=\"api/BotManager.Runtime.Expressions.And.yml\" sourcestartlinenumber=\"14\">This JSON example returns &lt;code&gt;false&lt;/code&gt;:\n</code></pre>\n<pre><code class=\"lang-csharp\">{ \"$And\": [ true, false ] }</code></pre>\n</example>\n"
     },
     {
       "type": "ManagedReference",
@@ -827,7 +855,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.Runtime.Expressions.Async",
-      "Summary": "<p>\nRuns the <xref href=\"BotManager.Runtime.Expressions.Async.Expression\" data-throw-if-not-resolved=\"false\"></xref> in a new thread.\n</p>\n<p>\nReturn type is <code>null</code>.\n</p>\n<example>\nThis json example waits 5 seconds in a async thread, but doesn't block the main thread and returns <code>null</code>:\n<pre><code class=\"lang-csharp\">{ \"$Async\": { \"$Delay\": 5000 } }</code></pre>\n</example>\n"
+      "Summary": "<p>\n    Runs the <xref href=\"BotManager.Runtime.Expressions.Async.Expression\" data-throw-if-not-resolved=\"false\"></xref> in a new thread.\n</p>\n<p>\n    Return type is <code>null</code>.\n</p>\n<example>\n    This JSON example waits 5 seconds in a async thread, but doesn't block the main thread and returns <code>null</code>:\n<pre><code class=\"lang-csharp\">{ \"$Async\": { \"$Delay\": 5000 } }</code></pre>\n</example>\n"
     },
     {
       "type": "ManagedReference",
@@ -841,7 +869,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.Runtime.Expressions.Boolean",
-      "Summary": "<p>\nA static <xref href=\"System.Boolean\" data-throw-if-not-resolved=\"false\"></xref> value.\n</p>\n<p>\nReturns type is <xref href=\"System.Boolean\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<example>\nThis json example returns <code>true</code>:\n<pre><code class=\"lang-csharp\">{ \"$Boolean\": true }</code></pre>\n<p sourcefile=\"api/BotManager.Runtime.Expressions.Boolean.yml\" sourcestartlinenumber=\"12\">Or even shorter:</p>\n<pre><code class=\"lang-csharp\">true</code></pre>\n</example>\n"
+      "Summary": "<p>\n    A static <xref href=\"System.Boolean\" data-throw-if-not-resolved=\"false\"></xref> value.\n</p>\n<p>\n    Returns type is <xref href=\"System.Boolean\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<example>\n    This JSON example returns <code>true</code>:\n<pre><code class=\"lang-csharp\">{ \"$Boolean\": true }</code></pre>\n<pre><code sourcefile=\"api/BotManager.Runtime.Expressions.Boolean.yml\" sourcestartlinenumber=\"12\">Or even shorter:\n</code></pre>\n<pre><code class=\"lang-csharp\">true</code></pre>\n</example>\n"
     },
     {
       "type": "ManagedReference",
@@ -855,7 +883,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.Runtime.Expressions.Call",
-      "Summary": "<p>\nCalls a registered function and returns it's value. Use <xref href=\"BotManager.Runtime.Expressions.Function\" data-throw-if-not-resolved=\"false\"></xref> to register a function beforehand.\n</p>\n<p>\nReturns the value of the executed function.\n</p>\n<example>\nThis json example executes the user-defined function \"MyFunction\" and returns its value:\n<pre><code class=\"lang-csharp\">{ \"$Call\": \"MyFunction\" }</code></pre>\n</example>\n"
+      "Summary": "<p>\n    Calls a registered function and returns it's value. Use <xref href=\"BotManager.Runtime.Expressions.Function\" data-throw-if-not-resolved=\"false\"></xref> to register a function\n    beforehand.\n</p>\n<p>\n    Returns the value of the executed function.\n</p>\n<example>\n    This JSON example executes the user-defined function \"MyFunction\" and returns its value:\n<pre><code class=\"lang-csharp\">{ \"$Call\": \"MyFunction\" }</code></pre>\n</example>\n"
     },
     {
       "type": "ManagedReference",
@@ -869,7 +897,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.Runtime.Expressions.Choose",
-      "Summary": "<p>\nExecutes and returns a random item from this list.\n</p>\n<p>\nReturn type is the type of the chosen item.\n</p>\n<example>\nThis json example returns either <code>1</code>, <code>2</code> or <code>3</code> chosen randomly:\n<pre><code class=\"lang-csharp\">{ \"$Choose\": [ 1, 2, 3 ] }</code></pre>\n</example>\n"
+      "Summary": "<p>\n    Executes and returns a random item from this list.\n</p>\n<p>\n    Return type is the type of the chosen item.\n</p>\n<example>\n    This JSON example returns either <code>1</code>, <code>2</code> or <code>3</code> chosen randomly:\n<pre><code class=\"lang-csharp\">{ \"$Choose\": [ 1, 2, 3 ] }</code></pre>\n</example>\n"
     },
     {
       "type": "ManagedReference",
@@ -883,7 +911,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.Runtime.Expressions.Cooldown",
-      "Summary": "<p>\nExecutes the <xref href=\"BotManager.Runtime.Expressions.Cooldown.Action\" data-throw-if-not-resolved=\"false\"></xref> expression with a cooldown of <xref href=\"BotManager.Runtime.Expressions.Cooldown.Milliseconds\" data-throw-if-not-resolved=\"false\"></xref>. If this expression is\ncalled multiple times while the cooldown timer is still ticking down, then the <xref href=\"BotManager.Runtime.Expressions.Cooldown.Fallback\" data-throw-if-not-resolved=\"false\"></xref> branch is\nexecuted instead.\n</p>\n<p>\nThe cooldown timer is started before <xref href=\"BotManager.Runtime.Expressions.Cooldown.Action\" data-throw-if-not-resolved=\"false\"></xref> is executed. The time <xref href=\"BotManager.Runtime.Expressions.Cooldown.Action\" data-throw-if-not-resolved=\"false\"></xref> takes to run\nis ignored in the cooldown timer.\n</p>\n<p>\nReturns the value of the executed branch.\n</p>\n<example>\nThis json example will return <code>10</code>, but when called again withing 5 minutes will return <code>0</code>:\n<pre><code class=\"lang-csharp\">{ \"$Cooldown\": { \"Action\": 10, \"Fallback\": 0, \"Milliseconds\": 300000 } }</code></pre>\n</example>\n"
+      "Summary": "<p>\n    Executes the <xref href=\"BotManager.Runtime.Expressions.Cooldown.Action\" data-throw-if-not-resolved=\"false\"></xref> expression with a cooldown of <xref href=\"BotManager.Runtime.Expressions.Cooldown.Milliseconds\" data-throw-if-not-resolved=\"false\"></xref>. If this\n    expression is\n    called multiple times while the cooldown timer is still ticking down, then the <xref href=\"BotManager.Runtime.Expressions.Cooldown.Fallback\" data-throw-if-not-resolved=\"false\"></xref> branch\n    is\n    executed instead.\n</p>\n<p>\n    The cooldown timer is started before <xref href=\"BotManager.Runtime.Expressions.Cooldown.Action\" data-throw-if-not-resolved=\"false\"></xref> is executed. The time <xref href=\"BotManager.Runtime.Expressions.Cooldown.Action\" data-throw-if-not-resolved=\"false\"></xref> takes to\n    run\n    is ignored in the cooldown timer.\n</p>\n<p>\n    Returns the value of the executed branch.\n</p>\n<example>\n    This JSON example will return <code>10</code>, but when called again withing 5 minutes will return <code>0</code>:\n<pre><code class=\"lang-csharp\">{ \"$Cooldown\": { \"Action\": 10, \"Fallback\": 0, \"Milliseconds\": 300000 } }</code></pre>\n</example>\n"
     },
     {
       "type": "ManagedReference",
@@ -897,7 +925,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.Runtime.Expressions.Delay",
-      "Summary": "<p>\nHolds execution and waits the defined number of milliseconds.\n</p>\n<p>\nReturn type is <code>null</code>.\n</p>\n<example>\nThis json example waits three seconds and returns <code>null</code>:\n<pre><code class=\"lang-csharp\">{ \"$Delay\": 3000 }</code></pre>\n</example>\n"
+      "Summary": "<p>\n    Holds execution and waits the defined number of milliseconds.\n</p>\n<p>\n    Return type is <code>null</code>.\n</p>\n<example>\n    This JSON example waits three seconds and returns <code>null</code>:\n<pre><code class=\"lang-csharp\">{ \"$Delay\": 3000 }</code></pre>\n</example>\n"
     },
     {
       "type": "ManagedReference",
@@ -911,7 +939,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.Runtime.Expressions.Env",
-      "Summary": "<p>\nReturns the value of a variable from the system environment variables.\n</p>\n<p>\nReturn type is <xref href=\"System.String\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<example>\nThis json example returns the value of the environment variable \"MY_VAR\":\n<pre><code class=\"lang-csharp\">{ \"$Env\": \"MY_VAR\" }</code></pre>\n</example>\n"
+      "Summary": "<p>\n    Returns the value of a variable from the system environment variables.\n</p>\n<p>\n    Return type is <xref href=\"System.String\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<example>\n    This JSON example returns the value of the environment variable \"MY_VAR\":\n<pre><code class=\"lang-csharp\">{ \"$Env\": \"MY_VAR\" }</code></pre>\n</example>\n"
     },
     {
       "type": "ManagedReference",
@@ -925,7 +953,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.Runtime.Expressions.Equals",
-      "Summary": "<p>\nReturns a boolean value if <xref href=\"BotManager.Runtime.Expressions.Equals.A\" data-throw-if-not-resolved=\"false\"></xref> and <xref href=\"BotManager.Runtime.Expressions.Equals.B\" data-throw-if-not-resolved=\"false\"></xref> are equal.\n</p>\n<p>\nReturns type os <xref href=\"System.Boolean\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<example>\nThis json example returns <code>true</code>:\n<pre><code class=\"lang-csharp\">{ \"$Equals\": { \"A\": 10, \"B\": 10 } }</code></pre>\n<p sourcefile=\"api/BotManager.Runtime.Expressions.Equals.yml\" sourcestartlinenumber=\"12\">This json example returns <code>false</code>:</p>\n<pre><code class=\"lang-csharp\">{ \"$Equals\": { \"A\": 10, \"B\": 100 } }</code></pre>\n</example>\n"
+      "Summary": "<p>\n    Returns a boolean value if <xref href=\"BotManager.Runtime.Expressions.Equals.A\" data-throw-if-not-resolved=\"false\"></xref> and <xref href=\"BotManager.Runtime.Expressions.Equals.B\" data-throw-if-not-resolved=\"false\"></xref> are equal.\n</p>\n<p>\n    Returns type os <xref href=\"System.Boolean\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<example>\n    This JSON example returns <code>true</code>:\n<pre><code class=\"lang-csharp\">{ \"$Equals\": { \"A\": 10, \"B\": 10 } }</code></pre>\n<pre><code sourcefile=\"api/BotManager.Runtime.Expressions.Equals.yml\" sourcestartlinenumber=\"12\">This JSON example returns &lt;code&gt;false&lt;/code&gt;:\n</code></pre>\n<pre><code class=\"lang-csharp\">{ \"$Equals\": { \"A\": 10, \"B\": 100 } }</code></pre>\n</example>\n"
     },
     {
       "type": "ManagedReference",
@@ -939,7 +967,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.Runtime.Expressions.Error",
-      "Summary": "<p>\nWrites a log message to the error output.\n</p>\n<p>\nReturn type is <code>null</code>.\n</p>\n<example>\nThis json example writes an error to the output and returns <code>null</code>:\n<pre><code class=\"lang-csharp\">{ \"$Error\": \"This is an error!\" }</code></pre>\n</example>\n"
+      "Summary": "<p>\n    Writes a log message to the error output.\n</p>\n<p>\n    Return type is <code>null</code>.\n</p>\n<example>\n    This JSON example writes an error to the output and returns <code>null</code>:\n<pre><code class=\"lang-csharp\">{ \"$Error\": \"This is an error!\" }</code></pre>\n</example>\n"
     },
     {
       "type": "ManagedReference",
@@ -953,7 +981,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.Runtime.Expressions.Format",
-      "Summary": "<p>\nFormats a string by using <xref href=\"System.String.Format(System.String%2cSystem.Object%5b%5d)\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<p>\nReturn type is <xref href=\"System.String\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<example>\nThis json example returns <code>\"Hello World! 1 + 2 = 3\"</code>:\n<pre><code class=\"lang-csharp\">{ \"$Format\": { \"Text\": \"Hello {0}! {1} + {2} = {3}\", \"Parameters\": [ \"World\", 1, 2, 3 ] } }</code></pre>\n</example>\n"
+      "Summary": "<p>\n    Formats a string by using <xref href=\"System.String.Format(System.String%2cSystem.Object%5b%5d)\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<p>\n    Return type is <xref href=\"System.String\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<example>\n    This JSON example returns <code>\"Hello World! 1 + 2 = 3\"</code>:\n<pre><code class=\"lang-csharp\">{ \"$Format\": { \"Text\": \"Hello {0}! {1} + {2} = {3}\", \"Parameters\": [ \"World\", 1, 2, 3 ] } }</code></pre>\n</example>\n"
     },
     {
       "type": "ManagedReference",
@@ -967,7 +995,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.Runtime.Expressions.Function",
-      "Summary": "<p>\nRegisters a new function in the runtime context. Use <xref href=\"BotManager.Runtime.Expressions.Call\" data-throw-if-not-resolved=\"false\"></xref> to execute it later.\n</p>\n<p>\nReturn type is <code>null</code>.\n</p>\n<example>\nThis json example executes registers a user-defined function \"MyFunction\":\n<pre><code class=\"lang-csharp\">{ \"$Function\": { \"Name\": \"MyFunction\", \"Action\": 10 } }</code></pre>\n</example>\n"
+      "Summary": "<p>\n    Registers a new function in the runtime context. Use <xref href=\"BotManager.Runtime.Expressions.Call\" data-throw-if-not-resolved=\"false\"></xref> to execute it later.\n</p>\n<p>\n    Return type is <code>null</code>.\n</p>\n<example>\n    This JSON example executes registers a user-defined function \"MyFunction\":\n<pre><code class=\"lang-csharp\">{ \"$Function\": { \"Name\": \"MyFunction\", \"Action\": 10 } }</code></pre>\n</example>\n"
     },
     {
       "type": "ManagedReference",
@@ -981,7 +1009,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.Runtime.Expressions.Get",
-      "Summary": "<p>\nReturns the value of a variable from the current <xref href=\"BotManager.Runtime.RuntimeContext\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<p>\nReturn type is the type of the variable.\n</p>\n<example>\nThis json example returns the value of the \"MyVar\" variable:\n<pre><code class=\"lang-csharp\">{ \"$Get\": \"MyVar\" }</code></pre>\n</example>\n"
+      "Summary": "<p>\n    Returns the value of a variable from the current <xref href=\"BotManager.Runtime.RuntimeContext\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<p>\n    Return type is the type of the variable.\n</p>\n<example>\n    This JSON example returns the value of the \"MyVar\" variable:\n<pre><code class=\"lang-csharp\">{ \"$Get\": \"MyVar\" }</code></pre>\n</example>\n"
     },
     {
       "type": "ManagedReference",
@@ -995,7 +1023,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.Runtime.Expressions.If",
-      "Summary": "<p>\nExecutes the <xref href=\"BotManager.Runtime.Expressions.If.Then\" data-throw-if-not-resolved=\"false\"></xref> expression if <xref href=\"BotManager.Runtime.Expressions.If.Condition\" data-throw-if-not-resolved=\"false\"></xref> returns <code>true</code>.\nOtherwise <xref href=\"BotManager.Runtime.Expressions.If.Else\" data-throw-if-not-resolved=\"false\"></xref> is executed.\n</p>\n<p>\nReturns the value of the executed branch.\n</p>\n<example>\nThis json example returns <code>10</code>:\n<pre><code class=\"lang-csharp\">{ \"$If\": { \"Condition\": true, \"Then\": 10, \"Else\": 20 } }</code></pre>\n<p sourcefile=\"api/BotManager.Runtime.Expressions.If.yml\" sourcestartlinenumber=\"13\">This json example returns <code>20</code>:</p>\n<pre><code class=\"lang-csharp\">{ \"$If\": { \"Condition\": false, \"Then\": 10, \"Else\": 20 } }</code></pre>\n</example>\n"
+      "Summary": "<p>\n    Executes the <xref href=\"BotManager.Runtime.Expressions.If.Then\" data-throw-if-not-resolved=\"false\"></xref> expression if <xref href=\"BotManager.Runtime.Expressions.If.Condition\" data-throw-if-not-resolved=\"false\"></xref> returns <code>true</code>.\n    Otherwise <xref href=\"BotManager.Runtime.Expressions.If.Else\" data-throw-if-not-resolved=\"false\"></xref> is executed.\n</p>\n<p>\n    Returns the value of the executed branch.\n</p>\n<example>\n    This JSON example returns <code>10</code>:\n<pre><code class=\"lang-csharp\">{ \"$If\": { \"Condition\": true, \"Then\": 10, \"Else\": 20 } }</code></pre>\n<pre><code sourcefile=\"api/BotManager.Runtime.Expressions.If.yml\" sourcestartlinenumber=\"13\">This JSON example returns &lt;code&gt;20&lt;/code&gt;:\n</code></pre>\n<pre><code class=\"lang-csharp\">{ \"$If\": { \"Condition\": false, \"Then\": 10, \"Else\": 20 } }</code></pre>\n</example>\n"
     },
     {
       "type": "ManagedReference",
@@ -1009,7 +1037,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.Runtime.Expressions.In",
-      "Summary": "<p>\nReturns a boolean value if <xref href=\"BotManager.Runtime.Expressions.In.Value\" data-throw-if-not-resolved=\"false\"></xref> is equal to at least one item in <xref href=\"BotManager.Runtime.Expressions.In.List\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<p>\nReturn type is <xref href=\"System.Boolean\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<example>\nThis json example returns <code>true</code>:\n<pre><code class=\"lang-csharp\">{ \"$In\": { \"Value\": 10, \"List\": [ 1, 2, 10 ] } }</code></pre>\n<p sourcefile=\"api/BotManager.Runtime.Expressions.In.yml\" sourcestartlinenumber=\"12\">This json example returns <code>false</code>:</p>\n<pre><code class=\"lang-csharp\">{ \"$In\": { \"Value\": 10, \"List\": [ 1, 2, 3 ] } }</code></pre>\n</example>\n"
+      "Summary": "<p>\n    Returns a boolean value if <xref href=\"BotManager.Runtime.Expressions.In.Value\" data-throw-if-not-resolved=\"false\"></xref> is equal to at least one item in <xref href=\"BotManager.Runtime.Expressions.In.List\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<p>\n    Return type is <xref href=\"System.Boolean\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<example>\n    This JSON example returns <code>true</code>:\n<pre><code class=\"lang-csharp\">{ \"$In\": { \"Value\": 10, \"List\": [ 1, 2, 10 ] } }</code></pre>\n<pre><code sourcefile=\"api/BotManager.Runtime.Expressions.In.yml\" sourcestartlinenumber=\"12\">This JSON example returns &lt;code&gt;false&lt;/code&gt;:\n</code></pre>\n<pre><code class=\"lang-csharp\">{ \"$In\": { \"Value\": 10, \"List\": [ 1, 2, 3 ] } }</code></pre>\n</example>\n"
     },
     {
       "type": "ManagedReference",
@@ -1023,7 +1051,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.Runtime.Expressions.Include",
-      "Summary": "<p>\nIncludes and executes an external json config.\nThe included file is only read and parsed once on the first execution.\n</p>\n<p>\nReturns the value that is returned by the executed file.\n</p>\n<example>\nThis json example executes the expression in the \"inc.json\" file and returns its value:\n<pre><code class=\"lang-csharp\">{ \"$Include\": \"inc.json\" }</code></pre>\n</example>\n"
+      "Summary": "<p>\n    Includes and executes an external JSON config.\n    The included file is only read and parsed once on the first execution.\n</p>\n<p>\n    Returns the value that is returned by the executed file.\n</p>\n<example>\n    This JSON example executes the expression in the \"inc.json\" file and returns its value:\n<pre><code class=\"lang-csharp\">{ \"$Include\": \"inc.json\" }</code></pre>\n</example>\n"
     },
     {
       "type": "ManagedReference",
@@ -1037,7 +1065,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.Runtime.Expressions.Info",
-      "Summary": "<p>\nWrites a log message to the standard output.\n</p>\n<p>\nReturn type is <code>null</code>.\n</p>\n<example>\nThis json example writes an info message to the output and returns <code>null</code>:\n<pre><code class=\"lang-csharp\">{ \"$Info\": \"This is an info!\" }</code></pre>\n</example>\n"
+      "Summary": "<p>\n    Writes a log message to the standard output.\n</p>\n<p>\n    Return type is <code>null</code>.\n</p>\n<example>\n    This JSON example writes an info message to the output and returns <code>null</code>:\n<pre><code class=\"lang-csharp\">{ \"$Info\": \"This is an info!\" }</code></pre>\n</example>\n"
     },
     {
       "type": "ManagedReference",
@@ -1051,7 +1079,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.Runtime.Expressions.Int32",
-      "Summary": "<p>\nA static <xref href=\"System.Int32\" data-throw-if-not-resolved=\"false\"></xref> value.\n</p>\n<p>\nReturn type is <xref href=\"System.Int32\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<example>\nThis json example returns <code>10</code>:\n<pre><code class=\"lang-csharp\">{ \"$Int32\": 10 }</code></pre>\n<p sourcefile=\"api/BotManager.Runtime.Expressions.Int32.yml\" sourcestartlinenumber=\"12\">Or even shorter:</p>\n<pre><code class=\"lang-csharp\">10</code></pre>\n</example>\n"
+      "Summary": "<p>\n    A static <xref href=\"System.Int32\" data-throw-if-not-resolved=\"false\"></xref> value.\n</p>\n<p>\n    Return type is <xref href=\"System.Int32\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<example>\n    This JSON example returns <code>10</code>:\n<pre><code class=\"lang-csharp\">{ \"$Int32\": 10 }</code></pre>\n<pre><code sourcefile=\"api/BotManager.Runtime.Expressions.Int32.yml\" sourcestartlinenumber=\"12\">Or even shorter:\n</code></pre>\n<pre><code class=\"lang-csharp\">10</code></pre>\n</example>\n"
     },
     {
       "type": "ManagedReference",
@@ -1065,7 +1093,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.Runtime.Expressions.Int64",
-      "Summary": "<p>\nA static <xref href=\"System.Int64\" data-throw-if-not-resolved=\"false\"></xref> value.\n</p>\n<p>\nReturn type is <xref href=\"System.Int64\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<example>\nThis json example returns <code>10</code>:\n<pre><code class=\"lang-csharp\">{ \"$Int64\": 10 }</code></pre>\n</example>\n"
+      "Summary": "<p>\n    A static <xref href=\"System.Int64\" data-throw-if-not-resolved=\"false\"></xref> value.\n</p>\n<p>\n    Return type is <xref href=\"System.Int64\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<example>\n    This JSON example returns <code>10</code>:\n<pre><code class=\"lang-csharp\">{ \"$Int64\": 10 }</code></pre>\n</example>\n"
     },
     {
       "type": "ManagedReference",
@@ -1079,7 +1107,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.Runtime.Expressions.List",
-      "Summary": "<p>\nA list of <xref href=\"BotManager.Runtime.IExpression\" data-throw-if-not-resolved=\"false\"></xref> that will be executed sequentially.\nThe returned values of the expressions is returns as an array if <code>returnType</code> is not set to null.\n</p>\n<p>\nReturn type is <xref href=\"System.Array\" data-throw-if-not-resolved=\"false\"></xref> or <code>null</code>.\n</p>\n<example>\nThis json example returns a list with the values <code>1</code>, <code>2</code>, <code>3</code>:\n<pre><code class=\"lang-csharp\">[ 1, 2, 3 ]</code></pre>\n</example>\n"
+      "Summary": "<p>\n    A list of <xref href=\"BotManager.Runtime.IExpression\" data-throw-if-not-resolved=\"false\"></xref> that will be executed sequentially.\n    The returned values of the expressions is returns as an array if <code>returnType</code> is not set to null.\n</p>\n<p>\n    Return type is <xref href=\"System.Array\" data-throw-if-not-resolved=\"false\"></xref> or <code>null</code>.\n</p>\n<example>\n    This JSON example returns a list with the values <code>1</code>, <code>2</code>, <code>3</code>:\n<pre><code class=\"lang-csharp\">[ 1, 2, 3 ]</code></pre>\n</example>\n"
     },
     {
       "type": "ManagedReference",
@@ -1093,7 +1121,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.Runtime.Expressions.Not",
-      "Summary": "<p>\nInverts the given boolean expression.\n</p>\n<p>\nReturn type is <xref href=\"System.Boolean\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<example>\nThis json example returns <code>false</code>:\n<pre><code class=\"lang-csharp\">{ \"$Not\": true }</code></pre>\n<p sourcefile=\"api/BotManager.Runtime.Expressions.Not.yml\" sourcestartlinenumber=\"12\">This json example returns <code>true</code>:</p>\n<pre><code class=\"lang-csharp\">{ \"$Not\": false }</code></pre>\n</example>\n"
+      "Summary": "<p>\n    Inverts the given boolean expression.\n</p>\n<p>\n    Return type is <xref href=\"System.Boolean\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<example>\n    This JSON example returns <code>false</code>:\n<pre><code class=\"lang-csharp\">{ \"$Not\": true }</code></pre>\n<pre><code sourcefile=\"api/BotManager.Runtime.Expressions.Not.yml\" sourcestartlinenumber=\"12\">This JSON example returns &lt;code&gt;true&lt;/code&gt;:\n</code></pre>\n<pre><code class=\"lang-csharp\">{ \"$Not\": false }</code></pre>\n</example>\n"
     },
     {
       "type": "ManagedReference",
@@ -1107,7 +1135,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.Runtime.Expressions.Null",
-      "Summary": "<p>\nA static <code>null</code> value.\n</p>\n<p>\nReturn type is <xref href=\"System.Object\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<example>\nThis json example returns <code>null</code>:\n<pre><code class=\"lang-csharp\">null</code></pre>\n</example>\n"
+      "Summary": "<p>\n    A static <code>null</code> value.\n</p>\n<p>\n    Return type is <xref href=\"System.Object\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<example>\n    This JSON example returns <code>null</code>:\n<pre><code class=\"lang-csharp\">null</code></pre>\n</example>\n"
     },
     {
       "type": "ManagedReference",
@@ -1121,7 +1149,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.Runtime.Expressions.Or",
-      "Summary": "<p>\nLogical or operator. It returns <code>true</code> if any expression in this list is <code>true</code> or if the list is empty.\nExecution is stopped, once the first entry returns <code>true</code>.\n</p>\n<p>\nReturn type is <xref href=\"System.Boolean\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<example>\nThis json example returns <code>true</code>:\n<pre><code class=\"lang-csharp\">{ \"$Or\": [ true, false ] }</code></pre>\n<p sourcefile=\"api/BotManager.Runtime.Expressions.Or.yml\" sourcestartlinenumber=\"13\">This json example returns <code>false</code>:</p>\n<pre><code class=\"lang-csharp\">{ \"$Or\": [ false, false ] }</code></pre>\n</example>\n"
+      "Summary": "<p>\n    Logical or operator. It returns <code>true</code> if any expression in this list is <code>true</code> or if the list is\n    empty.\n    Execution is stopped, once the first entry returns <code>true</code>.\n</p>\n<p>\n    Return type is <xref href=\"System.Boolean\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<example>\n    This JSON example returns <code>true</code>:\n<pre><code class=\"lang-csharp\">{ \"$Or\": [ true, false ] }</code></pre>\n<pre><code sourcefile=\"api/BotManager.Runtime.Expressions.Or.yml\" sourcestartlinenumber=\"14\">This JSON example returns &lt;code&gt;false&lt;/code&gt;:\n</code></pre>\n<pre><code class=\"lang-csharp\">{ \"$Or\": [ false, false ] }</code></pre>\n</example>\n"
     },
     {
       "type": "ManagedReference",
@@ -1135,7 +1163,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.Runtime.Expressions.Set",
-      "Summary": "<p>\nSets a variable in the current <xref href=\"BotManager.Runtime.RuntimeContext\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<p>\nReturns type is the type of the variable.\n</p>\n<example>\nThis json example set the variable \"MyVar\" to <code>10</code> and returns this value:\n<pre><code class=\"lang-csharp\">{ \"$Set\": { \"Name\": \"MyVar\", \"Value\": 10 } }</code></pre>\n</example>\n"
+      "Summary": "<p>\n    Sets a variable in the current <xref href=\"BotManager.Runtime.RuntimeContext\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<p>\n    Returns type is the type of the variable.\n</p>\n<example>\n    This JSON example set the variable \"MyVar\" to <code>10</code> and returns this value:\n<pre><code class=\"lang-csharp\">{ \"$Set\": { \"Name\": \"MyVar\", \"Value\": 10 } }</code></pre>\n</example>\n"
     },
     {
       "type": "ManagedReference",
@@ -1149,7 +1177,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.Runtime.Expressions.String",
-      "Summary": "<p>\nA static <xref href=\"System.String\" data-throw-if-not-resolved=\"false\"></xref> value.\n</p>\n<p>\nReturns type is <xref href=\"System.String\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<example>\nThis json example returns <code>\"Hello\"</code>:\n<pre><code class=\"lang-csharp\">{ \"$String\": \"Hello\" }</code></pre>\n<p sourcefile=\"api/BotManager.Runtime.Expressions.String.yml\" sourcestartlinenumber=\"12\">Or even shorter:</p>\n<pre><code class=\"lang-csharp\">\"Hello\"</code></pre>\n</example>\n"
+      "Summary": "<p>\n    A static <xref href=\"System.String\" data-throw-if-not-resolved=\"false\"></xref> value.\n</p>\n<p>\n    Returns type is <xref href=\"System.String\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<example>\n    This JSON example returns <code>\"Hello\"</code>:\n<pre><code class=\"lang-csharp\">{ \"$String\": \"Hello\" }</code></pre>\n<pre><code sourcefile=\"api/BotManager.Runtime.Expressions.String.yml\" sourcestartlinenumber=\"12\">Or even shorter:\n</code></pre>\n<pre><code class=\"lang-csharp\">\"Hello\"</code></pre>\n</example>\n"
     },
     {
       "type": "ManagedReference",
@@ -1163,7 +1191,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.Runtime.Expressions.Try",
-      "Summary": "<p>\nTrys to execute the <xref href=\"BotManager.Runtime.Expressions.Try.Expression\" data-throw-if-not-resolved=\"false\"></xref> and handles any exceptions. If an exception is throw while executing\n<xref href=\"BotManager.Runtime.Expressions.Try.Expression\" data-throw-if-not-resolved=\"false\"></xref>, it will write the <xref href=\"System.Exception\" data-throw-if-not-resolved=\"false\"></xref> to 'exception' in the current\n<xref href=\"BotManager.Runtime.RuntimeContext\" data-throw-if-not-resolved=\"false\"></xref> and then run the <xref href=\"BotManager.Runtime.Expressions.Try.Catch\" data-throw-if-not-resolved=\"false\"></xref> expression.\n</p>\n<p>\nReturns the value of the executed branch.\n</p>\n<example>\nThis json example returns <code>10</code>:\n<pre><code class=\"lang-csharp\">{ \"$Try\": { \"Expression\": 10, \"Catch\": -10 } }</code></pre>\n</example>\n"
+      "Summary": "<p>\n    Trys to execute the <xref href=\"BotManager.Runtime.Expressions.Try.Expression\" data-throw-if-not-resolved=\"false\"></xref> and handles any exceptions. If an exception is throw while\n    executing\n    <xref href=\"BotManager.Runtime.Expressions.Try.Expression\" data-throw-if-not-resolved=\"false\"></xref>, it will write the <xref href=\"System.Exception\" data-throw-if-not-resolved=\"false\"></xref> to 'exception' in the current\n    <xref href=\"BotManager.Runtime.RuntimeContext\" data-throw-if-not-resolved=\"false\"></xref> and then run the <xref href=\"BotManager.Runtime.Expressions.Try.Catch\" data-throw-if-not-resolved=\"false\"></xref> expression.\n</p>\n<p>\n    Returns the value of the executed branch.\n</p>\n<example>\n    This JSON example returns <code>10</code>:\n<pre><code class=\"lang-csharp\">{ \"$Try\": { \"Expression\": 10, \"Catch\": -10 } }</code></pre>\n</example>\n"
     },
     {
       "type": "ManagedReference",
@@ -1177,7 +1205,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.Runtime.Expressions.UInt32",
-      "Summary": "<p>\nA static <xref href=\"System.UInt32\" data-throw-if-not-resolved=\"false\"></xref> value.\n</p>\n<p>\nReturn type is <xref href=\"System.UInt32\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<example>\nThis json example returns <code>10</code>:\n<pre><code class=\"lang-csharp\">{ \"$UInt32\": 10 }</code></pre>\n</example>\n"
+      "Summary": "<p>\n    A static <xref href=\"System.UInt32\" data-throw-if-not-resolved=\"false\"></xref> value.\n</p>\n<p>\n    Return type is <xref href=\"System.UInt32\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<example>\n    This JSON example returns <code>10</code>:\n<pre><code class=\"lang-csharp\">{ \"$UInt32\": 10 }</code></pre>\n</example>\n"
     },
     {
       "type": "ManagedReference",
@@ -1191,7 +1219,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.Runtime.Expressions.UInt64",
-      "Summary": "<p>\nA static <xref href=\"System.UInt64\" data-throw-if-not-resolved=\"false\"></xref> value.\n</p>\n<p>\nReturn type is <xref href=\"System.UInt64\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<example>\nThis json example returns <code>10</code>:\n<pre><code class=\"lang-csharp\">{ \"$UInt64\": 10 }</code></pre>\n</example>\n"
+      "Summary": "<p>\n    A static <xref href=\"System.UInt64\" data-throw-if-not-resolved=\"false\"></xref> value.\n</p>\n<p>\n    Return type is <xref href=\"System.UInt64\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<example>\n    This JSON example returns <code>10</code>:\n<pre><code class=\"lang-csharp\">{ \"$UInt64\": 10 }</code></pre>\n</example>\n"
     },
     {
       "type": "ManagedReference",
@@ -1219,7 +1247,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.Runtime.IExpression",
-      "Summary": "<p sourcefile=\"api/BotManager.Runtime.IExpression.yml\" sourcestartlinenumber=\"1\">The expression interface defines one operation that can be serialized in a json file.\nUse the <xref href=\"BotManager.Runtime.RuntimeContext\" data-throw-if-not-resolved=\"false\"></xref> to execute these expressions.</p>\n"
+      "Summary": "<p sourcefile=\"api/BotManager.Runtime.IExpression.yml\" sourcestartlinenumber=\"1\">The expression interface defines one operation that can be serialized in a JSON file.\nUse the <xref href=\"BotManager.Runtime.RuntimeContext\" data-throw-if-not-resolved=\"false\"></xref> to execute these expressions.</p>\n"
     },
     {
       "type": "ManagedReference",

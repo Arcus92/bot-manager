@@ -5,8 +5,9 @@
       <title>Class Cooldown </title>
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
       <meta name="title" content="Class Cooldown ">
-      
-      <meta name="description" content="Executes the  expression with a cooldown of . If this expression is called multiple times while the cooldown timer is still ticking down, then the  branch is executed instead.   The cooldown timer is started before  is executed. The time  takes to run is ignored in the cooldown timer.   Returns the value of the executed branch.   This json example will return 10, but when called again withing 5 minutes will return 0: { &quot;$Cooldown&quot;: { &quot;Action&quot;: 10, &quot;Fallback&quot;: 0, &quot;Milliseconds&quot;: 300000 } }">
+
+    <meta content="Executes the  expression with a cooldown of . If this     expression is     called multiple times while the cooldown timer is still ticking down, then the  branch     is     executed instead.       The cooldown timer is started before  is executed. The time  takes to     run     is ignored in the cooldown timer.       Returns the value of the executed branch.       This JSON example will return 10, but when called again withing 5 minutes will return 0: { &quot;$Cooldown&quot;: { &quot;Action&quot;: 10, &quot;Fallback&quot;: 0, &quot;Milliseconds&quot;: 300000 } }"
+          name="description">
       <link rel="icon" href="../favicon.ico">
       <link rel="stylesheet" href="../public/docfx.min.css">
       <link rel="stylesheet" href="../public/main.css">
@@ -23,16 +24,16 @@
       <meta name="loc:tocFilter" content="Filter by title">
       <meta name="loc:nextArticle" content="Next">
       <meta name="loc:prevArticle" content="Previous">
-      <meta content="Previous" name="loc:pagePrev">
-      <meta content="Next" name="loc:pageNext">
-      <meta content="Anchor" name="loc:anchor">
+    <meta content="Previous" name="loc:pagePrev">
+    <meta content="Next" name="loc:pageNext">
+    <meta content="Anchor" name="loc:anchor">
       <meta name="loc:themeLight" content="Light">
       <meta name="loc:themeDark" content="Dark">
       <meta name="loc:themeAuto" content="Auto">
       <meta name="loc:changeTheme" content="Change theme">
-      <meta content="Change version" name="loc:changeVersion">
-      <meta content="Change locale" name="loc:changeLocale">
-      <meta content="Change moniker" name="loc:changeMoniker">
+    <meta content="Change version" name="loc:changeVersion">
+    <meta content="Change locale" name="loc:changeLocale">
+    <meta content="Change moniker" name="loc:changeMoniker">
       <meta name="loc:copy" content="Copy">
       <meta name="loc:downloadPdf" content="Download PDF">
 
@@ -91,35 +92,48 @@
 
 
   <h1 id="BotManager_Runtime_Expressions_Cooldown" data-uid="BotManager.Runtime.Expressions.Cooldown" class="text-break">
-      <span dir="auto">Class Cooldown</span>
-      <a class="header-action link-secondary" href="https://github.com/Arcus92/bot-manager/blob/af12bbc25392f66c121c22c8592b0252cce6e40d/BotManager.Runtime/Expressions/Cooldown.cs"
-         title="View Source"><i
-              class="bi bi-code-slash"></i></a>
+    <span dir="auto">Class Cooldown</span>
+    <a class="header-action link-secondary" href="https://github.com/Arcus92/bot-manager/blob/4ba00753947a1ba9f384ba2d6f74f9d4bb7929cc/BotManager.Runtime/Expressions/Cooldown.cs"
+       title="View Source"><i
+            class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
-      <dl>
-          <dt>Namespace</dt>
-          <dd><span class="xref">BotManager</span>.<a class="xref" href="BotManager.Runtime.html">Runtime</a>.<a
-                  class="xref" href="BotManager.Runtime.Expressions.html">Expressions</a></dd>
-      </dl>
+    <dl>
+      <dt>Namespace</dt>
+      <dd><span class="xref">BotManager</span>.<a class="xref" href="BotManager.Runtime.html">Runtime</a>.<a
+              class="xref" href="BotManager.Runtime.Expressions.html">Expressions</a></dd>
+    </dl>
   <dl><dt>Assembly</dt><dd>BotManager.Runtime.dll</dd></dl>
   </div>
 
   <div class="markdown summary"><p>
-Executes the <a class="xref" href="BotManager.Runtime.Expressions.Cooldown.html#BotManager_Runtime_Expressions_Cooldown_Action">Action</a> expression with a cooldown of <a class="xref" href="BotManager.Runtime.Expressions.Cooldown.html#BotManager_Runtime_Expressions_Cooldown_Milliseconds">Milliseconds</a>. If this expression is
-called multiple times while the cooldown timer is still ticking down, then the <a class="xref" href="BotManager.Runtime.Expressions.Cooldown.html#BotManager_Runtime_Expressions_Cooldown_Fallback">Fallback</a> branch is
-executed instead.
+    Executes the <a class="xref"
+                    href="BotManager.Runtime.Expressions.Cooldown.html#BotManager_Runtime_Expressions_Cooldown_Action">Action</a>
+    expression with a cooldown of <a class="xref"
+                                     href="BotManager.Runtime.Expressions.Cooldown.html#BotManager_Runtime_Expressions_Cooldown_Milliseconds">Milliseconds</a>.
+    If this
+    expression is
+    called multiple times while the cooldown timer is still ticking down, then the <a class="xref"
+                                                                                      href="BotManager.Runtime.Expressions.Cooldown.html#BotManager_Runtime_Expressions_Cooldown_Fallback">Fallback</a>
+    branch
+    is
+    executed instead.
 </p>
 <p>
-The cooldown timer is started before <a class="xref" href="BotManager.Runtime.Expressions.Cooldown.html#BotManager_Runtime_Expressions_Cooldown_Action">Action</a> is executed. The time <a class="xref" href="BotManager.Runtime.Expressions.Cooldown.html#BotManager_Runtime_Expressions_Cooldown_Action">Action</a> takes to run
-is ignored in the cooldown timer.
+  The cooldown timer is started before <a class="xref"
+                                          href="BotManager.Runtime.Expressions.Cooldown.html#BotManager_Runtime_Expressions_Cooldown_Action">Action</a>
+  is executed. The time <a class="xref"
+                           href="BotManager.Runtime.Expressions.Cooldown.html#BotManager_Runtime_Expressions_Cooldown_Action">Action</a>
+  takes to
+  run
+  is ignored in the cooldown timer.
 </p>
 <p>
-Returns the value of the executed branch.
+  Returns the value of the executed branch.
 </p>
 <example>
-This json example will return <code>10</code>, but when called again withing 5 minutes will return <code>0</code>:
+  This JSON example will return <code>10</code>, but when called again withing 5 minutes will return <code>0</code>:
 <pre><code class="lang-csharp">{ "$Cooldown": { "Action": 10, "Fallback": 0, "Milliseconds": 300000 } }</code></pre>
 </example>
 </div>
@@ -180,14 +194,14 @@ This json example will return <code>10</code>, but when called again withing 5 m
 </h2>
 
 
-            <a data-overload
-               data-uid="BotManager.Runtime.Expressions.Cooldown.#ctor*" id="BotManager_Runtime_Expressions_Cooldown__ctor_"></a>
+          <a data-overload
+             data-uid="BotManager.Runtime.Expressions.Cooldown.#ctor*" id="BotManager_Runtime_Expressions_Cooldown__ctor_"></a>
 
   <h3 id="BotManager_Runtime_Expressions_Cooldown__ctor" data-uid="BotManager.Runtime.Expressions.Cooldown.#ctor">
-      <span dir="auto">Cooldown()</span>
-      <a class="header-action link-secondary" href="https://github.com/Arcus92/bot-manager/blob/af12bbc25392f66c121c22c8592b0252cce6e40d/BotManager.Runtime/Expressions/Cooldown.cs"
-         title="View Source"><i
-              class="bi bi-code-slash"></i></a>
+    <span dir="auto">Cooldown()</span>
+    <a class="header-action link-secondary" href="https://github.com/Arcus92/bot-manager/blob/4ba00753947a1ba9f384ba2d6f74f9d4bb7929cc/BotManager.Runtime/Expressions/Cooldown.cs"
+       title="View Source"><i
+            class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -213,14 +227,14 @@ This json example will return <code>10</code>, but when called again withing 5 m
 </h2>
 
 
-            <a data-overload
-               data-uid="BotManager.Runtime.Expressions.Cooldown.Action*" id="BotManager_Runtime_Expressions_Cooldown_Action_"></a>
+          <a data-overload
+             data-uid="BotManager.Runtime.Expressions.Cooldown.Action*" id="BotManager_Runtime_Expressions_Cooldown_Action_"></a>
 
   <h3 id="BotManager_Runtime_Expressions_Cooldown_Action" data-uid="BotManager.Runtime.Expressions.Cooldown.Action">
-      <span dir="auto">Action</span>
-      <a class="header-action link-secondary" href="https://github.com/Arcus92/bot-manager/blob/af12bbc25392f66c121c22c8592b0252cce6e40d/BotManager.Runtime/Expressions/Cooldown.cs"
-         title="View Source"><i
-              class="bi bi-code-slash"></i></a>
+    <span dir="auto">Action</span>
+    <a class="header-action link-secondary" href="https://github.com/Arcus92/bot-manager/blob/4ba00753947a1ba9f384ba2d6f74f9d4bb7929cc/BotManager.Runtime/Expressions/Cooldown.cs"
+       title="View Source"><i
+            class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets and sets the main expression to execute when no cooldown timer is ticking.</p>
@@ -242,14 +256,14 @@ This json example will return <code>10</code>, but when called again withing 5 m
   </dl>
 
 
-            <a data-overload
-               data-uid="BotManager.Runtime.Expressions.Cooldown.Fallback*" id="BotManager_Runtime_Expressions_Cooldown_Fallback_"></a>
+          <a data-overload
+             data-uid="BotManager.Runtime.Expressions.Cooldown.Fallback*" id="BotManager_Runtime_Expressions_Cooldown_Fallback_"></a>
 
   <h3 id="BotManager_Runtime_Expressions_Cooldown_Fallback" data-uid="BotManager.Runtime.Expressions.Cooldown.Fallback">
-      <span dir="auto">Fallback</span>
-      <a class="header-action link-secondary" href="https://github.com/Arcus92/bot-manager/blob/af12bbc25392f66c121c22c8592b0252cce6e40d/BotManager.Runtime/Expressions/Cooldown.cs"
-         title="View Source"><i
-              class="bi bi-code-slash"></i></a>
+    <span dir="auto">Fallback</span>
+    <a class="header-action link-secondary" href="https://github.com/Arcus92/bot-manager/blob/4ba00753947a1ba9f384ba2d6f74f9d4bb7929cc/BotManager.Runtime/Expressions/Cooldown.cs"
+       title="View Source"><i
+            class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets and sets the optional fallback expression that is executed when a the cooldown timer is still ticking down.</p>
@@ -271,14 +285,14 @@ This json example will return <code>10</code>, but when called again withing 5 m
   </dl>
 
 
-            <a data-overload
-               data-uid="BotManager.Runtime.Expressions.Cooldown.Milliseconds*" id="BotManager_Runtime_Expressions_Cooldown_Milliseconds_"></a>
+          <a data-overload
+             data-uid="BotManager.Runtime.Expressions.Cooldown.Milliseconds*" id="BotManager_Runtime_Expressions_Cooldown_Milliseconds_"></a>
 
   <h3 id="BotManager_Runtime_Expressions_Cooldown_Milliseconds" data-uid="BotManager.Runtime.Expressions.Cooldown.Milliseconds">
-      <span dir="auto">Milliseconds</span>
-      <a class="header-action link-secondary" href="https://github.com/Arcus92/bot-manager/blob/af12bbc25392f66c121c22c8592b0252cce6e40d/BotManager.Runtime/Expressions/Cooldown.cs"
-         title="View Source"><i
-              class="bi bi-code-slash"></i></a>
+    <span dir="auto">Milliseconds</span>
+    <a class="header-action link-secondary" href="https://github.com/Arcus92/bot-manager/blob/4ba00753947a1ba9f384ba2d6f74f9d4bb7929cc/BotManager.Runtime/Expressions/Cooldown.cs"
+       title="View Source"><i
+            class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets and sets the number of milliseconds for the cooldown timer.</p>
@@ -311,18 +325,21 @@ public IExpression? Milliseconds { get; set; }</code></pre>
 </h2>
 
 
-            <a data-overload
-               data-uid="BotManager.Runtime.Expressions.Cooldown.ExecuteAsync*" id="BotManager_Runtime_Expressions_Cooldown_ExecuteAsync_"></a>
+          <a data-overload
+             data-uid="BotManager.Runtime.Expressions.Cooldown.ExecuteAsync*" id="BotManager_Runtime_Expressions_Cooldown_ExecuteAsync_"></a>
 
   <h3 id="BotManager_Runtime_Expressions_Cooldown_ExecuteAsync_BotManager_Runtime_RuntimeContext_System_Type_" data-uid="BotManager.Runtime.Expressions.Cooldown.ExecuteAsync(BotManager.Runtime.RuntimeContext,System.Type)">
-      <span dir="auto">ExecuteAsync(RuntimeContext, Type?)</span>
-      <a class="header-action link-secondary" href="https://github.com/Arcus92/bot-manager/blob/af12bbc25392f66c121c22c8592b0252cce6e40d/BotManager.Runtime/Expressions/Cooldown.cs"
-         title="View Source"><i
-              class="bi bi-code-slash"></i></a>
+    <span dir="auto">ExecuteAsync(RuntimeContext, Type?)</span>
+    <a class="header-action link-secondary" href="https://github.com/Arcus92/bot-manager/blob/4ba00753947a1ba9f384ba2d6f74f9d4bb7929cc/BotManager.Runtime/Expressions/Cooldown.cs"
+       title="View Source"><i
+            class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Executes the expression in the given <a class="xref" href="BotManager.Runtime.RuntimeContext.html">RuntimeContext</a>.
-Please do not use this method to run an expression. Use <a class="xref" href="BotManager.Runtime.RuntimeContext.html#BotManager_Runtime_RuntimeContext_ExecuteAsync_BotManager_Runtime_IExpression_">ExecuteAsync(IExpression?)</a> instead.</p>
+    Please do not use this method to run an expression. Use
+    <a class="xref"
+       href="BotManager.Runtime.RuntimeContext.html#BotManager_Runtime_RuntimeContext_ExecuteAsync_BotManager_Runtime_IExpression_">ExecuteAsync(IExpression?)</a>
+    instead.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
@@ -362,7 +379,8 @@ return value.</p>
 </article>
 
         <div class="contribution d-print-none">
-          <a href="https://github.com/Arcus92/bot-manager/blob/af12bbc25392f66c121c22c8592b0252cce6e40d/BotManager.Runtime/Expressions/Cooldown.cs" class="edit-link">Edit this page</a>
+          <a class="edit-link"
+             href="https://github.com/Arcus92/bot-manager/blob/4ba00753947a1ba9f384ba2d6f74f9d4bb7929cc/BotManager.Runtime/Expressions/Cooldown.cs">Edit this page</a>
         </div>
 
 

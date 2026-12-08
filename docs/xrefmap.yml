@@ -193,6 +193,117 @@ references:
   commentId: Overload:BotManager.Discord.DiscordPlugin.Register
   fullName: BotManager.Discord.DiscordPlugin.Register
   nameWithType: DiscordPlugin.Register
+- uid: BotManager.Discord.DiscordRuntimeExtensions
+  name: DiscordRuntimeExtensions
+  href: api/BotManager.Discord.DiscordRuntimeExtensions.html
+  commentId: T:BotManager.Discord.DiscordRuntimeExtensions
+  fullName: BotManager.Discord.DiscordRuntimeExtensions
+  nameWithType: DiscordRuntimeExtensions
+- uid: BotManager.Discord.DiscordRuntimeExtensions.GetDiscord(BotManager.Runtime.RuntimeContext)
+  name: GetDiscord(RuntimeContext)
+  href: api/BotManager.Discord.DiscordRuntimeExtensions.html#BotManager_Discord_DiscordRuntimeExtensions_GetDiscord_BotManager_Runtime_RuntimeContext_
+  commentId: M:BotManager.Discord.DiscordRuntimeExtensions.GetDiscord(BotManager.Runtime.RuntimeContext)
+  fullName: BotManager.Discord.DiscordRuntimeExtensions.GetDiscord(BotManager.Runtime.RuntimeContext)
+  nameWithType: DiscordRuntimeExtensions.GetDiscord(RuntimeContext)
+- uid: BotManager.Discord.DiscordRuntimeExtensions.GetDiscord*
+  name: GetDiscord
+  href: api/BotManager.Discord.DiscordRuntimeExtensions.html#BotManager_Discord_DiscordRuntimeExtensions_GetDiscord_
+  commentId: Overload:BotManager.Discord.DiscordRuntimeExtensions.GetDiscord
+  fullName: BotManager.Discord.DiscordRuntimeExtensions.GetDiscord
+  nameWithType: DiscordRuntimeExtensions.GetDiscord
+- uid: BotManager.Discord.DiscordRuntimeExtensions.GetDiscordChannel(BotManager.Runtime.RuntimeContext)
+  name: GetDiscordChannel(RuntimeContext)
+  href: api/BotManager.Discord.DiscordRuntimeExtensions.html#BotManager_Discord_DiscordRuntimeExtensions_GetDiscordChannel_BotManager_Runtime_RuntimeContext_
+  commentId: M:BotManager.Discord.DiscordRuntimeExtensions.GetDiscordChannel(BotManager.Runtime.RuntimeContext)
+  fullName: BotManager.Discord.DiscordRuntimeExtensions.GetDiscordChannel(BotManager.Runtime.RuntimeContext)
+  nameWithType: DiscordRuntimeExtensions.GetDiscordChannel(RuntimeContext)
+- uid: BotManager.Discord.DiscordRuntimeExtensions.GetDiscordChannel*
+  name: GetDiscordChannel
+  href: api/BotManager.Discord.DiscordRuntimeExtensions.html#BotManager_Discord_DiscordRuntimeExtensions_GetDiscordChannel_
+  commentId: Overload:BotManager.Discord.DiscordRuntimeExtensions.GetDiscordChannel
+  fullName: BotManager.Discord.DiscordRuntimeExtensions.GetDiscordChannel
+  nameWithType: DiscordRuntimeExtensions.GetDiscordChannel
+- uid: BotManager.Discord.DiscordRuntimeExtensions.GetDiscordChannelAsync(BotManager.Runtime.RuntimeContext,BotManager.Runtime.IExpression,BotManager.Runtime.IExpression)
+  name: GetDiscordChannelAsync(RuntimeContext, IExpression?, IExpression?)
+  href: api/BotManager.Discord.DiscordRuntimeExtensions.html#BotManager_Discord_DiscordRuntimeExtensions_GetDiscordChannelAsync_BotManager_Runtime_RuntimeContext_BotManager_Runtime_IExpression_BotManager_Runtime_IExpression_
+  commentId: M:BotManager.Discord.DiscordRuntimeExtensions.GetDiscordChannelAsync(BotManager.Runtime.RuntimeContext,BotManager.Runtime.IExpression,BotManager.Runtime.IExpression)
+  name.vb: GetDiscordChannelAsync(RuntimeContext, IExpression, IExpression)
+  fullName: BotManager.Discord.DiscordRuntimeExtensions.GetDiscordChannelAsync(BotManager.Runtime.RuntimeContext, BotManager.Runtime.IExpression?, BotManager.Runtime.IExpression?)
+  fullName.vb: BotManager.Discord.DiscordRuntimeExtensions.GetDiscordChannelAsync(BotManager.Runtime.RuntimeContext, BotManager.Runtime.IExpression, BotManager.Runtime.IExpression)
+  nameWithType: DiscordRuntimeExtensions.GetDiscordChannelAsync(RuntimeContext, IExpression?, IExpression?)
+  nameWithType.vb: DiscordRuntimeExtensions.GetDiscordChannelAsync(RuntimeContext, IExpression, IExpression)
+- uid: BotManager.Discord.DiscordRuntimeExtensions.GetDiscordChannelAsync*
+  name: GetDiscordChannelAsync
+  href: api/BotManager.Discord.DiscordRuntimeExtensions.html#BotManager_Discord_DiscordRuntimeExtensions_GetDiscordChannelAsync_
+  commentId: Overload:BotManager.Discord.DiscordRuntimeExtensions.GetDiscordChannelAsync
+  fullName: BotManager.Discord.DiscordRuntimeExtensions.GetDiscordChannelAsync
+  nameWithType: DiscordRuntimeExtensions.GetDiscordChannelAsync
+- uid: BotManager.Discord.DiscordRuntimeExtensions.GetDiscordCommand(BotManager.Runtime.RuntimeContext)
+  name: GetDiscordCommand(RuntimeContext)
+  href: api/BotManager.Discord.DiscordRuntimeExtensions.html#BotManager_Discord_DiscordRuntimeExtensions_GetDiscordCommand_BotManager_Runtime_RuntimeContext_
+  commentId: M:BotManager.Discord.DiscordRuntimeExtensions.GetDiscordCommand(BotManager.Runtime.RuntimeContext)
+  fullName: BotManager.Discord.DiscordRuntimeExtensions.GetDiscordCommand(BotManager.Runtime.RuntimeContext)
+  nameWithType: DiscordRuntimeExtensions.GetDiscordCommand(RuntimeContext)
+- uid: BotManager.Discord.DiscordRuntimeExtensions.GetDiscordCommand*
+  name: GetDiscordCommand
+  href: api/BotManager.Discord.DiscordRuntimeExtensions.html#BotManager_Discord_DiscordRuntimeExtensions_GetDiscordCommand_
+  commentId: Overload:BotManager.Discord.DiscordRuntimeExtensions.GetDiscordCommand
+  fullName: BotManager.Discord.DiscordRuntimeExtensions.GetDiscordCommand
+  nameWithType: DiscordRuntimeExtensions.GetDiscordCommand
+- uid: BotManager.Discord.DiscordRuntimeExtensions.GetDiscordGuild(BotManager.Runtime.RuntimeContext)
+  name: GetDiscordGuild(RuntimeContext)
+  href: api/BotManager.Discord.DiscordRuntimeExtensions.html#BotManager_Discord_DiscordRuntimeExtensions_GetDiscordGuild_BotManager_Runtime_RuntimeContext_
+  commentId: M:BotManager.Discord.DiscordRuntimeExtensions.GetDiscordGuild(BotManager.Runtime.RuntimeContext)
+  fullName: BotManager.Discord.DiscordRuntimeExtensions.GetDiscordGuild(BotManager.Runtime.RuntimeContext)
+  nameWithType: DiscordRuntimeExtensions.GetDiscordGuild(RuntimeContext)
+- uid: BotManager.Discord.DiscordRuntimeExtensions.GetDiscordGuild*
+  name: GetDiscordGuild
+  href: api/BotManager.Discord.DiscordRuntimeExtensions.html#BotManager_Discord_DiscordRuntimeExtensions_GetDiscordGuild_
+  commentId: Overload:BotManager.Discord.DiscordRuntimeExtensions.GetDiscordGuild
+  fullName: BotManager.Discord.DiscordRuntimeExtensions.GetDiscordGuild
+  nameWithType: DiscordRuntimeExtensions.GetDiscordGuild
+- uid: BotManager.Discord.DiscordRuntimeExtensions.GetDiscordGuildAsync(BotManager.Runtime.RuntimeContext,BotManager.Runtime.IExpression)
+  name: GetDiscordGuildAsync(RuntimeContext, IExpression?)
+  href: api/BotManager.Discord.DiscordRuntimeExtensions.html#BotManager_Discord_DiscordRuntimeExtensions_GetDiscordGuildAsync_BotManager_Runtime_RuntimeContext_BotManager_Runtime_IExpression_
+  commentId: M:BotManager.Discord.DiscordRuntimeExtensions.GetDiscordGuildAsync(BotManager.Runtime.RuntimeContext,BotManager.Runtime.IExpression)
+  name.vb: GetDiscordGuildAsync(RuntimeContext, IExpression)
+  fullName: BotManager.Discord.DiscordRuntimeExtensions.GetDiscordGuildAsync(BotManager.Runtime.RuntimeContext, BotManager.Runtime.IExpression?)
+  fullName.vb: BotManager.Discord.DiscordRuntimeExtensions.GetDiscordGuildAsync(BotManager.Runtime.RuntimeContext, BotManager.Runtime.IExpression)
+  nameWithType: DiscordRuntimeExtensions.GetDiscordGuildAsync(RuntimeContext, IExpression?)
+  nameWithType.vb: DiscordRuntimeExtensions.GetDiscordGuildAsync(RuntimeContext, IExpression)
+- uid: BotManager.Discord.DiscordRuntimeExtensions.GetDiscordGuildAsync*
+  name: GetDiscordGuildAsync
+  href: api/BotManager.Discord.DiscordRuntimeExtensions.html#BotManager_Discord_DiscordRuntimeExtensions_GetDiscordGuildAsync_
+  commentId: Overload:BotManager.Discord.DiscordRuntimeExtensions.GetDiscordGuildAsync
+  fullName: BotManager.Discord.DiscordRuntimeExtensions.GetDiscordGuildAsync
+  nameWithType: DiscordRuntimeExtensions.GetDiscordGuildAsync
+- uid: BotManager.Discord.DiscordRuntimeExtensions.GetDiscordIdentifierAsync(BotManager.Runtime.RuntimeContext,BotManager.Runtime.IExpression)
+  name: GetDiscordIdentifierAsync(RuntimeContext, IExpression?)
+  href: api/BotManager.Discord.DiscordRuntimeExtensions.html#BotManager_Discord_DiscordRuntimeExtensions_GetDiscordIdentifierAsync_BotManager_Runtime_RuntimeContext_BotManager_Runtime_IExpression_
+  commentId: M:BotManager.Discord.DiscordRuntimeExtensions.GetDiscordIdentifierAsync(BotManager.Runtime.RuntimeContext,BotManager.Runtime.IExpression)
+  name.vb: GetDiscordIdentifierAsync(RuntimeContext, IExpression)
+  fullName: BotManager.Discord.DiscordRuntimeExtensions.GetDiscordIdentifierAsync(BotManager.Runtime.RuntimeContext, BotManager.Runtime.IExpression?)
+  fullName.vb: BotManager.Discord.DiscordRuntimeExtensions.GetDiscordIdentifierAsync(BotManager.Runtime.RuntimeContext, BotManager.Runtime.IExpression)
+  nameWithType: DiscordRuntimeExtensions.GetDiscordIdentifierAsync(RuntimeContext, IExpression?)
+  nameWithType.vb: DiscordRuntimeExtensions.GetDiscordIdentifierAsync(RuntimeContext, IExpression)
+- uid: BotManager.Discord.DiscordRuntimeExtensions.GetDiscordIdentifierAsync*
+  name: GetDiscordIdentifierAsync
+  href: api/BotManager.Discord.DiscordRuntimeExtensions.html#BotManager_Discord_DiscordRuntimeExtensions_GetDiscordIdentifierAsync_
+  commentId: Overload:BotManager.Discord.DiscordRuntimeExtensions.GetDiscordIdentifierAsync
+  fullName: BotManager.Discord.DiscordRuntimeExtensions.GetDiscordIdentifierAsync
+  nameWithType: DiscordRuntimeExtensions.GetDiscordIdentifierAsync
+- uid: BotManager.Discord.DiscordRuntimeExtensions.GetDiscordUser(BotManager.Runtime.RuntimeContext)
+  name: GetDiscordUser(RuntimeContext)
+  href: api/BotManager.Discord.DiscordRuntimeExtensions.html#BotManager_Discord_DiscordRuntimeExtensions_GetDiscordUser_BotManager_Runtime_RuntimeContext_
+  commentId: M:BotManager.Discord.DiscordRuntimeExtensions.GetDiscordUser(BotManager.Runtime.RuntimeContext)
+  fullName: BotManager.Discord.DiscordRuntimeExtensions.GetDiscordUser(BotManager.Runtime.RuntimeContext)
+  nameWithType: DiscordRuntimeExtensions.GetDiscordUser(RuntimeContext)
+- uid: BotManager.Discord.DiscordRuntimeExtensions.GetDiscordUser*
+  name: GetDiscordUser
+  href: api/BotManager.Discord.DiscordRuntimeExtensions.html#BotManager_Discord_DiscordRuntimeExtensions_GetDiscordUser_
+  commentId: Overload:BotManager.Discord.DiscordRuntimeExtensions.GetDiscordUser
+  fullName: BotManager.Discord.DiscordRuntimeExtensions.GetDiscordUser
+  nameWithType: DiscordRuntimeExtensions.GetDiscordUser
 - uid: BotManager.Discord.Expressions
   name: BotManager.Discord.Expressions
   href: api/BotManager.Discord.Expressions.html
@@ -1276,6 +1387,24 @@ references:
   commentId: Overload:BotManager.OpenAi.OpenAiPlugin.Register
   fullName: BotManager.OpenAi.OpenAiPlugin.Register
   nameWithType: OpenAiPlugin.Register
+- uid: BotManager.OpenAi.OpenAiRuntimeExtensions
+  name: OpenAiRuntimeExtensions
+  href: api/BotManager.OpenAi.OpenAiRuntimeExtensions.html
+  commentId: T:BotManager.OpenAi.OpenAiRuntimeExtensions
+  fullName: BotManager.OpenAi.OpenAiRuntimeExtensions
+  nameWithType: OpenAiRuntimeExtensions
+- uid: BotManager.OpenAi.OpenAiRuntimeExtensions.GetOpenAi(BotManager.Runtime.RuntimeContext)
+  name: GetOpenAi(RuntimeContext)
+  href: api/BotManager.OpenAi.OpenAiRuntimeExtensions.html#BotManager_OpenAi_OpenAiRuntimeExtensions_GetOpenAi_BotManager_Runtime_RuntimeContext_
+  commentId: M:BotManager.OpenAi.OpenAiRuntimeExtensions.GetOpenAi(BotManager.Runtime.RuntimeContext)
+  fullName: BotManager.OpenAi.OpenAiRuntimeExtensions.GetOpenAi(BotManager.Runtime.RuntimeContext)
+  nameWithType: OpenAiRuntimeExtensions.GetOpenAi(RuntimeContext)
+- uid: BotManager.OpenAi.OpenAiRuntimeExtensions.GetOpenAi*
+  name: GetOpenAi
+  href: api/BotManager.OpenAi.OpenAiRuntimeExtensions.html#BotManager_OpenAi_OpenAiRuntimeExtensions_GetOpenAi_
+  commentId: Overload:BotManager.OpenAi.OpenAiRuntimeExtensions.GetOpenAi
+  fullName: BotManager.OpenAi.OpenAiRuntimeExtensions.GetOpenAi
+  nameWithType: OpenAiRuntimeExtensions.GetOpenAi
 - uid: BotManager.Runtime
   name: BotManager.Runtime
   href: api/BotManager.Runtime.html
