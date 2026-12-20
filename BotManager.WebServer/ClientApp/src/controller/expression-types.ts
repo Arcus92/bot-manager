@@ -112,6 +112,15 @@ export class ExpressionTypes {
    * Returns true if the given target type can be assigned by the given type.
    */
   public isAssignableFrom(targetType: TypeInfoDto, type: TypeInfoDto): boolean {
+    // Handles the root property
+    const rootProperty = targetType.properties?.find((p) => p.isRootProperty);
+    if (rootProperty) {
+      const rootPropertyType = this.getTypeByTypeName(rootProperty.typeName);
+      if (rootPropertyType) {
+        return this.isAssignableFrom(rootPropertyType, type);
+      }
+    }
+
     // Check exact type
     if (targetType.typeName === type.typeName) return true;
 
@@ -134,9 +143,8 @@ export class ExpressionTypes {
     const list: TypeInfoDto[] = [];
     for (const type of this.types) {
       if (type.isAbstract && !includeAbstract) continue;
-      if (this.isAssignableFrom(targetType, type)) {
-        list.push(type);
-      }
+      if (!this.isAssignableFrom(targetType, type)) continue;
+      list.push(type);
     }
     return list;
   }
@@ -213,8 +221,7 @@ export class ExpressionTypes {
       const propertyType = this.getTypeByTypeName(property.typeName);
       const value = this.createInstance(propertyType);
       if (property.isRootProperty) {
-        properties = value;
-        break;
+        return value;
       }
 
       properties[property.name] = value;
