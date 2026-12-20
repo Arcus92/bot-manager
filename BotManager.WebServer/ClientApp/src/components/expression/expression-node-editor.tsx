@@ -10,11 +10,19 @@ import type { TypeInfoDto } from "../../api/dto/type-info-dto.ts";
 
 type Props = {
   node: ExpressionNode;
+  onChange: (node: ExpressionNode) => void;
+  onRemove?: () => void;
   types: ExpressionTypes;
   level: number;
 };
 
-export function ExpressionNodeEditor({ node, types, level }: Props) {
+export function ExpressionNodeEditor({
+  node,
+  onChange,
+  onRemove,
+  types,
+  level,
+}: Props) {
   /**
    * Gets and sets if the node's children are expanded.
    */
@@ -100,6 +108,51 @@ export function ExpressionNodeEditor({ node, types, level }: Props) {
   }, [node]);
 
   /**
+   * Changes the value of this node.
+   * @param value The value to set.
+   */
+  const onChangeValue = (value: unknown) => {
+    onChange({ ...node, value });
+  };
+
+  /**
+   * Changes a node expression in the children list.
+   * @param value The node expression to set / update.
+   * @param index The index in the children list.
+   */
+  const onChangeChildren = (value: ExpressionNode, index: number) => {
+    const children = node.children ?? [];
+
+    children[index] = value;
+
+    onChange({ ...node, children });
+  };
+
+  /**
+   * Adds a new node to the children list.
+   * @param value The expression to add.
+   */
+  const onAddChild = (value: ExpressionNode) => {
+    const children = node.children ?? [];
+
+    children.push(value);
+
+    onChange({ ...node, children });
+  };
+
+  /**
+   * Removes a node from the children list.
+   * @param index The expression index to remove.
+   */
+  const onRemoveChild = (index: number) => {
+    const children = node.children ?? [];
+
+    children.splice(index, 1);
+
+    onChange({ ...node, children });
+  };
+
+  /**
    * Creates and adds a new node to the given list.
    */
   const onAddNodeClicked = () => {
@@ -111,20 +164,15 @@ export function ExpressionNodeEditor({ node, types, level }: Props) {
 
     const instance = types.createInstance(elementType);
     const child = types.buildNode(instance, elementType?.typeName, node);
-    node.children?.push(child);
-
-    //this.updateTree();
+    onAddChild(child);
   };
 
   /**
    * Removes the node from the parent list.
    */
   const onRemoveNodeClicked = () => {
-    if (!node.parent?.children) return;
-    const index = node.parent.children.indexOf(node);
-    if (index < 0) return;
-    node.parent.children.splice(index, 1);
-    //this.updateTree();
+    if (!onRemove) return;
+    onRemove();
   };
 
   /**
@@ -192,7 +240,10 @@ export function ExpressionNodeEditor({ node, types, level }: Props) {
           {isNull && <Input placeholder="(null)" disabled={true} />}
 
           {isEnum && (
-            <Select value={node.value}>
+            <Select
+              value={node.value}
+              onChange={(e) => onChangeValue(e.target.value)}
+            >
               {node.targetType?.values &&
                 node.targetType.values.map((option) => (
                   <option value={option}>{option}</option>
@@ -200,17 +251,30 @@ export function ExpressionNodeEditor({ node, types, level }: Props) {
             </Select>
           )}
 
-          {isInput && <Input value={node.value} type={inputType} />}
+          {isInput && (
+            <Input
+              value={node.value}
+              type={inputType}
+              onChange={(e) => onChangeValue(e.target.value)}
+            />
+          )}
 
-          {isCheckbox && <Toggle checked={node.value} />}
+          {isCheckbox && (
+            <Toggle
+              checked={node.value}
+              onChange={(e) => onChangeValue(e.target.checked)}
+            />
+          )}
         </div>
       )}
 
       {node.children && (
         <div className="expression-children">
-          {node.children.map((child) => (
+          {node.children.map((child, index) => (
             <ExpressionNodeEditor
               node={child}
+              onChange={(value) => onChangeChildren(value, index)}
+              onRemove={() => onRemoveChild(index)}
               types={types}
               level={level + 1}
             />
