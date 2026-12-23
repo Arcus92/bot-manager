@@ -19,6 +19,7 @@ namespace BotManager.Runtime.Expressions;
 /// </code>
 ///     </example>
 /// </summary>
+[ExpressionDisplayText($"Call {{{nameof(Name)}}}")]
 [JsonConverter(typeof(CallConverter))]
 [Serializable]
 public sealed class Call : IExpression

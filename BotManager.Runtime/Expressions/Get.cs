@@ -19,6 +19,7 @@ namespace BotManager.Runtime.Expressions;
 ///     </example>
 /// </summary>
 [JsonConverter(typeof(GetConverter))]
+[ExpressionDisplayText($"$({{{nameof(Name)}}})")]
 [Serializable]
 public sealed class Get : IExpression
 {

@@ -20,6 +20,7 @@ namespace BotManager.Runtime.Expressions;
 /// </summary>
 [ExpressionReturnType(typeof(uint))]
 [ExpressionNativeType(typeof(uint))]
+[ExpressionDisplayText($"{{{nameof(Value)}}}")]
 [JsonConverter(typeof(UInt32Converter))]
 [Serializable]
 public sealed class UInt32 : IExpression

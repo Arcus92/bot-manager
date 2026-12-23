@@ -21,6 +21,7 @@ namespace BotManager.Runtime.Expressions;
 /// </code>
 ///     </example>
 /// </summary>
+[ExpressionDisplayText($"If {{{nameof(Condition)}}}")]
 [Serializable]
 public sealed class If : IExpression
 {

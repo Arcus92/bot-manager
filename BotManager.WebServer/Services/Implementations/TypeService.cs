@@ -168,6 +168,10 @@ public class TypeService : ITypeService
 
         result.IsObject = result is { IsNative: false, IsEnum: false };
 
+        // Assigns display text
+        var displayTextAttribute = type.GetCustomAttribute<ExpressionDisplayTextAttribute>();
+        if (displayTextAttribute is not null) result.DisplayText = displayTextAttribute.DisplayText;
+
         return result;
     }
 
@@ -194,7 +198,7 @@ public class TypeService : ITypeService
         // Adds the return type information
         var returnTypes = propertyInfo.GetCustomAttribute<ExpressionTypeAttribute>();
         if (returnTypes is not null) result.ExpressionValueTypeName = returnTypes.Type.FullName;
-
+        
         return result;
     }
 

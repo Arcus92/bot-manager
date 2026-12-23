@@ -19,6 +19,7 @@ namespace BotManager.Runtime.Expressions;
 ///     </example>
 /// </summary>
 [TypeConverter(typeof(DelayConverter))]
+[ExpressionDisplayText($"{{{nameof(Milliseconds)}}}ms")]
 [Serializable]
 public sealed class Delay : IExpression
 {

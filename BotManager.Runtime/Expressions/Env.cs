@@ -19,6 +19,7 @@ namespace BotManager.Runtime.Expressions;
 ///     </example>
 /// </summary>
 [ExpressionReturnType(typeof(string))]
+[ExpressionDisplayText($"Env({{{nameof(Name)}}})")]
 [JsonConverter(typeof(EnvConverter))]
 [Serializable]
 public sealed class Env : IExpression

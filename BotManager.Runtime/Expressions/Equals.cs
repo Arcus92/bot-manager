@@ -21,6 +21,7 @@ namespace BotManager.Runtime.Expressions;
 ///     </example>
 /// </summary>
 [ExpressionReturnType(typeof(bool))]
+[ExpressionDisplayText($"{{{nameof(A)}}} == {{{nameof(B)}}}")]
 [Serializable]
 public sealed class Equals : IExpression
 {

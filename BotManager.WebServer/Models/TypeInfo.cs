@@ -65,6 +65,11 @@ public class TypeInfo
     public string[] ParentTypeNames { get; set; } = [];
 
     /// <summary>
+    ///     Gets and sets the display text format string.
+    /// </summary>
+    public string? DisplayText { get; set; }
+
+    /// <summary>
     ///     Gets all available input properties of this expression.
     /// </summary>
     public TypePropertyInfo[] Properties { get; set; } = [];

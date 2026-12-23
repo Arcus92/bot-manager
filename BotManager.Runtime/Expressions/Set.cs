@@ -1,3 +1,5 @@
+using BotManager.Runtime.Attributes;
+
 namespace BotManager.Runtime.Expressions;
 
 /// <summary>
@@ -14,6 +16,7 @@ namespace BotManager.Runtime.Expressions;
 /// </code>
 ///     </example>
 /// </summary>
+[ExpressionDisplayText($"$({{{nameof(Name)}}}) = {{{nameof(Value)}}}")]
 [Serializable]
 public sealed class Set : IExpression
 {

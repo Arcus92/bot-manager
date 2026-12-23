@@ -24,6 +24,7 @@ namespace BotManager.Runtime.Expressions;
 /// </summary>
 [ExpressionNativeType(typeof(bool))]
 [ExpressionReturnType(typeof(bool))]
+[ExpressionDisplayText($"{{{nameof(Value)}}}")]
 [JsonConverter(typeof(BooleanConverter))]
 [Serializable]
 public sealed class Boolean : IExpression

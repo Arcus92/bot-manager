@@ -23,6 +23,7 @@ namespace BotManager.Runtime.Expressions;
 ///     </example>
 /// </summary>
 [ExpressionReturnType(typeof(bool))]
+[ExpressionDisplayText($"!{{{nameof(Expression)}}}")]
 [JsonConverter(typeof(NotConverter))]
 [Serializable]
 public sealed class Not : IExpression

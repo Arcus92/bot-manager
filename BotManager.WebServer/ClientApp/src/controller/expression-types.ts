@@ -59,7 +59,7 @@ export class ExpressionTypes {
   public getTypeByObject(
     object: any,
     targetType?: TypeInfoDto | null,
-  ): TypeInfoDto | null | undefined {
+  ): TypeInfoDto | undefined {
     // Null
     if (object == null) {
       return this.getNullType();
@@ -104,8 +104,6 @@ export class ExpressionTypes {
         return this.getTypeByExpressionName(propertyName);
       }
     }
-
-    return undefined;
   }
 
   /**
@@ -251,13 +249,31 @@ export class ExpressionTypes {
   }
 
   /**
+   * Gets the property by name.
+   */
+  public getProperty(
+    type: TypeInfoDto,
+    propertyName: string,
+  ): TypePropertyInfoDto | undefined {
+    for (let property of type.properties) {
+      if (
+        propertyName.localeCompare(property.name, undefined, {
+          sensitivity: "accent",
+        }) === 0
+      ) {
+        return property;
+      }
+    }
+  }
+
+  /**
    * Returns the value for the given property for this object.
    */
   public getPropertyValue(
     value: ExpressionDto,
     property: TypePropertyInfoDto,
   ): ExpressionDto {
-    if (!value) return undefined;
+    if (!value || typeof value !== "object") return;
 
     // The value still points to the root object, but we need to access the property node.
     for (let propertyName in value) {
@@ -280,8 +296,6 @@ export class ExpressionTypes {
         return value[propertyName];
       }
     }
-
-    return undefined;
   }
 
   /**
@@ -302,6 +316,56 @@ export class ExpressionTypes {
       name = name.substring(index + 1);
     }
     return name;
+  }
+
+  /**
+   * Gets the display text for the given value.
+   */
+  public getDisplayTextFromValue(
+    value: ExpressionDto,
+    type?: TypeInfoDto,
+  ): string | undefined {
+    if (value === null) return "(null)";
+
+    if (!value) return;
+
+    if (type?.displayText) {
+      // Format by injecting properties
+      if (typeof value === "object") {
+        return type.displayText.replaceAll(
+          /{[a-zA-Z0-9]+}/gm,
+          (propertyName) => {
+            // Remove { }
+            propertyName = propertyName.substring(1, propertyName.length - 1);
+
+            const property = this.getProperty(type, propertyName);
+            if (!property) return propertyName;
+
+            // Resolve the property value and type
+            const propertyValue = this.getPropertyValue(value, property);
+            const propertyType = this.getTypeByTypeName(property.typeName);
+            const propertyValueType = this.getTypeByObject(
+              propertyValue,
+              propertyType,
+            );
+            // Recursively resolve the display text from the property value
+            return (
+              this.getDisplayTextFromValue(propertyValue, propertyValueType) ??
+              propertyName
+            );
+          },
+        );
+      }
+      return type.displayText;
+    }
+
+    if (typeof value === "string") {
+      return `"${value}"`;
+    } else if (typeof value === "boolean") {
+      return value.toString();
+    } else if (typeof value === "number") {
+      return value.toString();
+    }
   }
 
   public buildNode(

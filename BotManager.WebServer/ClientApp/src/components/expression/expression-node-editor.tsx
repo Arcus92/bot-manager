@@ -215,6 +215,11 @@ export function ExpressionNodeEditor({
           {node.property && node.type?.expressionName && (
             <span className="subtitle">({node.type?.expressionName})</span>
           )}
+          {isExpandable && !expanded && (
+            <span className="subtitle">
+              {types.getDisplayTextFromValue(node.value, node.type)}
+            </span>
+          )}
         </div>
         {isList && (
           <Button onClick={onAddNodeClicked}>

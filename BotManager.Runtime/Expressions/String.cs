@@ -24,6 +24,7 @@ namespace BotManager.Runtime.Expressions;
 /// </summary>
 [ExpressionReturnType(typeof(string))]
 [ExpressionNativeType(typeof(string))]
+[ExpressionDisplayText($"{{{nameof(Value)}}}")]
 [JsonConverter(typeof(StringConverter))]
 [Serializable]
 public sealed class String : IExpression

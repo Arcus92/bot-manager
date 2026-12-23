@@ -5,6 +5,7 @@ export interface TypeInfoDto {
   expressionName?: string;
   expressionValueTypeName?: string;
   documentationXml?: string;
+  displayText?: string;
   isObject: boolean;
   isAbstract: boolean;
   isNative: boolean;

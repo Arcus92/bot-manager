@@ -17,6 +17,7 @@ namespace BotManager.Runtime.Expressions;
 ///     </example>
 /// </summary>
 [ExpressionReturnType(typeof(string))]
+[ExpressionDisplayText($"{{{nameof(Text)}}}")]
 [Serializable]
 public sealed class Format : IExpression
 {
