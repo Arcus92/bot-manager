@@ -246,7 +246,9 @@ export function ExpressionNodeEditor({
             >
               {node.targetType?.values &&
                 node.targetType.values.map((option) => (
-                  <option value={option}>{option}</option>
+                  <option key={option} value={option}>
+                    {option}
+                  </option>
                 ))}
             </Select>
           )}
@@ -272,6 +274,7 @@ export function ExpressionNodeEditor({
         <div className="expression-children">
           {node.children.map((child, index) => (
             <ExpressionNodeEditor
+              key={index}
               node={child}
               onChange={(value) => onChangeChildren(value, index)}
               onRemove={() => onRemoveChild(index)}
