@@ -1,3 +1,4 @@
+using BotManager.Runtime.Types.Services;
 using BotManager.WebServer.Services;
 
 namespace BotManager.WebServer.Router;

@@ -2,16 +2,19 @@ using System.Collections;
 using System.Diagnostics.CodeAnalysis;
 using System.Reflection;
 using System.Text.Json.Serialization;
-using BotManager.Runtime;
 using BotManager.Runtime.Attributes;
 using BotManager.Runtime.Documentations;
-using BotManager.WebServer.Models;
-using TypeInfo = BotManager.WebServer.Models.TypeInfo;
 
-namespace BotManager.WebServer.Services.Implementations;
+namespace BotManager.Runtime.Types.Services.Implementation;
 
+/// <summary>
+///     The implementation of the <see cref="ITypeService" />.
+/// </summary>
 public class TypeService : ITypeService
 {
+    /// <summary>
+    ///     Creates the type service.
+    /// </summary>
     public TypeService()
     {
         RegisterFromExpressions();

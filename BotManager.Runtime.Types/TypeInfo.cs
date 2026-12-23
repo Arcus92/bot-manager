@@ -1,6 +1,4 @@
-using BotManager.Runtime;
-
-namespace BotManager.WebServer.Models;
+namespace BotManager.Runtime.Types;
 
 /// <summary>
 ///     The type info is used to translate the C# types to the JavaScript world.

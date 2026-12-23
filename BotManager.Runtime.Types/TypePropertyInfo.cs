@@ -1,7 +1,6 @@
 using System.Text.Json.Serialization;
-using BotManager.Runtime;
 
-namespace BotManager.WebServer.Models;
+namespace BotManager.Runtime.Types;
 
 /// <summary>
 ///     This class defines a input property of a <see cref="TypeInfo" />.

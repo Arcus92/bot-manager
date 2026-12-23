@@ -1,6 +1,9 @@
 using BotManager.Discord;
 using BotManager.OpenAi;
 using BotManager.Runtime;
+using BotManager.Runtime.Types.Services;
+using BotManager.Runtime.Types.Services.Implementation;
+using BotManager.WebServer;
 using BotManager.WebServer.Router;
 using BotManager.WebServer.Services;
 using BotManager.WebServer.Services.Implementations;
@@ -17,6 +20,9 @@ builder.Services.AddSwaggerGen();
 
 builder.Services.AddSingleton<ITypeService, TypeService>();
 builder.Services.AddSingleton<IConfigService, ConfigService>();
+
+builder.Services.ConfigureHttpJsonOptions(options =>
+    options.SerializerOptions.TypeInfoResolverChain.Add(ApiJsonSerializerContext.Default));
 
 var app = builder.Build();
 if (app.Environment.IsDevelopment())
