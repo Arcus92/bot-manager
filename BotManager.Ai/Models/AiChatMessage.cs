@@ -1,23 +1,22 @@
 using System.Text.Json.Serialization;
-using BotManager.OpenAi.Expressions;
 using BotManager.Runtime;
 using BotManager.Runtime.Attributes;
 using BotManager.Runtime.Converters;
 
-namespace BotManager.OpenAi.Models;
+namespace BotManager.Ai.Models;
 
 /// <summary>
-///     Defines a single chat message for the <see cref="OpenAiChat" /> expression.
+///     Defines a single chat message for an AI chat expression.
 /// </summary>
 [Serializable]
-public sealed class OpenAiChatMessage
+public sealed class AiChatMessage
 {
     /// <summary>
     ///     Gets and sets the role of the message.
-    ///     See <see cref="OpenAiChatMessageRole" />.
+    ///     See <see cref="AiChatMessageRole" />.
     /// </summary>
-    [JsonConverter(typeof(EnumConverter<OpenAiChatMessageRole>))]
-    public OpenAiChatMessageRole Role { get; set; } = OpenAiChatMessageRole.System;
+    [JsonConverter(typeof(EnumConverter<AiChatMessageRole>))]
+    public AiChatMessageRole Role { get; set; } = AiChatMessageRole.System;
 
     /// <summary>
     ///     Gets and sets the message text.

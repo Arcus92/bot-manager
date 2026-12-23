@@ -1,4 +1,5 @@
-﻿using BotManager.Discord;
+﻿using BotManager.Ai;
+using BotManager.Discord;
 using BotManager.OpenAi;
 using BotManager.Runtime;
 
@@ -15,9 +16,10 @@ if (args.Length == 0)
 // Register plugins
 RuntimePlugin.Register();
 DiscordPlugin.Register();
+AiPlugin.Register();
 OpenAiPlugin.Register();
 
-// Load each argument as json expression file
+// Load each argument as JSON expression file
 foreach (var configPath in args)
 {
     context.Logger.Error(tag, $"Reading and executing '{configPath}'...");

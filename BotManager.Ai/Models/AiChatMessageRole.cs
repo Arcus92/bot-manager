@@ -1,12 +1,10 @@
-using BotManager.OpenAi.Expressions;
-
-namespace BotManager.OpenAi.Models;
+namespace BotManager.Ai.Models;
 
 /// <summary>
-///     Defines the role of the chat message for the <see cref="OpenAiChat" /> expression.
+///     Defines the role of the chat message for an AI chat expression.
 /// </summary>
 [Serializable]
-public enum OpenAiChatMessageRole
+public enum AiChatMessageRole
 {
     /// <summary>
     ///     The message role for the system prompt.

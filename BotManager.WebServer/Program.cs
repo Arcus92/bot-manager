@@ -1,3 +1,4 @@
+using BotManager.Ai;
 using BotManager.Discord;
 using BotManager.OpenAi;
 using BotManager.Runtime;
@@ -11,6 +12,7 @@ using BotManager.WebServer.Services.Implementations;
 // Register plugins
 RuntimePlugin.Register();
 DiscordPlugin.Register();
+AiPlugin.Register();
 OpenAiPlugin.Register();
 
 var builder = WebApplication.CreateBuilder(args);

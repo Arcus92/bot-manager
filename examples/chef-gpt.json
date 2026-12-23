@@ -46,7 +46,7 @@
                     "$Set": {
                       "Name": "openai.response",
                       "Value": {
-                        "$OpenAiChat": {
+                        "$AiChat": {
                           "Messages": [
                             {
                               "Role": "system",
