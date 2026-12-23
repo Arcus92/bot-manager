@@ -1,9 +1,13 @@
 import type { ExpressionDto } from "../../api/dto/expression-dto";
-import { ExpressionTypes } from "../../controller/expression-types.ts";
 import { ExpressionNodeEditor } from "./expression-node-editor.tsx";
 import { useState } from "react";
+import type { TypeInfoDto } from "../../api/dto/type-info-dto.ts";
+import {
+  createNodeInfo,
+  getTypeByExpressionName,
+} from "../../services/expression-service.ts";
 
-type Props = { expression: ExpressionDto; types: ExpressionTypes };
+type Props = { expression: ExpressionDto; types: TypeInfoDto[] };
 
 export function ExpressionEditor({ expression, types }: Props) {
   // Ensure the root element is a list. A list element as root is useful, so you can add new expressions easier.
@@ -13,11 +17,11 @@ export function ExpressionEditor({ expression, types }: Props) {
     }
   }
 
-  const targetType = types.getTypeByExpressionName("$List");
+  const targetType = getTypeByExpressionName(types, "$List");
 
   // Builds the expression node
   const [node, setNode] = useState(
-    types.buildNode(expression, targetType?.typeName, undefined),
+    createNodeInfo(types, expression, targetType?.typeName, undefined),
   );
 
   return (

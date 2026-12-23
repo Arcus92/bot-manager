@@ -1,18 +1,25 @@
-import type { ExpressionNode } from "../../controller/expression-node.ts";
 import { useMemo, useState } from "react";
 import { Input } from "../controls/input.tsx";
 import { Toggle } from "../controls/toggle.tsx";
 import { Select } from "../controls/select.tsx";
 import { Button } from "../controls/button.tsx";
 import { ChevronRight, Minus, Plus, Settings } from "lucide-react";
-import type { ExpressionTypes } from "../../controller/expression-types.ts";
 import type { TypeInfoDto } from "../../api/dto/type-info-dto.ts";
+import type { ExpressionNode } from "../../types/expression-node.ts";
+import {
+  createDefaultFromType,
+  createNodeInfo,
+  getAssignableTypes,
+  getAssignableTypesForProperty,
+  getDisplayTextFromValue,
+  getListElementType,
+} from "../../services/expression-service.ts";
 
 type Props = {
   node: ExpressionNode;
   onChange: (node: ExpressionNode) => void;
   onRemove?: () => void;
-  types: ExpressionTypes;
+  types: TypeInfoDto[];
   level: number;
 };
 
@@ -158,12 +165,12 @@ export function ExpressionNodeEditor({
   const onAddNodeClicked = () => {
     if (!node.type) return;
 
-    const elementType = types.getListElementType(node.type);
+    const elementType = getListElementType(types, node.type);
 
     // TODO: Select type
 
-    const instance = types.createInstance(elementType);
-    const child = types.buildNode(instance, elementType?.typeName, node);
+    const instance = createDefaultFromType(types, elementType);
+    const child = createNodeInfo(types, instance, elementType?.typeName, node);
     onAddChild(child);
   };
 
@@ -183,9 +190,9 @@ export function ExpressionNodeEditor({
 
     let assignableTypes: TypeInfoDto[];
     if (node.property) {
-      assignableTypes = types.getAssignableTypesForProperty(node.property);
+      assignableTypes = getAssignableTypesForProperty(types, node.property);
     } else {
-      assignableTypes = types.getAssignableTypes(node.targetType);
+      assignableTypes = getAssignableTypes(types, node.targetType);
     }
 
     // TODO: Select type
@@ -217,7 +224,7 @@ export function ExpressionNodeEditor({
           )}
           {isExpandable && !expanded && (
             <span className="subtitle">
-              {types.getDisplayTextFromValue(node.value, node.type)}
+              {getDisplayTextFromValue(types, node.value, node.type)}
             </span>
           )}
         </div>
