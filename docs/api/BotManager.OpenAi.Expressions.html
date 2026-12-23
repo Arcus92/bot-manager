@@ -97,31 +97,12 @@
 Classes
 </h3>
     <dl class="jumplist">
-      <dt><a class="xref" href="BotManager.OpenAi.Expressions.OpenAiChat.html">OpenAiChat</a></dt>
-      <dd><p>
-          Executes a char request to the OpenAI api. The <a class="xref"
-                                                            href="BotManager.OpenAi.Expressions.OpenAiInit.html">OpenAiInit</a>
-          must be initialized.
-</p>
-<p>
-    Return type is <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>.
-</p>
-<example>
-    This JSON example sends an OpenAI chat request and returns the result:
-<pre><code class="lang-csharp">{ "$OpenAiChat": { "Messages": [
-  { "Role": "System", "Text": "Create a recipe suggestion for the following ingredient list:" },
-  { "Role": "User", "Text": "Cheesecake" }
-] } }</code></pre>
-</example>
-</dd>
-    </dl>
-    <dl class="jumplist">
       <dt><a class="xref" href="BotManager.OpenAi.Expressions.OpenAiInit.html">OpenAiInit</a></dt>
       <dd><p>
           The OpenAI plugin will connect to the OpenAI api by using the <a class="xref"
                                                                            href="BotManager.OpenAi.Expressions.OpenAiInit.html#BotManager_OpenAi_Expressions_OpenAiInit_ApiKey">ApiKey</a>
           and allows you to run AI
-          expressions like <a class="xref" href="BotManager.OpenAi.Expressions.OpenAiChat.html">OpenAiChat</a>.
+          expressions like <a class="xref" href="BotManager.Ai.Expressions.AiChat.html">AiChat</a>.
 </p>
 <p>
     Return type is <code>null</code>.

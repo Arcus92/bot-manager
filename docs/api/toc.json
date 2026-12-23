@@ -1,6 +1,82 @@
 {
   "items": [
     {
+      "name": "BotManager.Ai",
+      "href": "BotManager.Ai.html",
+      "topicHref": "BotManager.Ai.html",
+      "topicUid": "BotManager.Ai",
+      "type": "Namespace",
+      "items": [
+        {
+          "name": "AiPlugin",
+          "href": "BotManager.Ai.AiPlugin.html",
+          "topicHref": "BotManager.Ai.AiPlugin.html",
+          "topicUid": "BotManager.Ai.AiPlugin",
+          "type": "Class"
+        },
+        {
+          "name": "AiProvider",
+          "href": "BotManager.Ai.AiProvider.html",
+          "topicHref": "BotManager.Ai.AiProvider.html",
+          "topicUid": "BotManager.Ai.AiProvider",
+          "type": "Class"
+        },
+        {
+          "name": "IAiProvider",
+          "href": "BotManager.Ai.IAiProvider.html",
+          "topicHref": "BotManager.Ai.IAiProvider.html",
+          "topicUid": "BotManager.Ai.IAiProvider",
+          "type": "Interface"
+        }
+      ]
+    },
+    {
+      "name": "BotManager.Ai.Expressions",
+      "href": "BotManager.Ai.Expressions.html",
+      "topicHref": "BotManager.Ai.Expressions.html",
+      "topicUid": "BotManager.Ai.Expressions",
+      "type": "Namespace",
+      "items": [
+        {
+          "name": "AiChat",
+          "href": "BotManager.Ai.Expressions.AiChat.html",
+          "topicHref": "BotManager.Ai.Expressions.AiChat.html",
+          "topicUid": "BotManager.Ai.Expressions.AiChat",
+          "type": "Class"
+        }
+      ]
+    },
+    {
+      "name": "BotManager.Ai.Models",
+      "href": "BotManager.Ai.Models.html",
+      "topicHref": "BotManager.Ai.Models.html",
+      "topicUid": "BotManager.Ai.Models",
+      "type": "Namespace",
+      "items": [
+        {
+          "name": "AiChatMessage",
+          "href": "BotManager.Ai.Models.AiChatMessage.html",
+          "topicHref": "BotManager.Ai.Models.AiChatMessage.html",
+          "topicUid": "BotManager.Ai.Models.AiChatMessage",
+          "type": "Class"
+        },
+        {
+          "name": "AiChatMessageRole",
+          "href": "BotManager.Ai.Models.AiChatMessageRole.html",
+          "topicHref": "BotManager.Ai.Models.AiChatMessageRole.html",
+          "topicUid": "BotManager.Ai.Models.AiChatMessageRole",
+          "type": "Enum"
+        },
+        {
+          "name": "AiChatRequest",
+          "href": "BotManager.Ai.Models.AiChatRequest.html",
+          "topicHref": "BotManager.Ai.Models.AiChatRequest.html",
+          "topicUid": "BotManager.Ai.Models.AiChatRequest",
+          "type": "Class"
+        }
+      ]
+    },
+    {
       "name": "BotManager.Discord",
       "href": "BotManager.Discord.html",
       "topicHref": "BotManager.Discord.html",
@@ -121,6 +197,38 @@
       ]
     },
     {
+      "name": "BotManager.Ollama",
+      "href": "BotManager.Ollama.html",
+      "topicHref": "BotManager.Ollama.html",
+      "topicUid": "BotManager.Ollama",
+      "type": "Namespace",
+      "items": [
+        {
+          "name": "OllamaPlugin",
+          "href": "BotManager.Ollama.OllamaPlugin.html",
+          "topicHref": "BotManager.Ollama.OllamaPlugin.html",
+          "topicUid": "BotManager.Ollama.OllamaPlugin",
+          "type": "Class"
+        }
+      ]
+    },
+    {
+      "name": "BotManager.Ollama.Expressions",
+      "href": "BotManager.Ollama.Expressions.html",
+      "topicHref": "BotManager.Ollama.Expressions.html",
+      "topicUid": "BotManager.Ollama.Expressions",
+      "type": "Namespace",
+      "items": [
+        {
+          "name": "OllamaInit",
+          "href": "BotManager.Ollama.Expressions.OllamaInit.html",
+          "topicHref": "BotManager.Ollama.Expressions.OllamaInit.html",
+          "topicUid": "BotManager.Ollama.Expressions.OllamaInit",
+          "type": "Class"
+        }
+      ]
+    },
+    {
       "name": "BotManager.OpenAi",
       "href": "BotManager.OpenAi.html",
       "topicHref": "BotManager.OpenAi.html",
@@ -133,13 +241,6 @@
           "topicHref": "BotManager.OpenAi.OpenAiPlugin.html",
           "topicUid": "BotManager.OpenAi.OpenAiPlugin",
           "type": "Class"
-        },
-        {
-          "name": "OpenAiRuntimeExtensions",
-          "href": "BotManager.OpenAi.OpenAiRuntimeExtensions.html",
-          "topicHref": "BotManager.OpenAi.OpenAiRuntimeExtensions.html",
-          "topicUid": "BotManager.OpenAi.OpenAiRuntimeExtensions",
-          "type": "Class"
         }
       ]
     },
@@ -151,41 +252,11 @@
       "type": "Namespace",
       "items": [
         {
-          "name": "OpenAiChat",
-          "href": "BotManager.OpenAi.Expressions.OpenAiChat.html",
-          "topicHref": "BotManager.OpenAi.Expressions.OpenAiChat.html",
-          "topicUid": "BotManager.OpenAi.Expressions.OpenAiChat",
-          "type": "Class"
-        },
-        {
           "name": "OpenAiInit",
           "href": "BotManager.OpenAi.Expressions.OpenAiInit.html",
           "topicHref": "BotManager.OpenAi.Expressions.OpenAiInit.html",
           "topicUid": "BotManager.OpenAi.Expressions.OpenAiInit",
           "type": "Class"
-        }
-      ]
-    },
-    {
-      "name": "BotManager.OpenAi.Models",
-      "href": "BotManager.OpenAi.Models.html",
-      "topicHref": "BotManager.OpenAi.Models.html",
-      "topicUid": "BotManager.OpenAi.Models",
-      "type": "Namespace",
-      "items": [
-        {
-          "name": "OpenAiChatMessage",
-          "href": "BotManager.OpenAi.Models.OpenAiChatMessage.html",
-          "topicHref": "BotManager.OpenAi.Models.OpenAiChatMessage.html",
-          "topicUid": "BotManager.OpenAi.Models.OpenAiChatMessage",
-          "type": "Class"
-        },
-        {
-          "name": "OpenAiChatMessageRole",
-          "href": "BotManager.OpenAi.Models.OpenAiChatMessageRole.html",
-          "topicHref": "BotManager.OpenAi.Models.OpenAiChatMessageRole.html",
-          "topicUid": "BotManager.OpenAi.Models.OpenAiChatMessageRole",
-          "type": "Enum"
         }
       ]
     },

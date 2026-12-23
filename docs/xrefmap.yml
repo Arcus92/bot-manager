@@ -1,6 +1,321 @@
 ### YamlMime:XRefMap
 sorted: true
 references:
+  - uid: BotManager.Ai
+    name: BotManager.Ai
+    href: api/BotManager.Ai.html
+    commentId: N:BotManager.Ai
+    fullName: BotManager.Ai
+    nameWithType: BotManager.Ai
+  - uid: BotManager.Ai.AiPlugin
+    name: AiPlugin
+    href: api/BotManager.Ai.AiPlugin.html
+    commentId: T:BotManager.Ai.AiPlugin
+    fullName: BotManager.Ai.AiPlugin
+    nameWithType: AiPlugin
+  - uid: BotManager.Ai.AiPlugin.Register
+    name: Register()
+    href: api/BotManager.Ai.AiPlugin.html#BotManager_Ai_AiPlugin_Register
+    commentId: M:BotManager.Ai.AiPlugin.Register
+    fullName: BotManager.Ai.AiPlugin.Register()
+    nameWithType: AiPlugin.Register()
+  - uid: BotManager.Ai.AiPlugin.Register*
+    name: Register
+    href: api/BotManager.Ai.AiPlugin.html#BotManager_Ai_AiPlugin_Register_
+    commentId: Overload:BotManager.Ai.AiPlugin.Register
+    fullName: BotManager.Ai.AiPlugin.Register
+    nameWithType: AiPlugin.Register
+  - uid: BotManager.Ai.AiProvider
+    name: AiProvider
+    href: api/BotManager.Ai.AiProvider.html
+    commentId: T:BotManager.Ai.AiProvider
+    fullName: BotManager.Ai.AiProvider
+    nameWithType: AiProvider
+  - uid: BotManager.Ai.AiProvider.ChatAsync(BotManager.Runtime.RuntimeContext,BotManager.Ai.Models.AiChatRequest)
+    name: ChatAsync(RuntimeContext, AiChatRequest)
+    href: api/BotManager.Ai.AiProvider.html#BotManager_Ai_AiProvider_ChatAsync_BotManager_Runtime_RuntimeContext_BotManager_Ai_Models_AiChatRequest_
+    commentId: M:BotManager.Ai.AiProvider.ChatAsync(BotManager.Runtime.RuntimeContext,BotManager.Ai.Models.AiChatRequest)
+    fullName: BotManager.Ai.AiProvider.ChatAsync(BotManager.Runtime.RuntimeContext, BotManager.Ai.Models.AiChatRequest)
+    nameWithType: AiProvider.ChatAsync(RuntimeContext, AiChatRequest)
+  - uid: BotManager.Ai.AiProvider.ChatAsync*
+    name: ChatAsync
+    href: api/BotManager.Ai.AiProvider.html#BotManager_Ai_AiProvider_ChatAsync_
+    commentId: Overload:BotManager.Ai.AiProvider.ChatAsync
+    fullName: BotManager.Ai.AiProvider.ChatAsync
+    nameWithType: AiProvider.ChatAsync
+  - uid: BotManager.Ai.AiProvider.GetDefaultProvider
+    name: GetDefaultProvider()
+    href: api/BotManager.Ai.AiProvider.html#BotManager_Ai_AiProvider_GetDefaultProvider
+    commentId: M:BotManager.Ai.AiProvider.GetDefaultProvider
+    fullName: BotManager.Ai.AiProvider.GetDefaultProvider()
+    nameWithType: AiProvider.GetDefaultProvider()
+  - uid: BotManager.Ai.AiProvider.GetDefaultProvider*
+    name: GetDefaultProvider
+    href: api/BotManager.Ai.AiProvider.html#BotManager_Ai_AiProvider_GetDefaultProvider_
+    commentId: Overload:BotManager.Ai.AiProvider.GetDefaultProvider
+    fullName: BotManager.Ai.AiProvider.GetDefaultProvider
+    nameWithType: AiProvider.GetDefaultProvider
+  - uid: BotManager.Ai.AiProvider.GetProvider(System.String)
+    name: GetProvider(string?)
+    href: api/BotManager.Ai.AiProvider.html#BotManager_Ai_AiProvider_GetProvider_System_String_
+    commentId: M:BotManager.Ai.AiProvider.GetProvider(System.String)
+    name.vb: GetProvider(String)
+    fullName: BotManager.Ai.AiProvider.GetProvider(string?)
+    fullName.vb: BotManager.Ai.AiProvider.GetProvider(String)
+    nameWithType: AiProvider.GetProvider(string?)
+    nameWithType.vb: AiProvider.GetProvider(String)
+  - uid: BotManager.Ai.AiProvider.GetProvider*
+    name: GetProvider
+    href: api/BotManager.Ai.AiProvider.html#BotManager_Ai_AiProvider_GetProvider_
+    commentId: Overload:BotManager.Ai.AiProvider.GetProvider
+    fullName: BotManager.Ai.AiProvider.GetProvider
+    nameWithType: AiProvider.GetProvider
+  - uid: BotManager.Ai.AiProvider.Register(BotManager.Ai.IAiProvider)
+    name: Register(IAiProvider)
+    href: api/BotManager.Ai.AiProvider.html#BotManager_Ai_AiProvider_Register_BotManager_Ai_IAiProvider_
+    commentId: M:BotManager.Ai.AiProvider.Register(BotManager.Ai.IAiProvider)
+    fullName: BotManager.Ai.AiProvider.Register(BotManager.Ai.IAiProvider)
+    nameWithType: AiProvider.Register(IAiProvider)
+  - uid: BotManager.Ai.AiProvider.Register*
+    name: Register
+    href: api/BotManager.Ai.AiProvider.html#BotManager_Ai_AiProvider_Register_
+    commentId: Overload:BotManager.Ai.AiProvider.Register
+    fullName: BotManager.Ai.AiProvider.Register
+    nameWithType: AiProvider.Register
+  - uid: BotManager.Ai.Expressions
+    name: BotManager.Ai.Expressions
+    href: api/BotManager.Ai.Expressions.html
+    commentId: N:BotManager.Ai.Expressions
+    fullName: BotManager.Ai.Expressions
+    nameWithType: BotManager.Ai.Expressions
+  - uid: BotManager.Ai.Expressions.AiChat
+    name: AiChat
+    href: api/BotManager.Ai.Expressions.AiChat.html
+    commentId: T:BotManager.Ai.Expressions.AiChat
+    fullName: BotManager.Ai.Expressions.AiChat
+    nameWithType: AiChat
+  - uid: BotManager.Ai.Expressions.AiChat.#ctor
+    name: AiChat()
+    href: api/BotManager.Ai.Expressions.AiChat.html#BotManager_Ai_Expressions_AiChat__ctor
+    commentId: M:BotManager.Ai.Expressions.AiChat.#ctor
+    name.vb: New()
+    fullName: BotManager.Ai.Expressions.AiChat.AiChat()
+    fullName.vb: BotManager.Ai.Expressions.AiChat.New()
+    nameWithType: AiChat.AiChat()
+    nameWithType.vb: AiChat.New()
+  - uid: BotManager.Ai.Expressions.AiChat.#ctor*
+    name: AiChat
+    href: api/BotManager.Ai.Expressions.AiChat.html#BotManager_Ai_Expressions_AiChat__ctor_
+    commentId: Overload:BotManager.Ai.Expressions.AiChat.#ctor
+    name.vb: New
+    fullName: BotManager.Ai.Expressions.AiChat.AiChat
+    fullName.vb: BotManager.Ai.Expressions.AiChat.New
+    nameWithType: AiChat.AiChat
+    nameWithType.vb: AiChat.New
+  - uid: BotManager.Ai.Expressions.AiChat.ExecuteAsync(BotManager.Runtime.RuntimeContext,System.Type)
+    name: ExecuteAsync(RuntimeContext, Type?)
+    href: api/BotManager.Ai.Expressions.AiChat.html#BotManager_Ai_Expressions_AiChat_ExecuteAsync_BotManager_Runtime_RuntimeContext_System_Type_
+    commentId: M:BotManager.Ai.Expressions.AiChat.ExecuteAsync(BotManager.Runtime.RuntimeContext,System.Type)
+    name.vb: ExecuteAsync(RuntimeContext, Type)
+    fullName: BotManager.Ai.Expressions.AiChat.ExecuteAsync(BotManager.Runtime.RuntimeContext, System.Type?)
+    fullName.vb: BotManager.Ai.Expressions.AiChat.ExecuteAsync(BotManager.Runtime.RuntimeContext, System.Type)
+    nameWithType: AiChat.ExecuteAsync(RuntimeContext, Type?)
+    nameWithType.vb: AiChat.ExecuteAsync(RuntimeContext, Type)
+  - uid: BotManager.Ai.Expressions.AiChat.ExecuteAsync*
+    name: ExecuteAsync
+    href: api/BotManager.Ai.Expressions.AiChat.html#BotManager_Ai_Expressions_AiChat_ExecuteAsync_
+    commentId: Overload:BotManager.Ai.Expressions.AiChat.ExecuteAsync
+    fullName: BotManager.Ai.Expressions.AiChat.ExecuteAsync
+    nameWithType: AiChat.ExecuteAsync
+  - uid: BotManager.Ai.Expressions.AiChat.Messages
+    name: Messages
+    href: api/BotManager.Ai.Expressions.AiChat.html#BotManager_Ai_Expressions_AiChat_Messages
+    commentId: P:BotManager.Ai.Expressions.AiChat.Messages
+    fullName: BotManager.Ai.Expressions.AiChat.Messages
+    nameWithType: AiChat.Messages
+  - uid: BotManager.Ai.Expressions.AiChat.Messages*
+    name: Messages
+    href: api/BotManager.Ai.Expressions.AiChat.html#BotManager_Ai_Expressions_AiChat_Messages_
+    commentId: Overload:BotManager.Ai.Expressions.AiChat.Messages
+    fullName: BotManager.Ai.Expressions.AiChat.Messages
+    nameWithType: AiChat.Messages
+  - uid: BotManager.Ai.Expressions.AiChat.Model
+    name: Model
+    href: api/BotManager.Ai.Expressions.AiChat.html#BotManager_Ai_Expressions_AiChat_Model
+    commentId: P:BotManager.Ai.Expressions.AiChat.Model
+    fullName: BotManager.Ai.Expressions.AiChat.Model
+    nameWithType: AiChat.Model
+  - uid: BotManager.Ai.Expressions.AiChat.Model*
+    name: Model
+    href: api/BotManager.Ai.Expressions.AiChat.html#BotManager_Ai_Expressions_AiChat_Model_
+    commentId: Overload:BotManager.Ai.Expressions.AiChat.Model
+    fullName: BotManager.Ai.Expressions.AiChat.Model
+    nameWithType: AiChat.Model
+  - uid: BotManager.Ai.IAiProvider
+    name: IAiProvider
+    href: api/BotManager.Ai.IAiProvider.html
+    commentId: T:BotManager.Ai.IAiProvider
+    fullName: BotManager.Ai.IAiProvider
+    nameWithType: IAiProvider
+  - uid: BotManager.Ai.IAiProvider.ChatAsync(BotManager.Runtime.RuntimeContext,BotManager.Ai.Models.AiChatRequest)
+    name: ChatAsync(RuntimeContext, AiChatRequest)
+    href: api/BotManager.Ai.IAiProvider.html#BotManager_Ai_IAiProvider_ChatAsync_BotManager_Runtime_RuntimeContext_BotManager_Ai_Models_AiChatRequest_
+    commentId: M:BotManager.Ai.IAiProvider.ChatAsync(BotManager.Runtime.RuntimeContext,BotManager.Ai.Models.AiChatRequest)
+    fullName: BotManager.Ai.IAiProvider.ChatAsync(BotManager.Runtime.RuntimeContext, BotManager.Ai.Models.AiChatRequest)
+    nameWithType: IAiProvider.ChatAsync(RuntimeContext, AiChatRequest)
+  - uid: BotManager.Ai.IAiProvider.ChatAsync*
+    name: ChatAsync
+    href: api/BotManager.Ai.IAiProvider.html#BotManager_Ai_IAiProvider_ChatAsync_
+    commentId: Overload:BotManager.Ai.IAiProvider.ChatAsync
+    fullName: BotManager.Ai.IAiProvider.ChatAsync
+    nameWithType: IAiProvider.ChatAsync
+  - uid: BotManager.Ai.IAiProvider.SupportsModel(System.String)
+    name: SupportsModel(string)
+    href: api/BotManager.Ai.IAiProvider.html#BotManager_Ai_IAiProvider_SupportsModel_System_String_
+    commentId: M:BotManager.Ai.IAiProvider.SupportsModel(System.String)
+    name.vb: SupportsModel(String)
+    fullName: BotManager.Ai.IAiProvider.SupportsModel(string)
+    fullName.vb: BotManager.Ai.IAiProvider.SupportsModel(String)
+    nameWithType: IAiProvider.SupportsModel(string)
+    nameWithType.vb: IAiProvider.SupportsModel(String)
+  - uid: BotManager.Ai.IAiProvider.SupportsModel*
+    name: SupportsModel
+    href: api/BotManager.Ai.IAiProvider.html#BotManager_Ai_IAiProvider_SupportsModel_
+    commentId: Overload:BotManager.Ai.IAiProvider.SupportsModel
+    fullName: BotManager.Ai.IAiProvider.SupportsModel
+    nameWithType: IAiProvider.SupportsModel
+  - uid: BotManager.Ai.Models
+    name: BotManager.Ai.Models
+    href: api/BotManager.Ai.Models.html
+    commentId: N:BotManager.Ai.Models
+    fullName: BotManager.Ai.Models
+    nameWithType: BotManager.Ai.Models
+  - uid: BotManager.Ai.Models.AiChatMessage
+    name: AiChatMessage
+    href: api/BotManager.Ai.Models.AiChatMessage.html
+    commentId: T:BotManager.Ai.Models.AiChatMessage
+    fullName: BotManager.Ai.Models.AiChatMessage
+    nameWithType: AiChatMessage
+  - uid: BotManager.Ai.Models.AiChatMessage.#ctor
+    name: AiChatMessage()
+    href: api/BotManager.Ai.Models.AiChatMessage.html#BotManager_Ai_Models_AiChatMessage__ctor
+    commentId: M:BotManager.Ai.Models.AiChatMessage.#ctor
+    name.vb: New()
+    fullName: BotManager.Ai.Models.AiChatMessage.AiChatMessage()
+    fullName.vb: BotManager.Ai.Models.AiChatMessage.New()
+    nameWithType: AiChatMessage.AiChatMessage()
+    nameWithType.vb: AiChatMessage.New()
+  - uid: BotManager.Ai.Models.AiChatMessage.#ctor*
+    name: AiChatMessage
+    href: api/BotManager.Ai.Models.AiChatMessage.html#BotManager_Ai_Models_AiChatMessage__ctor_
+    commentId: Overload:BotManager.Ai.Models.AiChatMessage.#ctor
+    name.vb: New
+    fullName: BotManager.Ai.Models.AiChatMessage.AiChatMessage
+    fullName.vb: BotManager.Ai.Models.AiChatMessage.New
+    nameWithType: AiChatMessage.AiChatMessage
+    nameWithType.vb: AiChatMessage.New
+  - uid: BotManager.Ai.Models.AiChatMessage.Role
+    name: Role
+    href: api/BotManager.Ai.Models.AiChatMessage.html#BotManager_Ai_Models_AiChatMessage_Role
+    commentId: P:BotManager.Ai.Models.AiChatMessage.Role
+    fullName: BotManager.Ai.Models.AiChatMessage.Role
+    nameWithType: AiChatMessage.Role
+  - uid: BotManager.Ai.Models.AiChatMessage.Role*
+    name: Role
+    href: api/BotManager.Ai.Models.AiChatMessage.html#BotManager_Ai_Models_AiChatMessage_Role_
+    commentId: Overload:BotManager.Ai.Models.AiChatMessage.Role
+    fullName: BotManager.Ai.Models.AiChatMessage.Role
+    nameWithType: AiChatMessage.Role
+  - uid: BotManager.Ai.Models.AiChatMessage.Text
+    name: Text
+    href: api/BotManager.Ai.Models.AiChatMessage.html#BotManager_Ai_Models_AiChatMessage_Text
+    commentId: P:BotManager.Ai.Models.AiChatMessage.Text
+    fullName: BotManager.Ai.Models.AiChatMessage.Text
+    nameWithType: AiChatMessage.Text
+  - uid: BotManager.Ai.Models.AiChatMessage.Text*
+    name: Text
+    href: api/BotManager.Ai.Models.AiChatMessage.html#BotManager_Ai_Models_AiChatMessage_Text_
+    commentId: Overload:BotManager.Ai.Models.AiChatMessage.Text
+    fullName: BotManager.Ai.Models.AiChatMessage.Text
+    nameWithType: AiChatMessage.Text
+  - uid: BotManager.Ai.Models.AiChatMessageRole
+    name: AiChatMessageRole
+    href: api/BotManager.Ai.Models.AiChatMessageRole.html
+    commentId: T:BotManager.Ai.Models.AiChatMessageRole
+    fullName: BotManager.Ai.Models.AiChatMessageRole
+    nameWithType: AiChatMessageRole
+  - uid: BotManager.Ai.Models.AiChatMessageRole.Assistant
+    name: Assistant
+    href: api/BotManager.Ai.Models.AiChatMessageRole.html#BotManager_Ai_Models_AiChatMessageRole_Assistant
+    commentId: F:BotManager.Ai.Models.AiChatMessageRole.Assistant
+    fullName: BotManager.Ai.Models.AiChatMessageRole.Assistant
+    nameWithType: AiChatMessageRole.Assistant
+  - uid: BotManager.Ai.Models.AiChatMessageRole.System
+    name: System
+    href: api/BotManager.Ai.Models.AiChatMessageRole.html#BotManager_Ai_Models_AiChatMessageRole_System
+    commentId: F:BotManager.Ai.Models.AiChatMessageRole.System
+    fullName: BotManager.Ai.Models.AiChatMessageRole.System
+    nameWithType: AiChatMessageRole.System
+  - uid: BotManager.Ai.Models.AiChatMessageRole.Tool
+    name: Tool
+    href: api/BotManager.Ai.Models.AiChatMessageRole.html#BotManager_Ai_Models_AiChatMessageRole_Tool
+    commentId: F:BotManager.Ai.Models.AiChatMessageRole.Tool
+    fullName: BotManager.Ai.Models.AiChatMessageRole.Tool
+    nameWithType: AiChatMessageRole.Tool
+  - uid: BotManager.Ai.Models.AiChatMessageRole.User
+    name: User
+    href: api/BotManager.Ai.Models.AiChatMessageRole.html#BotManager_Ai_Models_AiChatMessageRole_User
+    commentId: F:BotManager.Ai.Models.AiChatMessageRole.User
+    fullName: BotManager.Ai.Models.AiChatMessageRole.User
+    nameWithType: AiChatMessageRole.User
+  - uid: BotManager.Ai.Models.AiChatRequest
+    name: AiChatRequest
+    href: api/BotManager.Ai.Models.AiChatRequest.html
+    commentId: T:BotManager.Ai.Models.AiChatRequest
+    fullName: BotManager.Ai.Models.AiChatRequest
+    nameWithType: AiChatRequest
+  - uid: BotManager.Ai.Models.AiChatRequest.#ctor
+    name: AiChatRequest()
+    href: api/BotManager.Ai.Models.AiChatRequest.html#BotManager_Ai_Models_AiChatRequest__ctor
+    commentId: M:BotManager.Ai.Models.AiChatRequest.#ctor
+    name.vb: New()
+    fullName: BotManager.Ai.Models.AiChatRequest.AiChatRequest()
+    fullName.vb: BotManager.Ai.Models.AiChatRequest.New()
+    nameWithType: AiChatRequest.AiChatRequest()
+    nameWithType.vb: AiChatRequest.New()
+  - uid: BotManager.Ai.Models.AiChatRequest.#ctor*
+    name: AiChatRequest
+    href: api/BotManager.Ai.Models.AiChatRequest.html#BotManager_Ai_Models_AiChatRequest__ctor_
+    commentId: Overload:BotManager.Ai.Models.AiChatRequest.#ctor
+    name.vb: New
+    fullName: BotManager.Ai.Models.AiChatRequest.AiChatRequest
+    fullName.vb: BotManager.Ai.Models.AiChatRequest.New
+    nameWithType: AiChatRequest.AiChatRequest
+    nameWithType.vb: AiChatRequest.New
+  - uid: BotManager.Ai.Models.AiChatRequest.Messages
+    name: Messages
+    href: api/BotManager.Ai.Models.AiChatRequest.html#BotManager_Ai_Models_AiChatRequest_Messages
+    commentId: P:BotManager.Ai.Models.AiChatRequest.Messages
+    fullName: BotManager.Ai.Models.AiChatRequest.Messages
+    nameWithType: AiChatRequest.Messages
+  - uid: BotManager.Ai.Models.AiChatRequest.Messages*
+    name: Messages
+    href: api/BotManager.Ai.Models.AiChatRequest.html#BotManager_Ai_Models_AiChatRequest_Messages_
+    commentId: Overload:BotManager.Ai.Models.AiChatRequest.Messages
+    fullName: BotManager.Ai.Models.AiChatRequest.Messages
+    nameWithType: AiChatRequest.Messages
+  - uid: BotManager.Ai.Models.AiChatRequest.Model
+    name: Model
+    href: api/BotManager.Ai.Models.AiChatRequest.html#BotManager_Ai_Models_AiChatRequest_Model
+    commentId: P:BotManager.Ai.Models.AiChatRequest.Model
+    fullName: BotManager.Ai.Models.AiChatRequest.Model
+    nameWithType: AiChatRequest.Model
+  - uid: BotManager.Ai.Models.AiChatRequest.Model*
+    name: Model
+    href: api/BotManager.Ai.Models.AiChatRequest.html#BotManager_Ai_Models_AiChatRequest_Model_
+    commentId: Overload:BotManager.Ai.Models.AiChatRequest.Model
+    fullName: BotManager.Ai.Models.AiChatRequest.Model
+    nameWithType: AiChatRequest.Model
 - uid: BotManager.Discord
   name: BotManager.Discord
   href: api/BotManager.Discord.html
@@ -1018,6 +1333,138 @@ references:
   commentId: Overload:BotManager.Discord.Models.DiscordSlashCommandOption.Type
   fullName: BotManager.Discord.Models.DiscordSlashCommandOption.Type
   nameWithType: DiscordSlashCommandOption.Type
+  - uid: BotManager.Ollama
+    name: BotManager.Ollama
+    href: api/BotManager.Ollama.html
+    commentId: N:BotManager.Ollama
+    fullName: BotManager.Ollama
+    nameWithType: BotManager.Ollama
+  - uid: BotManager.Ollama.Expressions
+    name: BotManager.Ollama.Expressions
+    href: api/BotManager.Ollama.Expressions.html
+    commentId: N:BotManager.Ollama.Expressions
+    fullName: BotManager.Ollama.Expressions
+    nameWithType: BotManager.Ollama.Expressions
+  - uid: BotManager.Ollama.Expressions.OllamaInit
+    name: OllamaInit
+    href: api/BotManager.Ollama.Expressions.OllamaInit.html
+    commentId: T:BotManager.Ollama.Expressions.OllamaInit
+    fullName: BotManager.Ollama.Expressions.OllamaInit
+    nameWithType: OllamaInit
+  - uid: BotManager.Ollama.Expressions.OllamaInit.#ctor
+    name: OllamaInit()
+    href: api/BotManager.Ollama.Expressions.OllamaInit.html#BotManager_Ollama_Expressions_OllamaInit__ctor
+    commentId: M:BotManager.Ollama.Expressions.OllamaInit.#ctor
+    name.vb: New()
+    fullName: BotManager.Ollama.Expressions.OllamaInit.OllamaInit()
+    fullName.vb: BotManager.Ollama.Expressions.OllamaInit.New()
+    nameWithType: OllamaInit.OllamaInit()
+    nameWithType.vb: OllamaInit.New()
+  - uid: BotManager.Ollama.Expressions.OllamaInit.#ctor*
+    name: OllamaInit
+    href: api/BotManager.Ollama.Expressions.OllamaInit.html#BotManager_Ollama_Expressions_OllamaInit__ctor_
+    commentId: Overload:BotManager.Ollama.Expressions.OllamaInit.#ctor
+    name.vb: New
+    fullName: BotManager.Ollama.Expressions.OllamaInit.OllamaInit
+    fullName.vb: BotManager.Ollama.Expressions.OllamaInit.New
+    nameWithType: OllamaInit.OllamaInit
+    nameWithType.vb: OllamaInit.New
+  - uid: BotManager.Ollama.Expressions.OllamaInit.ChatAsync(BotManager.Runtime.RuntimeContext,BotManager.Ai.Models.AiChatRequest)
+    name: ChatAsync(RuntimeContext, AiChatRequest)
+    href: api/BotManager.Ollama.Expressions.OllamaInit.html#BotManager_Ollama_Expressions_OllamaInit_ChatAsync_BotManager_Runtime_RuntimeContext_BotManager_Ai_Models_AiChatRequest_
+    commentId: M:BotManager.Ollama.Expressions.OllamaInit.ChatAsync(BotManager.Runtime.RuntimeContext,BotManager.Ai.Models.AiChatRequest)
+    fullName: BotManager.Ollama.Expressions.OllamaInit.ChatAsync(BotManager.Runtime.RuntimeContext, BotManager.Ai.Models.AiChatRequest)
+    nameWithType: OllamaInit.ChatAsync(RuntimeContext, AiChatRequest)
+  - uid: BotManager.Ollama.Expressions.OllamaInit.ChatAsync*
+    name: ChatAsync
+    href: api/BotManager.Ollama.Expressions.OllamaInit.html#BotManager_Ollama_Expressions_OllamaInit_ChatAsync_
+    commentId: Overload:BotManager.Ollama.Expressions.OllamaInit.ChatAsync
+    fullName: BotManager.Ollama.Expressions.OllamaInit.ChatAsync
+    nameWithType: OllamaInit.ChatAsync
+  - uid: BotManager.Ollama.Expressions.OllamaInit.ExecuteAsync(BotManager.Runtime.RuntimeContext,System.Type)
+    name: ExecuteAsync(RuntimeContext, Type?)
+    href: api/BotManager.Ollama.Expressions.OllamaInit.html#BotManager_Ollama_Expressions_OllamaInit_ExecuteAsync_BotManager_Runtime_RuntimeContext_System_Type_
+    commentId: M:BotManager.Ollama.Expressions.OllamaInit.ExecuteAsync(BotManager.Runtime.RuntimeContext,System.Type)
+    name.vb: ExecuteAsync(RuntimeContext, Type)
+    fullName: BotManager.Ollama.Expressions.OllamaInit.ExecuteAsync(BotManager.Runtime.RuntimeContext, System.Type?)
+    fullName.vb: BotManager.Ollama.Expressions.OllamaInit.ExecuteAsync(BotManager.Runtime.RuntimeContext, System.Type)
+    nameWithType: OllamaInit.ExecuteAsync(RuntimeContext, Type?)
+    nameWithType.vb: OllamaInit.ExecuteAsync(RuntimeContext, Type)
+  - uid: BotManager.Ollama.Expressions.OllamaInit.ExecuteAsync*
+    name: ExecuteAsync
+    href: api/BotManager.Ollama.Expressions.OllamaInit.html#BotManager_Ollama_Expressions_OllamaInit_ExecuteAsync_
+    commentId: Overload:BotManager.Ollama.Expressions.OllamaInit.ExecuteAsync
+    fullName: BotManager.Ollama.Expressions.OllamaInit.ExecuteAsync
+    nameWithType: OllamaInit.ExecuteAsync
+  - uid: BotManager.Ollama.Expressions.OllamaInit.Model
+    name: Model
+    href: api/BotManager.Ollama.Expressions.OllamaInit.html#BotManager_Ollama_Expressions_OllamaInit_Model
+    commentId: P:BotManager.Ollama.Expressions.OllamaInit.Model
+    fullName: BotManager.Ollama.Expressions.OllamaInit.Model
+    nameWithType: OllamaInit.Model
+  - uid: BotManager.Ollama.Expressions.OllamaInit.Model*
+    name: Model
+    href: api/BotManager.Ollama.Expressions.OllamaInit.html#BotManager_Ollama_Expressions_OllamaInit_Model_
+    commentId: Overload:BotManager.Ollama.Expressions.OllamaInit.Model
+    fullName: BotManager.Ollama.Expressions.OllamaInit.Model
+    nameWithType: OllamaInit.Model
+  - uid: BotManager.Ollama.Expressions.OllamaInit.Service
+    name: Service
+    href: api/BotManager.Ollama.Expressions.OllamaInit.html#BotManager_Ollama_Expressions_OllamaInit_Service
+    commentId: P:BotManager.Ollama.Expressions.OllamaInit.Service
+    fullName: BotManager.Ollama.Expressions.OllamaInit.Service
+    nameWithType: OllamaInit.Service
+  - uid: BotManager.Ollama.Expressions.OllamaInit.Service*
+    name: Service
+    href: api/BotManager.Ollama.Expressions.OllamaInit.html#BotManager_Ollama_Expressions_OllamaInit_Service_
+    commentId: Overload:BotManager.Ollama.Expressions.OllamaInit.Service
+    fullName: BotManager.Ollama.Expressions.OllamaInit.Service
+    nameWithType: OllamaInit.Service
+  - uid: BotManager.Ollama.Expressions.OllamaInit.SupportsModel(System.String)
+    name: SupportsModel(string)
+    href: api/BotManager.Ollama.Expressions.OllamaInit.html#BotManager_Ollama_Expressions_OllamaInit_SupportsModel_System_String_
+    commentId: M:BotManager.Ollama.Expressions.OllamaInit.SupportsModel(System.String)
+    name.vb: SupportsModel(String)
+    fullName: BotManager.Ollama.Expressions.OllamaInit.SupportsModel(string)
+    fullName.vb: BotManager.Ollama.Expressions.OllamaInit.SupportsModel(String)
+    nameWithType: OllamaInit.SupportsModel(string)
+    nameWithType.vb: OllamaInit.SupportsModel(String)
+  - uid: BotManager.Ollama.Expressions.OllamaInit.SupportsModel*
+    name: SupportsModel
+    href: api/BotManager.Ollama.Expressions.OllamaInit.html#BotManager_Ollama_Expressions_OllamaInit_SupportsModel_
+    commentId: Overload:BotManager.Ollama.Expressions.OllamaInit.SupportsModel
+    fullName: BotManager.Ollama.Expressions.OllamaInit.SupportsModel
+    nameWithType: OllamaInit.SupportsModel
+  - uid: BotManager.Ollama.Expressions.OllamaInit.Uri
+    name: Uri
+    href: api/BotManager.Ollama.Expressions.OllamaInit.html#BotManager_Ollama_Expressions_OllamaInit_Uri
+    commentId: P:BotManager.Ollama.Expressions.OllamaInit.Uri
+    fullName: BotManager.Ollama.Expressions.OllamaInit.Uri
+    nameWithType: OllamaInit.Uri
+  - uid: BotManager.Ollama.Expressions.OllamaInit.Uri*
+    name: Uri
+    href: api/BotManager.Ollama.Expressions.OllamaInit.html#BotManager_Ollama_Expressions_OllamaInit_Uri_
+    commentId: Overload:BotManager.Ollama.Expressions.OllamaInit.Uri
+    fullName: BotManager.Ollama.Expressions.OllamaInit.Uri
+    nameWithType: OllamaInit.Uri
+  - uid: BotManager.Ollama.OllamaPlugin
+    name: OllamaPlugin
+    href: api/BotManager.Ollama.OllamaPlugin.html
+    commentId: T:BotManager.Ollama.OllamaPlugin
+    fullName: BotManager.Ollama.OllamaPlugin
+    nameWithType: OllamaPlugin
+  - uid: BotManager.Ollama.OllamaPlugin.Register
+    name: Register()
+    href: api/BotManager.Ollama.OllamaPlugin.html#BotManager_Ollama_OllamaPlugin_Register
+    commentId: M:BotManager.Ollama.OllamaPlugin.Register
+    fullName: BotManager.Ollama.OllamaPlugin.Register()
+    nameWithType: OllamaPlugin.Register()
+  - uid: BotManager.Ollama.OllamaPlugin.Register*
+    name: Register
+    href: api/BotManager.Ollama.OllamaPlugin.html#BotManager_Ollama_OllamaPlugin_Register_
+    commentId: Overload:BotManager.Ollama.OllamaPlugin.Register
+    fullName: BotManager.Ollama.OllamaPlugin.Register
+    nameWithType: OllamaPlugin.Register
 - uid: BotManager.OpenAi
   name: BotManager.OpenAi
   href: api/BotManager.OpenAi.html
@@ -1117,6 +1564,18 @@ references:
   commentId: Overload:BotManager.OpenAi.Expressions.OpenAiInit.ApiKey
   fullName: BotManager.OpenAi.Expressions.OpenAiInit.ApiKey
   nameWithType: OpenAiInit.ApiKey
+  - uid: BotManager.OpenAi.Expressions.OpenAiInit.ChatAsync(BotManager.Runtime.RuntimeContext,BotManager.Ai.Models.AiChatRequest)
+    name: ChatAsync(RuntimeContext, AiChatRequest)
+    href: api/BotManager.OpenAi.Expressions.OpenAiInit.html#BotManager_OpenAi_Expressions_OpenAiInit_ChatAsync_BotManager_Runtime_RuntimeContext_BotManager_Ai_Models_AiChatRequest_
+    commentId: M:BotManager.OpenAi.Expressions.OpenAiInit.ChatAsync(BotManager.Runtime.RuntimeContext,BotManager.Ai.Models.AiChatRequest)
+    fullName: BotManager.OpenAi.Expressions.OpenAiInit.ChatAsync(BotManager.Runtime.RuntimeContext, BotManager.Ai.Models.AiChatRequest)
+    nameWithType: OpenAiInit.ChatAsync(RuntimeContext, AiChatRequest)
+  - uid: BotManager.OpenAi.Expressions.OpenAiInit.ChatAsync*
+    name: ChatAsync
+    href: api/BotManager.OpenAi.Expressions.OpenAiInit.html#BotManager_OpenAi_Expressions_OpenAiInit_ChatAsync_
+    commentId: Overload:BotManager.OpenAi.Expressions.OpenAiInit.ChatAsync
+    fullName: BotManager.OpenAi.Expressions.OpenAiInit.ChatAsync
+    nameWithType: OpenAiInit.ChatAsync
 - uid: BotManager.OpenAi.Expressions.OpenAiInit.ExecuteAsync(BotManager.Runtime.RuntimeContext,System.Type)
   name: ExecuteAsync(RuntimeContext, Type?)
   href: api/BotManager.OpenAi.Expressions.OpenAiInit.html#BotManager_OpenAi_Expressions_OpenAiInit_ExecuteAsync_BotManager_Runtime_RuntimeContext_System_Type_
@@ -1156,6 +1615,21 @@ references:
   commentId: Overload:BotManager.OpenAi.Expressions.OpenAiInit.Service
   fullName: BotManager.OpenAi.Expressions.OpenAiInit.Service
   nameWithType: OpenAiInit.Service
+  - uid: BotManager.OpenAi.Expressions.OpenAiInit.SupportsModel(System.String)
+    name: SupportsModel(string)
+    href: api/BotManager.OpenAi.Expressions.OpenAiInit.html#BotManager_OpenAi_Expressions_OpenAiInit_SupportsModel_System_String_
+    commentId: M:BotManager.OpenAi.Expressions.OpenAiInit.SupportsModel(System.String)
+    name.vb: SupportsModel(String)
+    fullName: BotManager.OpenAi.Expressions.OpenAiInit.SupportsModel(string)
+    fullName.vb: BotManager.OpenAi.Expressions.OpenAiInit.SupportsModel(String)
+    nameWithType: OpenAiInit.SupportsModel(string)
+    nameWithType.vb: OpenAiInit.SupportsModel(String)
+  - uid: BotManager.OpenAi.Expressions.OpenAiInit.SupportsModel*
+    name: SupportsModel
+    href: api/BotManager.OpenAi.Expressions.OpenAiInit.html#BotManager_OpenAi_Expressions_OpenAiInit_SupportsModel_
+    commentId: Overload:BotManager.OpenAi.Expressions.OpenAiInit.SupportsModel
+    fullName: BotManager.OpenAi.Expressions.OpenAiInit.SupportsModel
+    nameWithType: OpenAiInit.SupportsModel
 - uid: BotManager.OpenAi.Models
   name: BotManager.OpenAi.Models
   href: api/BotManager.OpenAi.Models.html

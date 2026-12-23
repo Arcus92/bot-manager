@@ -5,6 +5,146 @@
   "files": [
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/BotManager.Ai.AiPlugin.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BotManager.Ai.AiPlugin.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BotManager.Ai.AiPlugin",
+      "Summary": "<p sourcefile=\"api/BotManager.Ai.AiPlugin.yml\" sourcestartlinenumber=\"1\">Static plugin class for the AI extension.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BotManager.Ai.AiProvider.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BotManager.Ai.AiProvider.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BotManager.Ai.AiProvider",
+      "Summary": "<p sourcefile=\"api/BotManager.Ai.AiProvider.yml\" sourcestartlinenumber=\"1\">Static handler for <xref href=\"BotManager.Ai.IAiProvider\" data-throw-if-not-resolved=\"false\"></xref>. Use <xref href=\"BotManager.Ai.AiProvider.Register(BotManager.Ai.IAiProvider)\" data-throw-if-not-resolved=\"false\"></xref> to add a global provider.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BotManager.Ai.Expressions.AiChat.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BotManager.Ai.Expressions.AiChat.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BotManager.Ai.Expressions.AiChat",
+      "Summary": "<p>\n    Executes a chat request to the AI provider. The <xref href=\"BotManager.Ai.AiProvider\" data-throw-if-not-resolved=\"false\"></xref> must be registered.\n</p>\n<p>\n    Return type is <xref href=\"System.String\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<example>\n    This JSON example sends an AI chat request and returns the result:\n<pre><code class=\"lang-csharp\">{ \"$AiChat\": { \"Messages\": [\n  { \"Role\": \"System\", \"Text\": \"Create a recipe suggestion for the following ingredient list:\" },\n  { \"Role\": \"User\", \"Text\": \"Cheesecake\" }\n] } }</code></pre>\n</example>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BotManager.Ai.Expressions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BotManager.Ai.Expressions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BotManager.Ai.Expressions",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BotManager.Ai.IAiProvider.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BotManager.Ai.IAiProvider.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BotManager.Ai.IAiProvider",
+      "Summary": "<p sourcefile=\"api/BotManager.Ai.IAiProvider.yml\" sourcestartlinenumber=\"1\">The interface for a generic AI provider.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BotManager.Ai.Models.AiChatMessage.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BotManager.Ai.Models.AiChatMessage.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BotManager.Ai.Models.AiChatMessage",
+      "Summary": "<p sourcefile=\"api/BotManager.Ai.Models.AiChatMessage.yml\" sourcestartlinenumber=\"1\">Defines a single chat message for an AI chat expression.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BotManager.Ai.Models.AiChatMessageRole.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BotManager.Ai.Models.AiChatMessageRole.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BotManager.Ai.Models.AiChatMessageRole",
+      "Summary": "<p sourcefile=\"api/BotManager.Ai.Models.AiChatMessageRole.yml\" sourcestartlinenumber=\"1\">Defines the role of the chat message for an AI chat expression.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BotManager.Ai.Models.AiChatRequest.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BotManager.Ai.Models.AiChatRequest.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BotManager.Ai.Models.AiChatRequest",
+      "Summary": "<p sourcefile=\"api/BotManager.Ai.Models.AiChatRequest.yml\" sourcestartlinenumber=\"1\">An AI chat request. Use with <xref href=\"BotManager.Ai.IAiProvider.ChatAsync(BotManager.Runtime.RuntimeContext%2cBotManager.Ai.Models.AiChatRequest)\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BotManager.Ai.Models.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BotManager.Ai.Models.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BotManager.Ai.Models",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BotManager.Ai.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BotManager.Ai.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BotManager.Ai",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/BotManager.Discord.Converters.DiscordIdentifierConverter.yml",
       "output": {
         ".html": {
@@ -229,6 +369,62 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/BotManager.Ollama.Expressions.OllamaInit.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BotManager.Ollama.Expressions.OllamaInit.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BotManager.Ollama.Expressions.OllamaInit",
+      "Summary": "<p>\n    The Ollama plugin will connect to an Ollama server by using the <xref href=\"BotManager.Ollama.Expressions.OllamaInit.Uri\" data-throw-if-not-resolved=\"false\"></xref> and allows you to run AI\n    expressions like <xref href=\"BotManager.Ai.Expressions.AiChat\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<p>\n    Return type is <code>null</code>.\n</p>\n<example>\n    This JSON example initials Ollama and returns <code>null</code>:\n<pre><code class=\"lang-csharp\">{ \"OllamaInit\": { \"Model\": \"gpt-4o\", \"Uri\": \"http://localhost:11434\" }</code></pre>\n</example>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BotManager.Ollama.Expressions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BotManager.Ollama.Expressions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BotManager.Ollama.Expressions",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BotManager.Ollama.OllamaPlugin.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BotManager.Ollama.OllamaPlugin.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BotManager.Ollama.OllamaPlugin",
+      "Summary": "<p sourcefile=\"api/BotManager.Ollama.OllamaPlugin.yml\" sourcestartlinenumber=\"1\">Static plugin class for the Ollama extension.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BotManager.Ollama.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BotManager.Ollama.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BotManager.Ollama",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/BotManager.OpenAi.Expressions.OpenAiChat.yml",
       "output": {
         ".html": {
@@ -253,7 +449,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.OpenAi.Expressions.OpenAiInit",
-      "Summary": "<p>\n    The OpenAI plugin will connect to the OpenAI api by using the <xref href=\"BotManager.OpenAi.Expressions.OpenAiInit.ApiKey\" data-throw-if-not-resolved=\"false\"></xref> and allows you to run AI\n    expressions like <xref href=\"BotManager.OpenAi.Expressions.OpenAiChat\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<p>\n    Return type is <code>null</code>.\n</p>\n<example>\n    This JSON example initials OpenAI and returns <code>null</code>:\n<pre><code class=\"lang-csharp\">{ \"$OpenAiInit\": { \"Model\": \"gpt-4o\", \"ApiKey\": { \"$Env\": \"OPENAI_API_KEY\" } } }</code></pre>\n</example>\n"
+      "Summary": "<p>\n    The OpenAI plugin will connect to the OpenAI api by using the <xref href=\"BotManager.OpenAi.Expressions.OpenAiInit.ApiKey\" data-throw-if-not-resolved=\"false\"></xref> and allows you to run AI\n    expressions like <xref href=\"BotManager.Ai.Expressions.AiChat\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<p>\n    Return type is <code>null</code>.\n</p>\n<example>\n    This JSON example initials OpenAI and returns <code>null</code>:\n<pre><code class=\"lang-csharp\">{ \"$OpenAiInit\": { \"Model\": \"gpt-4o\", \"ApiKey\": { \"$Env\": \"OPENAI_API_KEY\" } } }</code></pre>\n</example>\n"
     },
     {
       "type": "ManagedReference",
