@@ -379,7 +379,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "BotManager.Ollama.Expressions.OllamaInit",
-      "Summary": "<p>\n    The Ollama plugin will connect to an Ollama server by using the <xref href=\"BotManager.Ollama.Expressions.OllamaInit.Uri\" data-throw-if-not-resolved=\"false\"></xref> and allows you to run AI\n    expressions like <xref href=\"BotManager.Ai.Expressions.AiChat\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<p>\n    Return type is <code>null</code>.\n</p>\n<example>\n    This JSON example initials Ollama and returns <code>null</code>:\n<pre><code class=\"lang-csharp\">{ \"OllamaInit\": { \"Model\": \"gpt-4o\", \"Uri\": \"http://localhost:11434\" }</code></pre>\n</example>\n"
+      "Summary": "<p>\n    The Ollama plugin will connect to an Ollama server by using the <xref href=\"BotManager.Ollama.Expressions.OllamaInit.Uri\" data-throw-if-not-resolved=\"false\"></xref> and allows you to run AI\n    expressions like <xref href=\"BotManager.Ai.Expressions.AiChat\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<p>\n    Return type is <code>null</code>.\n</p>\n<example>\n    This JSON example initials Ollama and returns <code>null</code>:\n<pre><code class=\"lang-csharp\">{ \"$OllamaInit\": { \"Model\": \"gpt-4o\", \"Uri\": \"http://localhost:11434\" }</code></pre>\n</example>\n"
     },
     {
       "type": "ManagedReference",

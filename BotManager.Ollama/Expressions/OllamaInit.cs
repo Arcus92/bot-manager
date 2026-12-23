@@ -20,7 +20,7 @@ namespace BotManager.Ollama.Expressions;
 ///     <example>
 ///         This JSON example initials Ollama and returns <c>null</c>:
 ///         <code>
-/// { "OllamaInit": { "Model": "gpt-4o", "Uri": "http://localhost:11434" }
+/// { "$OllamaInit": { "Model": "gpt-4o", "Uri": "http://localhost:11434" }
 /// </code>
 ///     </example>
 /// </summary>
