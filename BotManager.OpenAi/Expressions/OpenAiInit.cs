@@ -79,7 +79,7 @@ public sealed class OpenAiInit : IExpression, IAiProvider
     public async Task<string?> ChatAsync(RuntimeContext context, AiChatRequest request)
     {
         // Builds the messages
-        var messageList = new List<ChatMessage>();
+        var messages = new List<ChatMessage>();
 
         context.Logger.Info(Tag, "Sending OpenAI chat request...");
 
@@ -92,16 +92,16 @@ public sealed class OpenAiInit : IExpression, IAiProvider
             switch (message.Role)
             {
                 case AiChatMessageRole.System:
-                    messageList.Add(new SystemChatMessage(text));
+                    messages.Add(new SystemChatMessage(text));
                     break;
                 case AiChatMessageRole.User:
-                    messageList.Add(new UserChatMessage(text));
+                    messages.Add(new UserChatMessage(text));
                     break;
                 case AiChatMessageRole.Assistant:
-                    messageList.Add(new AssistantChatMessage(text));
+                    messages.Add(new AssistantChatMessage(text));
                     break;
                 case AiChatMessageRole.Tool:
-                    messageList.Add(new ToolChatMessage(text));
+                    messages.Add(new ToolChatMessage(text));
                     break;
                 default:
                     context.Logger.Error(Tag, $"Unknown chat message role '{message.Role}'!");
@@ -110,13 +110,13 @@ public sealed class OpenAiInit : IExpression, IAiProvider
         }
 
         // Skips the response if no message were defined
-        if (messageList.Count == 0) return null;
+        if (messages.Count == 0) return null;
 
 
         // Fetches the result
         try
         {
-            var response = await Service.CompleteChatAsync(messageList);
+            var response = await Service.CompleteChatAsync(messages);
 
             var answer = response.Value.Content.First();
             return answer.Text;

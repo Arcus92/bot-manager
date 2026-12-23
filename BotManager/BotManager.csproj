@@ -11,6 +11,7 @@
 
     <ItemGroup>
         <ProjectReference Include="..\BotManager.Discord\BotManager.Discord.csproj"/>
+        <ProjectReference Include="..\BotManager.Ollama\BotManager.Ollama.csproj"/>
         <ProjectReference Include="..\BotManager.OpenAi\BotManager.OpenAi.csproj"/>
     </ItemGroup>
 
