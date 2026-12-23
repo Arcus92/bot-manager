@@ -64,117 +64,6 @@ references:
   commentId: Overload:BotManager.Discord.Converters.DiscordIdentifierConverter.Write
   fullName: BotManager.Discord.Converters.DiscordIdentifierConverter.Write
   nameWithType: DiscordIdentifierConverter.Write
-- uid: BotManager.Discord.DiscordHelper
-  name: DiscordHelper
-  href: api/BotManager.Discord.DiscordHelper.html
-  commentId: T:BotManager.Discord.DiscordHelper
-  fullName: BotManager.Discord.DiscordHelper
-  nameWithType: DiscordHelper
-- uid: BotManager.Discord.DiscordHelper.GetDiscord(BotManager.Runtime.RuntimeContext)
-  name: GetDiscord(RuntimeContext)
-  href: api/BotManager.Discord.DiscordHelper.html#BotManager_Discord_DiscordHelper_GetDiscord_BotManager_Runtime_RuntimeContext_
-  commentId: M:BotManager.Discord.DiscordHelper.GetDiscord(BotManager.Runtime.RuntimeContext)
-  fullName: BotManager.Discord.DiscordHelper.GetDiscord(BotManager.Runtime.RuntimeContext)
-  nameWithType: DiscordHelper.GetDiscord(RuntimeContext)
-- uid: BotManager.Discord.DiscordHelper.GetDiscord*
-  name: GetDiscord
-  href: api/BotManager.Discord.DiscordHelper.html#BotManager_Discord_DiscordHelper_GetDiscord_
-  commentId: Overload:BotManager.Discord.DiscordHelper.GetDiscord
-  fullName: BotManager.Discord.DiscordHelper.GetDiscord
-  nameWithType: DiscordHelper.GetDiscord
-- uid: BotManager.Discord.DiscordHelper.GetDiscordChannel(BotManager.Runtime.RuntimeContext)
-  name: GetDiscordChannel(RuntimeContext)
-  href: api/BotManager.Discord.DiscordHelper.html#BotManager_Discord_DiscordHelper_GetDiscordChannel_BotManager_Runtime_RuntimeContext_
-  commentId: M:BotManager.Discord.DiscordHelper.GetDiscordChannel(BotManager.Runtime.RuntimeContext)
-  fullName: BotManager.Discord.DiscordHelper.GetDiscordChannel(BotManager.Runtime.RuntimeContext)
-  nameWithType: DiscordHelper.GetDiscordChannel(RuntimeContext)
-- uid: BotManager.Discord.DiscordHelper.GetDiscordChannel*
-  name: GetDiscordChannel
-  href: api/BotManager.Discord.DiscordHelper.html#BotManager_Discord_DiscordHelper_GetDiscordChannel_
-  commentId: Overload:BotManager.Discord.DiscordHelper.GetDiscordChannel
-  fullName: BotManager.Discord.DiscordHelper.GetDiscordChannel
-  nameWithType: DiscordHelper.GetDiscordChannel
-- uid: BotManager.Discord.DiscordHelper.GetDiscordChannelAsync(BotManager.Runtime.RuntimeContext,BotManager.Runtime.IExpression,BotManager.Runtime.IExpression)
-  name: GetDiscordChannelAsync(RuntimeContext, IExpression?, IExpression?)
-  href: api/BotManager.Discord.DiscordHelper.html#BotManager_Discord_DiscordHelper_GetDiscordChannelAsync_BotManager_Runtime_RuntimeContext_BotManager_Runtime_IExpression_BotManager_Runtime_IExpression_
-  commentId: M:BotManager.Discord.DiscordHelper.GetDiscordChannelAsync(BotManager.Runtime.RuntimeContext,BotManager.Runtime.IExpression,BotManager.Runtime.IExpression)
-  name.vb: GetDiscordChannelAsync(RuntimeContext, IExpression, IExpression)
-  fullName: BotManager.Discord.DiscordHelper.GetDiscordChannelAsync(BotManager.Runtime.RuntimeContext, BotManager.Runtime.IExpression?, BotManager.Runtime.IExpression?)
-  fullName.vb: BotManager.Discord.DiscordHelper.GetDiscordChannelAsync(BotManager.Runtime.RuntimeContext, BotManager.Runtime.IExpression, BotManager.Runtime.IExpression)
-  nameWithType: DiscordHelper.GetDiscordChannelAsync(RuntimeContext, IExpression?, IExpression?)
-  nameWithType.vb: DiscordHelper.GetDiscordChannelAsync(RuntimeContext, IExpression, IExpression)
-- uid: BotManager.Discord.DiscordHelper.GetDiscordChannelAsync*
-  name: GetDiscordChannelAsync
-  href: api/BotManager.Discord.DiscordHelper.html#BotManager_Discord_DiscordHelper_GetDiscordChannelAsync_
-  commentId: Overload:BotManager.Discord.DiscordHelper.GetDiscordChannelAsync
-  fullName: BotManager.Discord.DiscordHelper.GetDiscordChannelAsync
-  nameWithType: DiscordHelper.GetDiscordChannelAsync
-- uid: BotManager.Discord.DiscordHelper.GetDiscordCommand(BotManager.Runtime.RuntimeContext)
-  name: GetDiscordCommand(RuntimeContext)
-  href: api/BotManager.Discord.DiscordHelper.html#BotManager_Discord_DiscordHelper_GetDiscordCommand_BotManager_Runtime_RuntimeContext_
-  commentId: M:BotManager.Discord.DiscordHelper.GetDiscordCommand(BotManager.Runtime.RuntimeContext)
-  fullName: BotManager.Discord.DiscordHelper.GetDiscordCommand(BotManager.Runtime.RuntimeContext)
-  nameWithType: DiscordHelper.GetDiscordCommand(RuntimeContext)
-- uid: BotManager.Discord.DiscordHelper.GetDiscordCommand*
-  name: GetDiscordCommand
-  href: api/BotManager.Discord.DiscordHelper.html#BotManager_Discord_DiscordHelper_GetDiscordCommand_
-  commentId: Overload:BotManager.Discord.DiscordHelper.GetDiscordCommand
-  fullName: BotManager.Discord.DiscordHelper.GetDiscordCommand
-  nameWithType: DiscordHelper.GetDiscordCommand
-- uid: BotManager.Discord.DiscordHelper.GetDiscordGuild(BotManager.Runtime.RuntimeContext)
-  name: GetDiscordGuild(RuntimeContext)
-  href: api/BotManager.Discord.DiscordHelper.html#BotManager_Discord_DiscordHelper_GetDiscordGuild_BotManager_Runtime_RuntimeContext_
-  commentId: M:BotManager.Discord.DiscordHelper.GetDiscordGuild(BotManager.Runtime.RuntimeContext)
-  fullName: BotManager.Discord.DiscordHelper.GetDiscordGuild(BotManager.Runtime.RuntimeContext)
-  nameWithType: DiscordHelper.GetDiscordGuild(RuntimeContext)
-- uid: BotManager.Discord.DiscordHelper.GetDiscordGuild*
-  name: GetDiscordGuild
-  href: api/BotManager.Discord.DiscordHelper.html#BotManager_Discord_DiscordHelper_GetDiscordGuild_
-  commentId: Overload:BotManager.Discord.DiscordHelper.GetDiscordGuild
-  fullName: BotManager.Discord.DiscordHelper.GetDiscordGuild
-  nameWithType: DiscordHelper.GetDiscordGuild
-- uid: BotManager.Discord.DiscordHelper.GetDiscordGuildAsync(BotManager.Runtime.RuntimeContext,BotManager.Runtime.IExpression)
-  name: GetDiscordGuildAsync(RuntimeContext, IExpression?)
-  href: api/BotManager.Discord.DiscordHelper.html#BotManager_Discord_DiscordHelper_GetDiscordGuildAsync_BotManager_Runtime_RuntimeContext_BotManager_Runtime_IExpression_
-  commentId: M:BotManager.Discord.DiscordHelper.GetDiscordGuildAsync(BotManager.Runtime.RuntimeContext,BotManager.Runtime.IExpression)
-  name.vb: GetDiscordGuildAsync(RuntimeContext, IExpression)
-  fullName: BotManager.Discord.DiscordHelper.GetDiscordGuildAsync(BotManager.Runtime.RuntimeContext, BotManager.Runtime.IExpression?)
-  fullName.vb: BotManager.Discord.DiscordHelper.GetDiscordGuildAsync(BotManager.Runtime.RuntimeContext, BotManager.Runtime.IExpression)
-  nameWithType: DiscordHelper.GetDiscordGuildAsync(RuntimeContext, IExpression?)
-  nameWithType.vb: DiscordHelper.GetDiscordGuildAsync(RuntimeContext, IExpression)
-- uid: BotManager.Discord.DiscordHelper.GetDiscordGuildAsync*
-  name: GetDiscordGuildAsync
-  href: api/BotManager.Discord.DiscordHelper.html#BotManager_Discord_DiscordHelper_GetDiscordGuildAsync_
-  commentId: Overload:BotManager.Discord.DiscordHelper.GetDiscordGuildAsync
-  fullName: BotManager.Discord.DiscordHelper.GetDiscordGuildAsync
-  nameWithType: DiscordHelper.GetDiscordGuildAsync
-- uid: BotManager.Discord.DiscordHelper.GetDiscordIdentifierAsync(BotManager.Runtime.RuntimeContext,BotManager.Runtime.IExpression)
-  name: GetDiscordIdentifierAsync(RuntimeContext, IExpression?)
-  href: api/BotManager.Discord.DiscordHelper.html#BotManager_Discord_DiscordHelper_GetDiscordIdentifierAsync_BotManager_Runtime_RuntimeContext_BotManager_Runtime_IExpression_
-  commentId: M:BotManager.Discord.DiscordHelper.GetDiscordIdentifierAsync(BotManager.Runtime.RuntimeContext,BotManager.Runtime.IExpression)
-  name.vb: GetDiscordIdentifierAsync(RuntimeContext, IExpression)
-  fullName: BotManager.Discord.DiscordHelper.GetDiscordIdentifierAsync(BotManager.Runtime.RuntimeContext, BotManager.Runtime.IExpression?)
-  fullName.vb: BotManager.Discord.DiscordHelper.GetDiscordIdentifierAsync(BotManager.Runtime.RuntimeContext, BotManager.Runtime.IExpression)
-  nameWithType: DiscordHelper.GetDiscordIdentifierAsync(RuntimeContext, IExpression?)
-  nameWithType.vb: DiscordHelper.GetDiscordIdentifierAsync(RuntimeContext, IExpression)
-- uid: BotManager.Discord.DiscordHelper.GetDiscordIdentifierAsync*
-  name: GetDiscordIdentifierAsync
-  href: api/BotManager.Discord.DiscordHelper.html#BotManager_Discord_DiscordHelper_GetDiscordIdentifierAsync_
-  commentId: Overload:BotManager.Discord.DiscordHelper.GetDiscordIdentifierAsync
-  fullName: BotManager.Discord.DiscordHelper.GetDiscordIdentifierAsync
-  nameWithType: DiscordHelper.GetDiscordIdentifierAsync
-- uid: BotManager.Discord.DiscordHelper.GetDiscordUser(BotManager.Runtime.RuntimeContext)
-  name: GetDiscordUser(RuntimeContext)
-  href: api/BotManager.Discord.DiscordHelper.html#BotManager_Discord_DiscordHelper_GetDiscordUser_BotManager_Runtime_RuntimeContext_
-  commentId: M:BotManager.Discord.DiscordHelper.GetDiscordUser(BotManager.Runtime.RuntimeContext)
-  fullName: BotManager.Discord.DiscordHelper.GetDiscordUser(BotManager.Runtime.RuntimeContext)
-  nameWithType: DiscordHelper.GetDiscordUser(RuntimeContext)
-- uid: BotManager.Discord.DiscordHelper.GetDiscordUser*
-  name: GetDiscordUser
-  href: api/BotManager.Discord.DiscordHelper.html#BotManager_Discord_DiscordHelper_GetDiscordUser_
-  commentId: Overload:BotManager.Discord.DiscordHelper.GetDiscordUser
-  fullName: BotManager.Discord.DiscordHelper.GetDiscordUser
-  nameWithType: DiscordHelper.GetDiscordUser
 - uid: BotManager.Discord.DiscordPlugin
   name: DiscordPlugin
   href: api/BotManager.Discord.DiscordPlugin.html
@@ -1351,24 +1240,6 @@ references:
   commentId: F:BotManager.OpenAi.Models.OpenAiChatMessageRole.User
   fullName: BotManager.OpenAi.Models.OpenAiChatMessageRole.User
   nameWithType: OpenAiChatMessageRole.User
-- uid: BotManager.OpenAi.OpenAiHelper
-  name: OpenAiHelper
-  href: api/BotManager.OpenAi.OpenAiHelper.html
-  commentId: T:BotManager.OpenAi.OpenAiHelper
-  fullName: BotManager.OpenAi.OpenAiHelper
-  nameWithType: OpenAiHelper
-- uid: BotManager.OpenAi.OpenAiHelper.GetOpenAi(BotManager.Runtime.RuntimeContext)
-  name: GetOpenAi(RuntimeContext)
-  href: api/BotManager.OpenAi.OpenAiHelper.html#BotManager_OpenAi_OpenAiHelper_GetOpenAi_BotManager_Runtime_RuntimeContext_
-  commentId: M:BotManager.OpenAi.OpenAiHelper.GetOpenAi(BotManager.Runtime.RuntimeContext)
-  fullName: BotManager.OpenAi.OpenAiHelper.GetOpenAi(BotManager.Runtime.RuntimeContext)
-  nameWithType: OpenAiHelper.GetOpenAi(RuntimeContext)
-- uid: BotManager.OpenAi.OpenAiHelper.GetOpenAi*
-  name: GetOpenAi
-  href: api/BotManager.OpenAi.OpenAiHelper.html#BotManager_OpenAi_OpenAiHelper_GetOpenAi_
-  commentId: Overload:BotManager.OpenAi.OpenAiHelper.GetOpenAi
-  fullName: BotManager.OpenAi.OpenAiHelper.GetOpenAi
-  nameWithType: OpenAiHelper.GetOpenAi
 - uid: BotManager.OpenAi.OpenAiPlugin
   name: OpenAiPlugin
   href: api/BotManager.OpenAi.OpenAiPlugin.html
@@ -1417,6 +1288,42 @@ references:
   commentId: N:BotManager.Runtime.Attributes
   fullName: BotManager.Runtime.Attributes
   nameWithType: BotManager.Runtime.Attributes
+- uid: BotManager.Runtime.Attributes.ExpressionDisplayTextAttribute
+  name: ExpressionDisplayTextAttribute
+  href: api/BotManager.Runtime.Attributes.ExpressionDisplayTextAttribute.html
+  commentId: T:BotManager.Runtime.Attributes.ExpressionDisplayTextAttribute
+  fullName: BotManager.Runtime.Attributes.ExpressionDisplayTextAttribute
+  nameWithType: ExpressionDisplayTextAttribute
+- uid: BotManager.Runtime.Attributes.ExpressionDisplayTextAttribute.#ctor(System.String)
+  name: ExpressionDisplayTextAttribute(string)
+  href: api/BotManager.Runtime.Attributes.ExpressionDisplayTextAttribute.html#BotManager_Runtime_Attributes_ExpressionDisplayTextAttribute__ctor_System_String_
+  commentId: M:BotManager.Runtime.Attributes.ExpressionDisplayTextAttribute.#ctor(System.String)
+  name.vb: New(String)
+  fullName: BotManager.Runtime.Attributes.ExpressionDisplayTextAttribute.ExpressionDisplayTextAttribute(string)
+  fullName.vb: BotManager.Runtime.Attributes.ExpressionDisplayTextAttribute.New(String)
+  nameWithType: ExpressionDisplayTextAttribute.ExpressionDisplayTextAttribute(string)
+  nameWithType.vb: ExpressionDisplayTextAttribute.New(String)
+- uid: BotManager.Runtime.Attributes.ExpressionDisplayTextAttribute.#ctor*
+  name: ExpressionDisplayTextAttribute
+  href: api/BotManager.Runtime.Attributes.ExpressionDisplayTextAttribute.html#BotManager_Runtime_Attributes_ExpressionDisplayTextAttribute__ctor_
+  commentId: Overload:BotManager.Runtime.Attributes.ExpressionDisplayTextAttribute.#ctor
+  name.vb: New
+  fullName: BotManager.Runtime.Attributes.ExpressionDisplayTextAttribute.ExpressionDisplayTextAttribute
+  fullName.vb: BotManager.Runtime.Attributes.ExpressionDisplayTextAttribute.New
+  nameWithType: ExpressionDisplayTextAttribute.ExpressionDisplayTextAttribute
+  nameWithType.vb: ExpressionDisplayTextAttribute.New
+- uid: BotManager.Runtime.Attributes.ExpressionDisplayTextAttribute.DisplayText
+  name: DisplayText
+  href: api/BotManager.Runtime.Attributes.ExpressionDisplayTextAttribute.html#BotManager_Runtime_Attributes_ExpressionDisplayTextAttribute_DisplayText
+  commentId: P:BotManager.Runtime.Attributes.ExpressionDisplayTextAttribute.DisplayText
+  fullName: BotManager.Runtime.Attributes.ExpressionDisplayTextAttribute.DisplayText
+  nameWithType: ExpressionDisplayTextAttribute.DisplayText
+- uid: BotManager.Runtime.Attributes.ExpressionDisplayTextAttribute.DisplayText*
+  name: DisplayText
+  href: api/BotManager.Runtime.Attributes.ExpressionDisplayTextAttribute.html#BotManager_Runtime_Attributes_ExpressionDisplayTextAttribute_DisplayText_
+  commentId: Overload:BotManager.Runtime.Attributes.ExpressionDisplayTextAttribute.DisplayText
+  fullName: BotManager.Runtime.Attributes.ExpressionDisplayTextAttribute.DisplayText
+  nameWithType: ExpressionDisplayTextAttribute.DisplayText
 - uid: BotManager.Runtime.Attributes.ExpressionNativeNullAttribute
   name: ExpressionNativeNullAttribute
   href: api/BotManager.Runtime.Attributes.ExpressionNativeNullAttribute.html
@@ -4855,30 +4762,6 @@ references:
   commentId: Overload:BotManager.Runtime.IExpression.Types
   fullName: BotManager.Runtime.IExpression.Types
   nameWithType: IExpression.Types
-- uid: BotManager.Runtime.JsonRootPropertyAttribute
-  name: JsonRootPropertyAttribute
-  href: api/BotManager.Runtime.JsonRootPropertyAttribute.html
-  commentId: T:BotManager.Runtime.JsonRootPropertyAttribute
-  fullName: BotManager.Runtime.JsonRootPropertyAttribute
-  nameWithType: JsonRootPropertyAttribute
-- uid: BotManager.Runtime.JsonRootPropertyAttribute.#ctor
-  name: JsonRootPropertyAttribute()
-  href: api/BotManager.Runtime.JsonRootPropertyAttribute.html#BotManager_Runtime_JsonRootPropertyAttribute__ctor
-  commentId: M:BotManager.Runtime.JsonRootPropertyAttribute.#ctor
-  name.vb: New()
-  fullName: BotManager.Runtime.JsonRootPropertyAttribute.JsonRootPropertyAttribute()
-  fullName.vb: BotManager.Runtime.JsonRootPropertyAttribute.New()
-  nameWithType: JsonRootPropertyAttribute.JsonRootPropertyAttribute()
-  nameWithType.vb: JsonRootPropertyAttribute.New()
-- uid: BotManager.Runtime.JsonRootPropertyAttribute.#ctor*
-  name: JsonRootPropertyAttribute
-  href: api/BotManager.Runtime.JsonRootPropertyAttribute.html#BotManager_Runtime_JsonRootPropertyAttribute__ctor_
-  commentId: Overload:BotManager.Runtime.JsonRootPropertyAttribute.#ctor
-  name.vb: New
-  fullName: BotManager.Runtime.JsonRootPropertyAttribute.JsonRootPropertyAttribute
-  fullName.vb: BotManager.Runtime.JsonRootPropertyAttribute.New
-  nameWithType: JsonRootPropertyAttribute.JsonRootPropertyAttribute
-  nameWithType.vb: JsonRootPropertyAttribute.New
 - uid: BotManager.Runtime.Logger
   name: Logger
   href: api/BotManager.Runtime.Logger.html

@@ -33,20 +33,6 @@
     },
     {
       "type": "ManagedReference",
-      "source_relative_path": "api/BotManager.Discord.DiscordHelper.yml",
-      "output": {
-        ".html": {
-          "relative_path": "api/BotManager.Discord.DiscordHelper.html"
-        }
-      },
-      "version": "",
-      "Uid": null,
-      "IsMRef": true,
-      "Title": "BotManager.Discord.DiscordHelper",
-      "Summary": "<p sourcefile=\"api/BotManager.Discord.DiscordHelper.yml\" sourcestartlinenumber=\"1\">A helper class for the Discord plugin.</p>\n"
-    },
-    {
-      "type": "ManagedReference",
       "source_relative_path": "api/BotManager.Discord.DiscordPlugin.yml",
       "output": {
         ".html": {
@@ -327,20 +313,6 @@
     },
     {
       "type": "ManagedReference",
-      "source_relative_path": "api/BotManager.OpenAi.OpenAiHelper.yml",
-      "output": {
-        ".html": {
-          "relative_path": "api/BotManager.OpenAi.OpenAiHelper.html"
-        }
-      },
-      "version": "",
-      "Uid": null,
-      "IsMRef": true,
-      "Title": "BotManager.OpenAi.OpenAiHelper",
-      "Summary": "<p sourcefile=\"api/BotManager.OpenAi.OpenAiHelper.yml\" sourcestartlinenumber=\"1\">A helper class for the OpenAI plugin.</p>\n"
-    },
-    {
-      "type": "ManagedReference",
       "source_relative_path": "api/BotManager.OpenAi.OpenAiPlugin.yml",
       "output": {
         ".html": {
@@ -380,6 +352,20 @@
       "IsMRef": true,
       "Title": "BotManager.OpenAi",
       "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BotManager.Runtime.Attributes.ExpressionDisplayTextAttribute.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BotManager.Runtime.Attributes.ExpressionDisplayTextAttribute.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BotManager.Runtime.Attributes.ExpressionDisplayTextAttribute",
+      "Summary": "<p sourcefile=\"api/BotManager.Runtime.Attributes.ExpressionDisplayTextAttribute.yml\" sourcestartlinenumber=\"1\">Defines a display text for an <xref href=\"BotManager.Runtime.IExpression\" data-throw-if-not-resolved=\"false\"></xref> as format string with access to its properties.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1248,20 +1234,6 @@
       "IsMRef": true,
       "Title": "BotManager.Runtime.IExpression",
       "Summary": "<p sourcefile=\"api/BotManager.Runtime.IExpression.yml\" sourcestartlinenumber=\"1\">The expression interface defines one operation that can be serialized in a JSON file.\nUse the <xref href=\"BotManager.Runtime.RuntimeContext\" data-throw-if-not-resolved=\"false\"></xref> to execute these expressions.</p>\n"
-    },
-    {
-      "type": "ManagedReference",
-      "source_relative_path": "api/BotManager.Runtime.JsonRootPropertyAttribute.yml",
-      "output": {
-        ".html": {
-          "relative_path": "api/BotManager.Runtime.JsonRootPropertyAttribute.html"
-        }
-      },
-      "version": "",
-      "Uid": null,
-      "IsMRef": true,
-      "Title": "BotManager.Runtime.JsonRootPropertyAttribute",
-      "Summary": "<p sourcefile=\"api/BotManager.Runtime.JsonRootPropertyAttribute.yml\" sourcestartlinenumber=\"1\">Add this attribute to a property in your serializable class, if the property is it's only property .\nIf this is present in a class, the json object with the property list is skipped and only the value of this\nproperty is returned.\nYou will still need a <xref href=\"System.Text.Json.Serialization.JsonConverter\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
     },
     {
       "type": "ManagedReference",

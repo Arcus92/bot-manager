@@ -241,6 +241,13 @@
       "type": "Namespace",
       "items": [
         {
+          "name": "ExpressionDisplayTextAttribute",
+          "href": "BotManager.Runtime.Attributes.ExpressionDisplayTextAttribute.html",
+          "topicHref": "BotManager.Runtime.Attributes.ExpressionDisplayTextAttribute.html",
+          "topicUid": "BotManager.Runtime.Attributes.ExpressionDisplayTextAttribute",
+          "type": "Class"
+        },
+        {
           "name": "ExpressionNativeNullAttribute",
           "href": "BotManager.Runtime.Attributes.ExpressionNativeNullAttribute.html",
           "topicHref": "BotManager.Runtime.Attributes.ExpressionNativeNullAttribute.html",
