@@ -287,7 +287,7 @@ export function getDisplayTextFromValue(
         const propertyValueType = getTypeByValue(propertyValue, propertyType);
         // Recursively resolve the display text from the property value
         return (
-          getDisplayTextFromValue(propertyValue, propertyValueType) ??
+          getDisplayTextFromValue(types, propertyValue, propertyValueType) ??
           propertyName
         );
       });
