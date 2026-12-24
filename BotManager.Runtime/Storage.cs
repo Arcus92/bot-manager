@@ -3,10 +3,38 @@ using System.Diagnostics.CodeAnalysis;
 namespace BotManager.Runtime;
 
 /// <summary>
+///     A typeless interface for a <see cref="Storage{T}" />.
+/// </summary>
+public interface IStorage
+{
+    /// <summary>
+    ///     Clones the storage and creates a new copy.
+    /// </summary>
+    /// <returns>Returns a copied instance of this storage.</returns>
+    IStorage Clone();
+}
+
+/// <summary>
+///     An interface for a <see cref="Storage{T}" />.
+/// </summary>
+/// <typeparam name="T">The value type for the storage objects.</typeparam>
+public interface IStorage<T> : IStorage
+{
+    /// <inheritdoc cref="IStorage.Clone" />
+    new IStorage<T> Clone();
+
+    /// <inheritdoc />
+    IStorage IStorage.Clone()
+    {
+        return Clone();
+    }
+}
+
+/// <summary>
 ///     A dictionary with text keys to store all kind of data. Used for the variables in <see cref="RuntimeContext" />.
 ///     <typeparam name="T">The value type for the storage objects.</typeparam>
 /// </summary>
-public class Storage<T>
+public class Storage<T> : IStorage<T>
 {
     /// <summary>
     ///     The internal dictionary.
@@ -28,6 +56,11 @@ public class Storage<T>
     public Storage(Storage<T> original)
     {
         _dictionary = new Dictionary<string, T>(original._dictionary);
+
+        // Replace all referenced storages with copies
+        foreach (var pair in _dictionary)
+            if (pair.Value is IStorage originalStorage)
+                _dictionary[pair.Key] = (T)originalStorage.Clone();
     }
 
     /// <summary>
@@ -86,5 +119,17 @@ public class Storage<T>
 
         value = typeValue;
         return true;
+    }
+
+    /// <inheritdoc cref="IStorage.Clone" />
+    public Storage<T> Clone()
+    {
+        return new Storage<T>(this);
+    }
+
+    /// <inheritdoc />
+    IStorage<T> IStorage<T>.Clone()
+    {
+        return Clone();
     }
 }

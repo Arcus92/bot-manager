@@ -52,7 +52,7 @@ public sealed class Call : IExpression
     /// <inheritdoc />
     public async Task<object?> ExecuteAsync(RuntimeContext context, Type? returnType)
     {
-        if (!context.Functions.TryGet(Name, out var function))
+        if (!context.Functions().TryGet(Name, out var function))
         {
             context.Logger.Error(Tag, $"Could not find defined function '{Name}'.");
             return null;

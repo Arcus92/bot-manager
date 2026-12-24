@@ -1,3 +1,4 @@
+using System.Diagnostics.CodeAnalysis;
 using BotManager.Runtime.Utils;
 
 namespace BotManager.Runtime;
@@ -14,7 +15,6 @@ public sealed class RuntimeContext
     public RuntimeContext()
     {
         Locals = new Storage<object>();
-        Functions = new Storage<IExpression>();
     }
 
     /// <summary>
@@ -26,7 +26,6 @@ public sealed class RuntimeContext
     {
         // Local variables are copied so the two runtimes don't interfere.
         Locals = new Storage<object>(original.Locals);
-        Functions = new Storage<IExpression>(original.Functions);
 
         RootPath = original.RootPath;
         DateTimeProvider = original.DateTimeProvider;
@@ -108,11 +107,6 @@ public sealed class RuntimeContext
     public Storage<object> Locals { get; }
 
     /// <summary>
-    ///     The map of local functions.
-    /// </summary>
-    public Storage<IExpression> Functions { get; }
-
-    /// <summary>
     ///     Gets a local variable by its name.
     /// </summary>
     /// <param name="name">The name of the variable.</param>
@@ -120,6 +114,18 @@ public sealed class RuntimeContext
     public object Get(string name)
     {
         return Locals.Get(name);
+    }
+
+    /// <summary>
+    ///     Tries to get a local variable by its name and given type.
+    /// </summary>
+    /// <param name="name">The name of the variable.</param>
+    /// <param name="value">Returns the value.</param>
+    /// <typeparam name="T">The type to match.</typeparam>
+    /// <returns>Returns true, if the local variable was found and matches the type.</returns>
+    public bool TryGet<T>(string name, [MaybeNullWhen(false)] out T value)
+    {
+        return Locals.TryGet(name, out value);
     }
 
     /// <summary>

@@ -36,7 +36,7 @@ public sealed class Function : IExpression
         if (Name is null || Action is null)
             return Task.FromResult<object?>(null);
 
-        context.Functions.Set(Name, Action);
+        context.Functions().Set(Name, Action);
         return Task.FromResult<object?>(null);
     }
 }
