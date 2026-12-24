@@ -20,7 +20,7 @@ export function HomePage() {
     return () => {
       removeTitle(TitlePositionPage);
     };
-  }, [removeTitle]);
+  }, []);
 
   // Load config and types
   useEffect(() => {
