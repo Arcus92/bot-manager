@@ -316,6 +316,330 @@ references:
     commentId: Overload:BotManager.Ai.Models.AiChatRequest.Model
     fullName: BotManager.Ai.Models.AiChatRequest.Model
     nameWithType: AiChatRequest.Model
+  - uid: BotManager.Altstream
+    name: BotManager.Altstream
+    href: api/BotManager.Altstream.html
+    commentId: N:BotManager.Altstream
+    fullName: BotManager.Altstream
+    nameWithType: BotManager.Altstream
+  - uid: BotManager.Altstream.AltstreamPlugin
+    name: AltstreamPlugin
+    href: api/BotManager.Altstream.AltstreamPlugin.html
+    commentId: T:BotManager.Altstream.AltstreamPlugin
+    fullName: BotManager.Altstream.AltstreamPlugin
+    nameWithType: AltstreamPlugin
+  - uid: BotManager.Altstream.AltstreamPlugin.Register
+    name: Register()
+    href: api/BotManager.Altstream.AltstreamPlugin.html#BotManager_Altstream_AltstreamPlugin_Register
+    commentId: M:BotManager.Altstream.AltstreamPlugin.Register
+    fullName: BotManager.Altstream.AltstreamPlugin.Register()
+    nameWithType: AltstreamPlugin.Register()
+  - uid: BotManager.Altstream.AltstreamPlugin.Register*
+    name: Register
+    href: api/BotManager.Altstream.AltstreamPlugin.html#BotManager_Altstream_AltstreamPlugin_Register_
+    commentId: Overload:BotManager.Altstream.AltstreamPlugin.Register
+    fullName: BotManager.Altstream.AltstreamPlugin.Register
+    nameWithType: AltstreamPlugin.Register
+  - uid: BotManager.Altstream.AltstreamRuntimeExtensions
+    name: AltstreamRuntimeExtensions
+    href: api/BotManager.Altstream.AltstreamRuntimeExtensions.html
+    commentId: T:BotManager.Altstream.AltstreamRuntimeExtensions
+    fullName: BotManager.Altstream.AltstreamRuntimeExtensions
+    nameWithType: AltstreamRuntimeExtensions
+  - uid: BotManager.Altstream.AltstreamRuntimeExtensions.GetAltstream(BotManager.Runtime.RuntimeContext)
+    name: GetAltstream(RuntimeContext)
+    href: api/BotManager.Altstream.AltstreamRuntimeExtensions.html#BotManager_Altstream_AltstreamRuntimeExtensions_GetAltstream_BotManager_Runtime_RuntimeContext_
+    commentId: M:BotManager.Altstream.AltstreamRuntimeExtensions.GetAltstream(BotManager.Runtime.RuntimeContext)
+    fullName: BotManager.Altstream.AltstreamRuntimeExtensions.GetAltstream(BotManager.Runtime.RuntimeContext)
+    nameWithType: AltstreamRuntimeExtensions.GetAltstream(RuntimeContext)
+  - uid: BotManager.Altstream.AltstreamRuntimeExtensions.GetAltstream*
+    name: GetAltstream
+    href: api/BotManager.Altstream.AltstreamRuntimeExtensions.html#BotManager_Altstream_AltstreamRuntimeExtensions_GetAltstream_
+    commentId: Overload:BotManager.Altstream.AltstreamRuntimeExtensions.GetAltstream
+    fullName: BotManager.Altstream.AltstreamRuntimeExtensions.GetAltstream
+    nameWithType: AltstreamRuntimeExtensions.GetAltstream
+  - uid: BotManager.Altstream.AltstreamRuntimeExtensions.GetAltstreamChannelNameAsync(BotManager.Runtime.RuntimeContext,BotManager.Runtime.IExpression)
+    name: GetAltstreamChannelNameAsync(RuntimeContext, IExpression?)
+    href: api/BotManager.Altstream.AltstreamRuntimeExtensions.html#BotManager_Altstream_AltstreamRuntimeExtensions_GetAltstreamChannelNameAsync_BotManager_Runtime_RuntimeContext_BotManager_Runtime_IExpression_
+    commentId: M:BotManager.Altstream.AltstreamRuntimeExtensions.GetAltstreamChannelNameAsync(BotManager.Runtime.RuntimeContext,BotManager.Runtime.IExpression)
+    name.vb: GetAltstreamChannelNameAsync(RuntimeContext, IExpression)
+    fullName: BotManager.Altstream.AltstreamRuntimeExtensions.GetAltstreamChannelNameAsync(BotManager.Runtime.RuntimeContext, BotManager.Runtime.IExpression?)
+    fullName.vb: BotManager.Altstream.AltstreamRuntimeExtensions.GetAltstreamChannelNameAsync(BotManager.Runtime.RuntimeContext, BotManager.Runtime.IExpression)
+    nameWithType: AltstreamRuntimeExtensions.GetAltstreamChannelNameAsync(RuntimeContext, IExpression?)
+    nameWithType.vb: AltstreamRuntimeExtensions.GetAltstreamChannelNameAsync(RuntimeContext, IExpression)
+  - uid: BotManager.Altstream.AltstreamRuntimeExtensions.GetAltstreamChannelNameAsync*
+    name: GetAltstreamChannelNameAsync
+    href: api/BotManager.Altstream.AltstreamRuntimeExtensions.html#BotManager_Altstream_AltstreamRuntimeExtensions_GetAltstreamChannelNameAsync_
+    commentId: Overload:BotManager.Altstream.AltstreamRuntimeExtensions.GetAltstreamChannelNameAsync
+    fullName: BotManager.Altstream.AltstreamRuntimeExtensions.GetAltstreamChannelNameAsync
+    nameWithType: AltstreamRuntimeExtensions.GetAltstreamChannelNameAsync
+  - uid: BotManager.Altstream.Expressions
+    name: BotManager.Altstream.Expressions
+    href: api/BotManager.Altstream.Expressions.html
+    commentId: N:BotManager.Altstream.Expressions
+    fullName: BotManager.Altstream.Expressions
+    nameWithType: BotManager.Altstream.Expressions
+  - uid: BotManager.Altstream.Expressions.AltstreamChannel
+    name: AltstreamChannel
+    href: api/BotManager.Altstream.Expressions.AltstreamChannel.html
+    commentId: T:BotManager.Altstream.Expressions.AltstreamChannel
+    fullName: BotManager.Altstream.Expressions.AltstreamChannel
+    nameWithType: AltstreamChannel
+  - uid: BotManager.Altstream.Expressions.AltstreamChannel.#ctor
+    name: AltstreamChannel()
+    href: api/BotManager.Altstream.Expressions.AltstreamChannel.html#BotManager_Altstream_Expressions_AltstreamChannel__ctor
+    commentId: M:BotManager.Altstream.Expressions.AltstreamChannel.#ctor
+    name.vb: New()
+    fullName: BotManager.Altstream.Expressions.AltstreamChannel.AltstreamChannel()
+    fullName.vb: BotManager.Altstream.Expressions.AltstreamChannel.New()
+    nameWithType: AltstreamChannel.AltstreamChannel()
+    nameWithType.vb: AltstreamChannel.New()
+  - uid: BotManager.Altstream.Expressions.AltstreamChannel.#ctor*
+    name: AltstreamChannel
+    href: api/BotManager.Altstream.Expressions.AltstreamChannel.html#BotManager_Altstream_Expressions_AltstreamChannel__ctor_
+    commentId: Overload:BotManager.Altstream.Expressions.AltstreamChannel.#ctor
+    name.vb: New
+    fullName: BotManager.Altstream.Expressions.AltstreamChannel.AltstreamChannel
+    fullName.vb: BotManager.Altstream.Expressions.AltstreamChannel.New
+    nameWithType: AltstreamChannel.AltstreamChannel
+    nameWithType.vb: AltstreamChannel.New
+  - uid: BotManager.Altstream.Expressions.AltstreamChannel.ChannelName
+    name: ChannelName
+    href: api/BotManager.Altstream.Expressions.AltstreamChannel.html#BotManager_Altstream_Expressions_AltstreamChannel_ChannelName
+    commentId: P:BotManager.Altstream.Expressions.AltstreamChannel.ChannelName
+    fullName: BotManager.Altstream.Expressions.AltstreamChannel.ChannelName
+    nameWithType: AltstreamChannel.ChannelName
+  - uid: BotManager.Altstream.Expressions.AltstreamChannel.ChannelName*
+    name: ChannelName
+    href: api/BotManager.Altstream.Expressions.AltstreamChannel.html#BotManager_Altstream_Expressions_AltstreamChannel_ChannelName_
+    commentId: Overload:BotManager.Altstream.Expressions.AltstreamChannel.ChannelName
+    fullName: BotManager.Altstream.Expressions.AltstreamChannel.ChannelName
+    nameWithType: AltstreamChannel.ChannelName
+  - uid: BotManager.Altstream.Expressions.AltstreamChannel.ExecuteAsync(BotManager.Runtime.RuntimeContext,System.Type)
+    name: ExecuteAsync(RuntimeContext, Type?)
+    href: api/BotManager.Altstream.Expressions.AltstreamChannel.html#BotManager_Altstream_Expressions_AltstreamChannel_ExecuteAsync_BotManager_Runtime_RuntimeContext_System_Type_
+    commentId: M:BotManager.Altstream.Expressions.AltstreamChannel.ExecuteAsync(BotManager.Runtime.RuntimeContext,System.Type)
+    name.vb: ExecuteAsync(RuntimeContext, Type)
+    fullName: BotManager.Altstream.Expressions.AltstreamChannel.ExecuteAsync(BotManager.Runtime.RuntimeContext, System.Type?)
+    fullName.vb: BotManager.Altstream.Expressions.AltstreamChannel.ExecuteAsync(BotManager.Runtime.RuntimeContext, System.Type)
+    nameWithType: AltstreamChannel.ExecuteAsync(RuntimeContext, Type?)
+    nameWithType.vb: AltstreamChannel.ExecuteAsync(RuntimeContext, Type)
+  - uid: BotManager.Altstream.Expressions.AltstreamChannel.ExecuteAsync*
+    name: ExecuteAsync
+    href: api/BotManager.Altstream.Expressions.AltstreamChannel.html#BotManager_Altstream_Expressions_AltstreamChannel_ExecuteAsync_
+    commentId: Overload:BotManager.Altstream.Expressions.AltstreamChannel.ExecuteAsync
+    fullName: BotManager.Altstream.Expressions.AltstreamChannel.ExecuteAsync
+    nameWithType: AltstreamChannel.ExecuteAsync
+  - uid: BotManager.Altstream.Expressions.AltstreamChannel.FollowReceived
+    name: FollowReceived
+    href: api/BotManager.Altstream.Expressions.AltstreamChannel.html#BotManager_Altstream_Expressions_AltstreamChannel_FollowReceived
+    commentId: P:BotManager.Altstream.Expressions.AltstreamChannel.FollowReceived
+    fullName: BotManager.Altstream.Expressions.AltstreamChannel.FollowReceived
+    nameWithType: AltstreamChannel.FollowReceived
+  - uid: BotManager.Altstream.Expressions.AltstreamChannel.FollowReceived*
+    name: FollowReceived
+    href: api/BotManager.Altstream.Expressions.AltstreamChannel.html#BotManager_Altstream_Expressions_AltstreamChannel_FollowReceived_
+    commentId: Overload:BotManager.Altstream.Expressions.AltstreamChannel.FollowReceived
+    fullName: BotManager.Altstream.Expressions.AltstreamChannel.FollowReceived
+    nameWithType: AltstreamChannel.FollowReceived
+  - uid: BotManager.Altstream.Expressions.AltstreamChannel.MessageReceived
+    name: MessageReceived
+    href: api/BotManager.Altstream.Expressions.AltstreamChannel.html#BotManager_Altstream_Expressions_AltstreamChannel_MessageReceived
+    commentId: P:BotManager.Altstream.Expressions.AltstreamChannel.MessageReceived
+    fullName: BotManager.Altstream.Expressions.AltstreamChannel.MessageReceived
+    nameWithType: AltstreamChannel.MessageReceived
+  - uid: BotManager.Altstream.Expressions.AltstreamChannel.MessageReceived*
+    name: MessageReceived
+    href: api/BotManager.Altstream.Expressions.AltstreamChannel.html#BotManager_Altstream_Expressions_AltstreamChannel_MessageReceived_
+    commentId: Overload:BotManager.Altstream.Expressions.AltstreamChannel.MessageReceived
+    fullName: BotManager.Altstream.Expressions.AltstreamChannel.MessageReceived
+    nameWithType: AltstreamChannel.MessageReceived
+  - uid: BotManager.Altstream.Expressions.AltstreamChannel.RaidCancelled
+    name: RaidCancelled
+    href: api/BotManager.Altstream.Expressions.AltstreamChannel.html#BotManager_Altstream_Expressions_AltstreamChannel_RaidCancelled
+    commentId: P:BotManager.Altstream.Expressions.AltstreamChannel.RaidCancelled
+    fullName: BotManager.Altstream.Expressions.AltstreamChannel.RaidCancelled
+    nameWithType: AltstreamChannel.RaidCancelled
+  - uid: BotManager.Altstream.Expressions.AltstreamChannel.RaidCancelled*
+    name: RaidCancelled
+    href: api/BotManager.Altstream.Expressions.AltstreamChannel.html#BotManager_Altstream_Expressions_AltstreamChannel_RaidCancelled_
+    commentId: Overload:BotManager.Altstream.Expressions.AltstreamChannel.RaidCancelled
+    fullName: BotManager.Altstream.Expressions.AltstreamChannel.RaidCancelled
+    nameWithType: AltstreamChannel.RaidCancelled
+  - uid: BotManager.Altstream.Expressions.AltstreamChannel.RaidReceived
+    name: RaidReceived
+    href: api/BotManager.Altstream.Expressions.AltstreamChannel.html#BotManager_Altstream_Expressions_AltstreamChannel_RaidReceived
+    commentId: P:BotManager.Altstream.Expressions.AltstreamChannel.RaidReceived
+    fullName: BotManager.Altstream.Expressions.AltstreamChannel.RaidReceived
+    nameWithType: AltstreamChannel.RaidReceived
+  - uid: BotManager.Altstream.Expressions.AltstreamChannel.RaidReceived*
+    name: RaidReceived
+    href: api/BotManager.Altstream.Expressions.AltstreamChannel.html#BotManager_Altstream_Expressions_AltstreamChannel_RaidReceived_
+    commentId: Overload:BotManager.Altstream.Expressions.AltstreamChannel.RaidReceived
+    fullName: BotManager.Altstream.Expressions.AltstreamChannel.RaidReceived
+    nameWithType: AltstreamChannel.RaidReceived
+  - uid: BotManager.Altstream.Expressions.AltstreamChannel.RaidStarted
+    name: RaidStarted
+    href: api/BotManager.Altstream.Expressions.AltstreamChannel.html#BotManager_Altstream_Expressions_AltstreamChannel_RaidStarted
+    commentId: P:BotManager.Altstream.Expressions.AltstreamChannel.RaidStarted
+    fullName: BotManager.Altstream.Expressions.AltstreamChannel.RaidStarted
+    nameWithType: AltstreamChannel.RaidStarted
+  - uid: BotManager.Altstream.Expressions.AltstreamChannel.RaidStarted*
+    name: RaidStarted
+    href: api/BotManager.Altstream.Expressions.AltstreamChannel.html#BotManager_Altstream_Expressions_AltstreamChannel_RaidStarted_
+    commentId: Overload:BotManager.Altstream.Expressions.AltstreamChannel.RaidStarted
+    fullName: BotManager.Altstream.Expressions.AltstreamChannel.RaidStarted
+    nameWithType: AltstreamChannel.RaidStarted
+  - uid: BotManager.Altstream.Expressions.AltstreamInit
+    name: AltstreamInit
+    href: api/BotManager.Altstream.Expressions.AltstreamInit.html
+    commentId: T:BotManager.Altstream.Expressions.AltstreamInit
+    fullName: BotManager.Altstream.Expressions.AltstreamInit
+    nameWithType: AltstreamInit
+  - uid: BotManager.Altstream.Expressions.AltstreamInit.#ctor
+    name: AltstreamInit()
+    href: api/BotManager.Altstream.Expressions.AltstreamInit.html#BotManager_Altstream_Expressions_AltstreamInit__ctor
+    commentId: M:BotManager.Altstream.Expressions.AltstreamInit.#ctor
+    name.vb: New()
+    fullName: BotManager.Altstream.Expressions.AltstreamInit.AltstreamInit()
+    fullName.vb: BotManager.Altstream.Expressions.AltstreamInit.New()
+    nameWithType: AltstreamInit.AltstreamInit()
+    nameWithType.vb: AltstreamInit.New()
+  - uid: BotManager.Altstream.Expressions.AltstreamInit.#ctor*
+    name: AltstreamInit
+    href: api/BotManager.Altstream.Expressions.AltstreamInit.html#BotManager_Altstream_Expressions_AltstreamInit__ctor_
+    commentId: Overload:BotManager.Altstream.Expressions.AltstreamInit.#ctor
+    name.vb: New
+    fullName: BotManager.Altstream.Expressions.AltstreamInit.AltstreamInit
+    fullName.vb: BotManager.Altstream.Expressions.AltstreamInit.New
+    nameWithType: AltstreamInit.AltstreamInit
+    nameWithType.vb: AltstreamInit.New
+  - uid: BotManager.Altstream.Expressions.AltstreamInit.BotName
+    name: BotName
+    href: api/BotManager.Altstream.Expressions.AltstreamInit.html#BotManager_Altstream_Expressions_AltstreamInit_BotName
+    commentId: P:BotManager.Altstream.Expressions.AltstreamInit.BotName
+    fullName: BotManager.Altstream.Expressions.AltstreamInit.BotName
+    nameWithType: AltstreamInit.BotName
+  - uid: BotManager.Altstream.Expressions.AltstreamInit.BotName*
+    name: BotName
+    href: api/BotManager.Altstream.Expressions.AltstreamInit.html#BotManager_Altstream_Expressions_AltstreamInit_BotName_
+    commentId: Overload:BotManager.Altstream.Expressions.AltstreamInit.BotName
+    fullName: BotManager.Altstream.Expressions.AltstreamInit.BotName
+    nameWithType: AltstreamInit.BotName
+  - uid: BotManager.Altstream.Expressions.AltstreamInit.Client
+    name: Client
+    href: api/BotManager.Altstream.Expressions.AltstreamInit.html#BotManager_Altstream_Expressions_AltstreamInit_Client
+    commentId: P:BotManager.Altstream.Expressions.AltstreamInit.Client
+    fullName: BotManager.Altstream.Expressions.AltstreamInit.Client
+    nameWithType: AltstreamInit.Client
+  - uid: BotManager.Altstream.Expressions.AltstreamInit.Client*
+    name: Client
+    href: api/BotManager.Altstream.Expressions.AltstreamInit.html#BotManager_Altstream_Expressions_AltstreamInit_Client_
+    commentId: Overload:BotManager.Altstream.Expressions.AltstreamInit.Client
+    fullName: BotManager.Altstream.Expressions.AltstreamInit.Client
+    nameWithType: AltstreamInit.Client
+  - uid: BotManager.Altstream.Expressions.AltstreamInit.ExecuteAsync(BotManager.Runtime.RuntimeContext,System.Type)
+    name: ExecuteAsync(RuntimeContext, Type?)
+    href: api/BotManager.Altstream.Expressions.AltstreamInit.html#BotManager_Altstream_Expressions_AltstreamInit_ExecuteAsync_BotManager_Runtime_RuntimeContext_System_Type_
+    commentId: M:BotManager.Altstream.Expressions.AltstreamInit.ExecuteAsync(BotManager.Runtime.RuntimeContext,System.Type)
+    name.vb: ExecuteAsync(RuntimeContext, Type)
+    fullName: BotManager.Altstream.Expressions.AltstreamInit.ExecuteAsync(BotManager.Runtime.RuntimeContext, System.Type?)
+    fullName.vb: BotManager.Altstream.Expressions.AltstreamInit.ExecuteAsync(BotManager.Runtime.RuntimeContext, System.Type)
+    nameWithType: AltstreamInit.ExecuteAsync(RuntimeContext, Type?)
+    nameWithType.vb: AltstreamInit.ExecuteAsync(RuntimeContext, Type)
+  - uid: BotManager.Altstream.Expressions.AltstreamInit.ExecuteAsync*
+    name: ExecuteAsync
+    href: api/BotManager.Altstream.Expressions.AltstreamInit.html#BotManager_Altstream_Expressions_AltstreamInit_ExecuteAsync_
+    commentId: Overload:BotManager.Altstream.Expressions.AltstreamInit.ExecuteAsync
+    fullName: BotManager.Altstream.Expressions.AltstreamInit.ExecuteAsync
+    nameWithType: AltstreamInit.ExecuteAsync
+  - uid: BotManager.Altstream.Expressions.AltstreamInit.Token
+    name: Token
+    href: api/BotManager.Altstream.Expressions.AltstreamInit.html#BotManager_Altstream_Expressions_AltstreamInit_Token
+    commentId: P:BotManager.Altstream.Expressions.AltstreamInit.Token
+    fullName: BotManager.Altstream.Expressions.AltstreamInit.Token
+    nameWithType: AltstreamInit.Token
+  - uid: BotManager.Altstream.Expressions.AltstreamInit.Token*
+    name: Token
+    href: api/BotManager.Altstream.Expressions.AltstreamInit.html#BotManager_Altstream_Expressions_AltstreamInit_Token_
+    commentId: Overload:BotManager.Altstream.Expressions.AltstreamInit.Token
+    fullName: BotManager.Altstream.Expressions.AltstreamInit.Token
+    nameWithType: AltstreamInit.Token
+  - uid: BotManager.Altstream.Expressions.AltstreamSend
+    name: AltstreamSend
+    href: api/BotManager.Altstream.Expressions.AltstreamSend.html
+    commentId: T:BotManager.Altstream.Expressions.AltstreamSend
+    fullName: BotManager.Altstream.Expressions.AltstreamSend
+    nameWithType: AltstreamSend
+  - uid: BotManager.Altstream.Expressions.AltstreamSend.#ctor
+    name: AltstreamSend()
+    href: api/BotManager.Altstream.Expressions.AltstreamSend.html#BotManager_Altstream_Expressions_AltstreamSend__ctor
+    commentId: M:BotManager.Altstream.Expressions.AltstreamSend.#ctor
+    name.vb: New()
+    fullName: BotManager.Altstream.Expressions.AltstreamSend.AltstreamSend()
+    fullName.vb: BotManager.Altstream.Expressions.AltstreamSend.New()
+    nameWithType: AltstreamSend.AltstreamSend()
+    nameWithType.vb: AltstreamSend.New()
+  - uid: BotManager.Altstream.Expressions.AltstreamSend.#ctor*
+    name: AltstreamSend
+    href: api/BotManager.Altstream.Expressions.AltstreamSend.html#BotManager_Altstream_Expressions_AltstreamSend__ctor_
+    commentId: Overload:BotManager.Altstream.Expressions.AltstreamSend.#ctor
+    name.vb: New
+    fullName: BotManager.Altstream.Expressions.AltstreamSend.AltstreamSend
+    fullName.vb: BotManager.Altstream.Expressions.AltstreamSend.New
+    nameWithType: AltstreamSend.AltstreamSend
+    nameWithType.vb: AltstreamSend.New
+  - uid: BotManager.Altstream.Expressions.AltstreamSend.ChannelName
+    name: ChannelName
+    href: api/BotManager.Altstream.Expressions.AltstreamSend.html#BotManager_Altstream_Expressions_AltstreamSend_ChannelName
+    commentId: P:BotManager.Altstream.Expressions.AltstreamSend.ChannelName
+    fullName: BotManager.Altstream.Expressions.AltstreamSend.ChannelName
+    nameWithType: AltstreamSend.ChannelName
+  - uid: BotManager.Altstream.Expressions.AltstreamSend.ChannelName*
+    name: ChannelName
+    href: api/BotManager.Altstream.Expressions.AltstreamSend.html#BotManager_Altstream_Expressions_AltstreamSend_ChannelName_
+    commentId: Overload:BotManager.Altstream.Expressions.AltstreamSend.ChannelName
+    fullName: BotManager.Altstream.Expressions.AltstreamSend.ChannelName
+    nameWithType: AltstreamSend.ChannelName
+  - uid: BotManager.Altstream.Expressions.AltstreamSend.ExecuteAsync(BotManager.Runtime.RuntimeContext,System.Type)
+    name: ExecuteAsync(RuntimeContext, Type?)
+    href: api/BotManager.Altstream.Expressions.AltstreamSend.html#BotManager_Altstream_Expressions_AltstreamSend_ExecuteAsync_BotManager_Runtime_RuntimeContext_System_Type_
+    commentId: M:BotManager.Altstream.Expressions.AltstreamSend.ExecuteAsync(BotManager.Runtime.RuntimeContext,System.Type)
+    name.vb: ExecuteAsync(RuntimeContext, Type)
+    fullName: BotManager.Altstream.Expressions.AltstreamSend.ExecuteAsync(BotManager.Runtime.RuntimeContext, System.Type?)
+    fullName.vb: BotManager.Altstream.Expressions.AltstreamSend.ExecuteAsync(BotManager.Runtime.RuntimeContext, System.Type)
+    nameWithType: AltstreamSend.ExecuteAsync(RuntimeContext, Type?)
+    nameWithType.vb: AltstreamSend.ExecuteAsync(RuntimeContext, Type)
+  - uid: BotManager.Altstream.Expressions.AltstreamSend.ExecuteAsync*
+    name: ExecuteAsync
+    href: api/BotManager.Altstream.Expressions.AltstreamSend.html#BotManager_Altstream_Expressions_AltstreamSend_ExecuteAsync_
+    commentId: Overload:BotManager.Altstream.Expressions.AltstreamSend.ExecuteAsync
+    fullName: BotManager.Altstream.Expressions.AltstreamSend.ExecuteAsync
+    nameWithType: AltstreamSend.ExecuteAsync
+  - uid: BotManager.Altstream.Expressions.AltstreamSend.ReplyToId
+    name: ReplyToId
+    href: api/BotManager.Altstream.Expressions.AltstreamSend.html#BotManager_Altstream_Expressions_AltstreamSend_ReplyToId
+    commentId: P:BotManager.Altstream.Expressions.AltstreamSend.ReplyToId
+    fullName: BotManager.Altstream.Expressions.AltstreamSend.ReplyToId
+    nameWithType: AltstreamSend.ReplyToId
+  - uid: BotManager.Altstream.Expressions.AltstreamSend.ReplyToId*
+    name: ReplyToId
+    href: api/BotManager.Altstream.Expressions.AltstreamSend.html#BotManager_Altstream_Expressions_AltstreamSend_ReplyToId_
+    commentId: Overload:BotManager.Altstream.Expressions.AltstreamSend.ReplyToId
+    fullName: BotManager.Altstream.Expressions.AltstreamSend.ReplyToId
+    nameWithType: AltstreamSend.ReplyToId
+  - uid: BotManager.Altstream.Expressions.AltstreamSend.Text
+    name: Text
+    href: api/BotManager.Altstream.Expressions.AltstreamSend.html#BotManager_Altstream_Expressions_AltstreamSend_Text
+    commentId: P:BotManager.Altstream.Expressions.AltstreamSend.Text
+    fullName: BotManager.Altstream.Expressions.AltstreamSend.Text
+    nameWithType: AltstreamSend.Text
+  - uid: BotManager.Altstream.Expressions.AltstreamSend.Text*
+    name: Text
+    href: api/BotManager.Altstream.Expressions.AltstreamSend.html#BotManager_Altstream_Expressions_AltstreamSend_Text_
+    commentId: Overload:BotManager.Altstream.Expressions.AltstreamSend.Text
+    fullName: BotManager.Altstream.Expressions.AltstreamSend.Text
+    nameWithType: AltstreamSend.Text
 - uid: BotManager.Discord
   name: BotManager.Discord
   href: api/BotManager.Discord.html
@@ -5236,6 +5560,49 @@ references:
   commentId: Overload:BotManager.Runtime.IExpression.Types
   fullName: BotManager.Runtime.IExpression.Types
   nameWithType: IExpression.Types
+  - uid: BotManager.Runtime.IStorage
+    name: IStorage
+    href: api/BotManager.Runtime.IStorage.html
+    commentId: T:BotManager.Runtime.IStorage
+    fullName: BotManager.Runtime.IStorage
+    nameWithType: IStorage
+  - uid: BotManager.Runtime.IStorage.Clone
+    name: Clone()
+    href: api/BotManager.Runtime.IStorage.html#BotManager_Runtime_IStorage_Clone
+    commentId: M:BotManager.Runtime.IStorage.Clone
+    fullName: BotManager.Runtime.IStorage.Clone()
+    nameWithType: IStorage.Clone()
+  - uid: BotManager.Runtime.IStorage.Clone*
+    name: Clone
+    href: api/BotManager.Runtime.IStorage.html#BotManager_Runtime_IStorage_Clone_
+    commentId: Overload:BotManager.Runtime.IStorage.Clone
+    fullName: BotManager.Runtime.IStorage.Clone
+    nameWithType: IStorage.Clone
+  - uid: BotManager.Runtime.IStorage`1
+    name: IStorage<T>
+    href: api/BotManager.Runtime.IStorage-1.html
+    commentId: T:BotManager.Runtime.IStorage`1
+    name.vb: IStorage(Of T)
+    fullName: BotManager.Runtime.IStorage<T>
+    fullName.vb: BotManager.Runtime.IStorage(Of T)
+    nameWithType: IStorage<T>
+    nameWithType.vb: IStorage(Of T)
+  - uid: BotManager.Runtime.IStorage`1.Clone
+    name: Clone()
+    href: api/BotManager.Runtime.IStorage-1.html#BotManager_Runtime_IStorage_1_Clone
+    commentId: M:BotManager.Runtime.IStorage`1.Clone
+    fullName: BotManager.Runtime.IStorage<T>.Clone()
+    fullName.vb: BotManager.Runtime.IStorage(Of T).Clone()
+    nameWithType: IStorage<T>.Clone()
+    nameWithType.vb: IStorage(Of T).Clone()
+  - uid: BotManager.Runtime.IStorage`1.Clone*
+    name: Clone
+    href: api/BotManager.Runtime.IStorage-1.html#BotManager_Runtime_IStorage_1_Clone_
+    commentId: Overload:BotManager.Runtime.IStorage`1.Clone
+    fullName: BotManager.Runtime.IStorage<T>.Clone
+    fullName.vb: BotManager.Runtime.IStorage(Of T).Clone
+    nameWithType: IStorage<T>.Clone
+    nameWithType.vb: IStorage(Of T).Clone
 - uid: BotManager.Runtime.Logger
   name: Logger
   href: api/BotManager.Runtime.Logger.html
@@ -5368,18 +5735,6 @@ references:
   fullName.vb: BotManager.Runtime.RuntimeContext.ExecuteAsync(Of T)(BotManager.Runtime.IExpression)
   nameWithType: RuntimeContext.ExecuteAsync<T>(IExpression?)
   nameWithType.vb: RuntimeContext.ExecuteAsync(Of T)(IExpression)
-- uid: BotManager.Runtime.RuntimeContext.Functions
-  name: Functions
-  href: api/BotManager.Runtime.RuntimeContext.html#BotManager_Runtime_RuntimeContext_Functions
-  commentId: P:BotManager.Runtime.RuntimeContext.Functions
-  fullName: BotManager.Runtime.RuntimeContext.Functions
-  nameWithType: RuntimeContext.Functions
-- uid: BotManager.Runtime.RuntimeContext.Functions*
-  name: Functions
-  href: api/BotManager.Runtime.RuntimeContext.html#BotManager_Runtime_RuntimeContext_Functions_
-  commentId: Overload:BotManager.Runtime.RuntimeContext.Functions
-  fullName: BotManager.Runtime.RuntimeContext.Functions
-  nameWithType: RuntimeContext.Functions
 - uid: BotManager.Runtime.RuntimeContext.Get(System.String)
   name: Get(string)
   href: api/BotManager.Runtime.RuntimeContext.html#BotManager_Runtime_RuntimeContext_Get_System_String_
@@ -5446,6 +5801,39 @@ references:
   commentId: Overload:BotManager.Runtime.RuntimeContext.Set
   fullName: BotManager.Runtime.RuntimeContext.Set
   nameWithType: RuntimeContext.Set
+  - uid: BotManager.Runtime.RuntimeContext.TryGet*
+    name: TryGet
+    href: api/BotManager.Runtime.RuntimeContext.html#BotManager_Runtime_RuntimeContext_TryGet_
+    commentId: Overload:BotManager.Runtime.RuntimeContext.TryGet
+    fullName: BotManager.Runtime.RuntimeContext.TryGet
+    nameWithType: RuntimeContext.TryGet
+  - uid: BotManager.Runtime.RuntimeContext.TryGet``1(System.String,``0@)
+    name: TryGet<T>(string, out T)
+    href: api/BotManager.Runtime.RuntimeContext.html#BotManager_Runtime_RuntimeContext_TryGet__1_System_String___0__
+    commentId: M:BotManager.Runtime.RuntimeContext.TryGet``1(System.String,``0@)
+    name.vb: TryGet(Of T)(String, T)
+    fullName: BotManager.Runtime.RuntimeContext.TryGet<T>(string, out T)
+    fullName.vb: BotManager.Runtime.RuntimeContext.TryGet(Of T)(String, T)
+    nameWithType: RuntimeContext.TryGet<T>(string, out T)
+    nameWithType.vb: RuntimeContext.TryGet(Of T)(String, T)
+  - uid: BotManager.Runtime.RuntimeContextExtensions
+    name: RuntimeContextExtensions
+    href: api/BotManager.Runtime.RuntimeContextExtensions.html
+    commentId: T:BotManager.Runtime.RuntimeContextExtensions
+    fullName: BotManager.Runtime.RuntimeContextExtensions
+    nameWithType: RuntimeContextExtensions
+  - uid: BotManager.Runtime.RuntimeContextExtensions.Functions(BotManager.Runtime.RuntimeContext)
+    name: Functions(RuntimeContext)
+    href: api/BotManager.Runtime.RuntimeContextExtensions.html#BotManager_Runtime_RuntimeContextExtensions_Functions_BotManager_Runtime_RuntimeContext_
+    commentId: M:BotManager.Runtime.RuntimeContextExtensions.Functions(BotManager.Runtime.RuntimeContext)
+    fullName: BotManager.Runtime.RuntimeContextExtensions.Functions(BotManager.Runtime.RuntimeContext)
+    nameWithType: RuntimeContextExtensions.Functions(RuntimeContext)
+  - uid: BotManager.Runtime.RuntimeContextExtensions.Functions*
+    name: Functions
+    href: api/BotManager.Runtime.RuntimeContextExtensions.html#BotManager_Runtime_RuntimeContextExtensions_Functions_
+    commentId: Overload:BotManager.Runtime.RuntimeContextExtensions.Functions
+    fullName: BotManager.Runtime.RuntimeContextExtensions.Functions
+    nameWithType: RuntimeContextExtensions.Functions
 - uid: BotManager.Runtime.RuntimePlugin
   name: RuntimePlugin
   href: api/BotManager.Runtime.RuntimePlugin.html
@@ -5500,6 +5888,22 @@ references:
   fullName.vb: BotManager.Runtime.Storage(Of T).New
   nameWithType: Storage<T>.Storage
   nameWithType.vb: Storage(Of T).New
+  - uid: BotManager.Runtime.Storage`1.Clone
+    name: Clone()
+    href: api/BotManager.Runtime.Storage-1.html#BotManager_Runtime_Storage_1_Clone
+    commentId: M:BotManager.Runtime.Storage`1.Clone
+    fullName: BotManager.Runtime.Storage<T>.Clone()
+    fullName.vb: BotManager.Runtime.Storage(Of T).Clone()
+    nameWithType: Storage<T>.Clone()
+    nameWithType.vb: Storage(Of T).Clone()
+  - uid: BotManager.Runtime.Storage`1.Clone*
+    name: Clone
+    href: api/BotManager.Runtime.Storage-1.html#BotManager_Runtime_Storage_1_Clone_
+    commentId: Overload:BotManager.Runtime.Storage`1.Clone
+    fullName: BotManager.Runtime.Storage<T>.Clone
+    fullName.vb: BotManager.Runtime.Storage(Of T).Clone
+    nameWithType: Storage<T>.Clone
+    nameWithType.vb: Storage(Of T).Clone
 - uid: BotManager.Runtime.Storage`1.Get(System.String)
   name: Get(string)
   href: api/BotManager.Runtime.Storage-1.html#BotManager_Runtime_Storage_1_Get_System_String_

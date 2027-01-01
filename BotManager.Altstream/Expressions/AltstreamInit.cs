@@ -24,14 +24,33 @@ namespace BotManager.Altstream.Expressions;
 public sealed class AltstreamInit : IExpression
 {
     /// <summary>
+    ///     The bot bearer and user information for the current <see cref="Token" />.
+    /// </summary>
+    private Bearer? _bearer;
+
+    /// <summary>
     ///     The Altstream api client.
     /// </summary>
     private ApiClient? _client;
 
-    /// <summary>
-    ///     The bot bearer and user information for the current <see cref="Token" />.
-    /// </summary>
-    private Bearer? _bearer;
+    /// <inheritdoc />
+    public async Task<object?> ExecuteAsync(RuntimeContext context, Type? returnType)
+    {
+        context.Logger.Info(AltstreamPlugin.Tag, "Initialize Altstream plugin...");
+
+        // Read the token
+        var token = await context.ExecuteAsync<string>(Token);
+        if (token is null)
+            throw new ArgumentException("Token is null.");
+
+        _client = new ApiClient(token);
+        _bearer = await _client.GetTokenBearerAsync(token);
+
+        // Register the plugin
+        context.Set("altstream.plugin", this);
+
+        return null;
+    }
 
     #region Config
 
@@ -54,23 +73,4 @@ public sealed class AltstreamInit : IExpression
     public string? BotName => _bearer?.BotName;
 
     #endregion Config
-
-    /// <inheritdoc />
-    public async Task<object?> ExecuteAsync(RuntimeContext context, Type? returnType)
-    {
-        context.Logger.Info(AltstreamPlugin.Tag, "Initialize Altstream plugin...");
-
-        // Read the token
-        var token = await context.ExecuteAsync<string>(Token);
-        if (token is null)
-            throw new ArgumentException("Token is null.");
-
-        _client = new ApiClient(token);
-        _bearer = await _client.GetTokenBearerAsync(token);
-
-        // Register the plugin
-        context.Set("altstream.plugin", this);
-
-        return null;
-    }
 }

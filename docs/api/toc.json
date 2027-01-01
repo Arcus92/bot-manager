@@ -77,6 +77,59 @@
       ]
     },
     {
+      "name": "BotManager.Altstream",
+      "href": "BotManager.Altstream.html",
+      "topicHref": "BotManager.Altstream.html",
+      "topicUid": "BotManager.Altstream",
+      "type": "Namespace",
+      "items": [
+        {
+          "name": "AltstreamPlugin",
+          "href": "BotManager.Altstream.AltstreamPlugin.html",
+          "topicHref": "BotManager.Altstream.AltstreamPlugin.html",
+          "topicUid": "BotManager.Altstream.AltstreamPlugin",
+          "type": "Class"
+        },
+        {
+          "name": "AltstreamRuntimeExtensions",
+          "href": "BotManager.Altstream.AltstreamRuntimeExtensions.html",
+          "topicHref": "BotManager.Altstream.AltstreamRuntimeExtensions.html",
+          "topicUid": "BotManager.Altstream.AltstreamRuntimeExtensions",
+          "type": "Class"
+        }
+      ]
+    },
+    {
+      "name": "BotManager.Altstream.Expressions",
+      "href": "BotManager.Altstream.Expressions.html",
+      "topicHref": "BotManager.Altstream.Expressions.html",
+      "topicUid": "BotManager.Altstream.Expressions",
+      "type": "Namespace",
+      "items": [
+        {
+          "name": "AltstreamChannel",
+          "href": "BotManager.Altstream.Expressions.AltstreamChannel.html",
+          "topicHref": "BotManager.Altstream.Expressions.AltstreamChannel.html",
+          "topicUid": "BotManager.Altstream.Expressions.AltstreamChannel",
+          "type": "Class"
+        },
+        {
+          "name": "AltstreamInit",
+          "href": "BotManager.Altstream.Expressions.AltstreamInit.html",
+          "topicHref": "BotManager.Altstream.Expressions.AltstreamInit.html",
+          "topicUid": "BotManager.Altstream.Expressions.AltstreamInit",
+          "type": "Class"
+        },
+        {
+          "name": "AltstreamSend",
+          "href": "BotManager.Altstream.Expressions.AltstreamSend.html",
+          "topicHref": "BotManager.Altstream.Expressions.AltstreamSend.html",
+          "topicUid": "BotManager.Altstream.Expressions.AltstreamSend",
+          "type": "Class"
+        }
+      ]
+    },
+    {
       "name": "BotManager.Discord",
       "href": "BotManager.Discord.html",
       "topicHref": "BotManager.Discord.html",
@@ -275,6 +328,20 @@
           "type": "Interface"
         },
         {
+          "name": "IStorage",
+          "href": "BotManager.Runtime.IStorage.html",
+          "topicHref": "BotManager.Runtime.IStorage.html",
+          "topicUid": "BotManager.Runtime.IStorage",
+          "type": "Interface"
+        },
+        {
+          "name": "IStorage<T>",
+          "href": "BotManager.Runtime.IStorage-1.html",
+          "topicHref": "BotManager.Runtime.IStorage-1.html",
+          "topicUid": "BotManager.Runtime.IStorage`1",
+          "type": "Interface"
+        },
+        {
           "name": "Logger",
           "href": "BotManager.Runtime.Logger.html",
           "topicHref": "BotManager.Runtime.Logger.html",
@@ -286,6 +353,13 @@
           "href": "BotManager.Runtime.RuntimeContext.html",
           "topicHref": "BotManager.Runtime.RuntimeContext.html",
           "topicUid": "BotManager.Runtime.RuntimeContext",
+          "type": "Class"
+        },
+        {
+          "name": "RuntimeContextExtensions",
+          "href": "BotManager.Runtime.RuntimeContextExtensions.html",
+          "topicHref": "BotManager.Runtime.RuntimeContextExtensions.html",
+          "topicUid": "BotManager.Runtime.RuntimeContextExtensions",
           "type": "Class"
         },
         {

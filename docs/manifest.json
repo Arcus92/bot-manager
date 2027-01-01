@@ -145,6 +145,104 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/BotManager.Altstream.AltstreamPlugin.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BotManager.Altstream.AltstreamPlugin.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BotManager.Altstream.AltstreamPlugin",
+      "Summary": "<p sourcefile=\"api/BotManager.Altstream.AltstreamPlugin.yml\" sourcestartlinenumber=\"1\">Static plugin class for the Altstream extension.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BotManager.Altstream.AltstreamRuntimeExtensions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BotManager.Altstream.AltstreamRuntimeExtensions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BotManager.Altstream.AltstreamRuntimeExtensions",
+      "Summary": "<p sourcefile=\"api/BotManager.Altstream.AltstreamRuntimeExtensions.yml\" sourcestartlinenumber=\"1\">A helper class for the Altstream plugin.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BotManager.Altstream.Expressions.AltstreamChannel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BotManager.Altstream.Expressions.AltstreamChannel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BotManager.Altstream.Expressions.AltstreamChannel",
+      "Summary": "<p>\n    Listens to Altstream channel events of <xref href=\"BotManager.Altstream.Expressions.AltstreamChannel.ChannelName\" data-throw-if-not-resolved=\"false\"></xref> with the current token used by\n    <xref href=\"BotManager.Altstream.Expressions.AltstreamInit\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<p>\n    Return type is <code>null</code>.\n</p>\n<example>\n    This JSON example hooks into the events of an Altstream channel and returns <code>null</code>:\n<pre><code class=\"lang-csharp\">{ \"$AltstreamChannel\": { \"ChannelName\": { \"$Env\": \"ALTSTREAM_CHANNEL_NAME\" } } }</code></pre>\n</example>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BotManager.Altstream.Expressions.AltstreamInit.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BotManager.Altstream.Expressions.AltstreamInit.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BotManager.Altstream.Expressions.AltstreamInit",
+      "Summary": "<p>\n    The Altstream plugin will connect to the Altstream api using the given <xref href=\"BotManager.Altstream.Expressions.AltstreamInit.Token\" data-throw-if-not-resolved=\"false\"></xref>.\n</p>\n<p>\n    Return type is <code>null</code>.\n</p>\n<example>\n    This JSON example initials Altstream and returns <code>null</code>:\n<pre><code class=\"lang-csharp\">{ \"$AltstreamInit\": { \"Token\": { \"$Env\": \"ALTSTREAM_TOKEN\" } } }</code></pre>\n</example>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BotManager.Altstream.Expressions.AltstreamSend.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BotManager.Altstream.Expressions.AltstreamSend.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BotManager.Altstream.Expressions.AltstreamSend",
+      "Summary": "<p>\n    Sends a message to an Altstream channel.\n</p>\n<p>\n    Return type is <code>null</code>.\n</p>\n<example>\n    This JSON example sends a message to an Altstream channel and returns <code>null</code>:\n<pre><code class=\"lang-csharp\">{ \"$AltstreamSend\": { \"ChannelName\": { \"$Env\": \"ALTSTREAM_CHANNEL_NAME\" }, \"Text\": \"Hello!\" } }</code></pre>\n</example>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BotManager.Altstream.Expressions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BotManager.Altstream.Expressions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BotManager.Altstream.Expressions",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BotManager.Altstream.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BotManager.Altstream.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BotManager.Altstream",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/BotManager.Discord.Converters.DiscordIdentifierConverter.yml",
       "output": {
         ".html": {
@@ -1433,6 +1531,34 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/BotManager.Runtime.IStorage-1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BotManager.Runtime.IStorage-1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BotManager.Runtime.IStorage<T>",
+      "Summary": "<p sourcefile=\"api/BotManager.Runtime.IStorage-1.yml\" sourcestartlinenumber=\"1\">An interface for a <xref href=\"BotManager.Runtime.Storage%601\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BotManager.Runtime.IStorage.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BotManager.Runtime.IStorage.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BotManager.Runtime.IStorage",
+      "Summary": "<p sourcefile=\"api/BotManager.Runtime.IStorage.yml\" sourcestartlinenumber=\"1\">A typeless interface for a <xref href=\"BotManager.Runtime.Storage%601\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/BotManager.Runtime.Logger.yml",
       "output": {
         ".html": {
@@ -1458,6 +1584,20 @@
       "IsMRef": true,
       "Title": "BotManager.Runtime.RuntimeContext",
       "Summary": "<p sourcefile=\"api/BotManager.Runtime.RuntimeContext.yml\" sourcestartlinenumber=\"1\">The runtime context stores variables for a <xref href=\"BotManager.Runtime.IExpression\" data-throw-if-not-resolved=\"false\"></xref> run.\nUse <xref href=\"BotManager.Runtime.RuntimeContext.ExecuteAsync(BotManager.Runtime.IExpression)\" data-throw-if-not-resolved=\"false\"></xref> to run an expression.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BotManager.Runtime.RuntimeContextExtensions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BotManager.Runtime.RuntimeContextExtensions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BotManager.Runtime.RuntimeContextExtensions",
+      "Summary": "<p sourcefile=\"api/BotManager.Runtime.RuntimeContextExtensions.yml\" sourcestartlinenumber=\"1\">Extension methods for <xref href=\"BotManager.Runtime.RuntimeContext\" data-throw-if-not-resolved=\"false\"></xref> to provide storage shortcuts.</p>\n"
     },
     {
       "type": "ManagedReference",
