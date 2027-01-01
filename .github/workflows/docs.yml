@@ -1,0 +1,66 @@
+name: Creates and uploads the API documentation
+
+on:
+  push:
+    branches:
+      - 'main'
+  workflow_dispatch:
+
+# Prevent concurrent deployment runs.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  # Builds the project, generates the documentation and pushes it as artifact.
+  build:
+    runs-on: ubuntu-latest
+    
+    # Building needs to pull the repository.
+    permissions:
+      contents: read
+    
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v3
+
+      - name: Setup Dotnet
+        uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: 10.0.x
+
+      - name: Installing docfx
+        run: dotnet tool update -g docfx
+
+      - name: Restore dependencies
+        run: dotnet restore
+
+      - name: Build project
+        run: dotnet build -c Release
+
+      - name: Generate documentation
+        run: docfx .docfx/docfx.json
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: ./docs
+  
+  # Deploys the artifact to GitHub Pages. 
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    
+    # Grant permissions to GitHub Pages.
+    permissions:
+      pages: write
+      id-token: write
+    
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
