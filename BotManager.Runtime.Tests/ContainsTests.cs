@@ -12,7 +12,7 @@ public class ContainsTests
     }
 
     [TestMethod]
-    public async Task TestContainsStringStrictCasingIsTrue()
+    public async Task TestContainsStringIgnoreCaseIsTrue()
     {
         var result =
             await TestHelper.RunAsync(
