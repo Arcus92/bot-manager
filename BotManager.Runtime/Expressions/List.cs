@@ -35,8 +35,9 @@ public sealed class List : List<IExpression?>, IExpression
             return null;
         }
 
-        // TODO: Gets the nested list type
+        // Gets the nested list type
         var innerType = typeof(object);
+        if (returnType.IsArray) innerType = returnType.GetElementType();
 
         // Executes each item and returns an array with all results
         var result = new object?[Count];

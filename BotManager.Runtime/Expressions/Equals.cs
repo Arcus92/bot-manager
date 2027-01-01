@@ -1,4 +1,5 @@
 using BotManager.Runtime.Attributes;
+using BotManager.Runtime.Utils;
 
 namespace BotManager.Runtime.Expressions;
 
@@ -35,12 +36,18 @@ public sealed class Equals : IExpression
     /// </summary>
     public IExpression? B { get; set; }
 
+    /// <summary>
+    ///     Gets if casing should be ignored while comparing strings.
+    /// </summary>
+    public IExpression? IgnoreCase { get; set; }
+
     /// <inheritdoc />
     public async Task<object?> ExecuteAsync(RuntimeContext context, Type? returnType)
     {
         var a = await context.ExecuteAsync<object?>(A);
         var b = await context.ExecuteAsync<object?>(B);
+        var ignoreCase = await context.ExecuteAsync<bool?>(IgnoreCase) ?? false;
 
-        return Equals(a, b);
+        return ValueComparer.Equals(a, b, ignoreCase);
     }
 }

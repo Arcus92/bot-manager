@@ -30,8 +30,16 @@ public class EqualsTests
     [TestMethod]
     public async Task TestEqualsStringIsFalse()
     {
-        var result = await TestHelper.RunAsync(""" {"$Equals": {"A": "Test", "B": "Hello"}} """);
+        var result = await TestHelper.RunAsync(""" {"$Equals": {"A": "test", "B": "Test"}} """);
         Assert.IsInstanceOfType(result, typeof(bool));
         Assert.IsFalse((bool?)result);
+    }
+
+    [TestMethod]
+    public async Task TestEqualsStringIgnoreCaseIsTrue()
+    {
+        var result = await TestHelper.RunAsync(""" {"$Equals": {"A": "test", "B": "Test", "IgnoreCase": true}} """);
+        Assert.IsInstanceOfType(result, typeof(bool));
+        Assert.IsTrue((bool?)result);
     }
 }
