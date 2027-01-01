@@ -7,7 +7,7 @@ public class StringTests
     public async Task TestString()
     {
         var result = await TestHelper.RunAsync(""" {"$String": "Test"} """);
-        Assert.IsInstanceOfType(result, typeof(string));
+        Assert.IsInstanceOfType<string>(result);
         Assert.AreEqual("Test", result);
     }
 
@@ -15,7 +15,7 @@ public class StringTests
     public async Task TestStringShort()
     {
         var result = await TestHelper.RunAsync(""" "Test" """);
-        Assert.IsInstanceOfType(result, typeof(string));
+        Assert.IsInstanceOfType<string>(result);
         Assert.AreEqual("Test", result);
     }
 }

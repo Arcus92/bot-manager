@@ -21,14 +21,14 @@ public class CooldownTests
 
         // Actual test:
         var result = await TestHelper.RunAsync(context, cooldownExpression);
-        Assert.IsInstanceOfType(result, typeof(bool));
+        Assert.IsInstanceOfType<bool>(result);
         Assert.IsTrue((bool?)result);
 
         // Two minutes later
         dateTimeProvider.Now = new DateTime(2023, 1, 1, 10, 2, 0);
 
         result = await TestHelper.RunAsync(context, cooldownExpression);
-        Assert.IsInstanceOfType(result, typeof(bool));
+        Assert.IsInstanceOfType<bool>(result);
         Assert.IsFalse((bool?)result);
     }
 
@@ -48,14 +48,14 @@ public class CooldownTests
 
         // Actual test:
         var result = await TestHelper.RunAsync(context, cooldownExpression);
-        Assert.IsInstanceOfType(result, typeof(bool));
+        Assert.IsInstanceOfType<bool>(result);
         Assert.IsTrue((bool?)result);
 
         // Ten minutes later
         dateTimeProvider.Now = new DateTime(2023, 1, 1, 10, 10, 0);
 
         result = await TestHelper.RunAsync(context, cooldownExpression);
-        Assert.IsInstanceOfType(result, typeof(bool));
+        Assert.IsInstanceOfType<bool>(result);
         Assert.IsTrue((bool?)result);
     }
 }

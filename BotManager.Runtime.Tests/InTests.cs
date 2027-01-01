@@ -7,7 +7,7 @@ public class InTests
     public async Task TestInInt32IsTrue()
     {
         var result = await TestHelper.RunAsync(""" {"$In": {"Value": 10, "List": [10, 20]}} """);
-        Assert.IsInstanceOfType(result, typeof(bool));
+        Assert.IsInstanceOfType<bool>(result);
         Assert.IsTrue((bool?)result);
     }
 
@@ -15,7 +15,7 @@ public class InTests
     public async Task TestInInt32IsFalse()
     {
         var result = await TestHelper.RunAsync(""" {"$In": {"Value": 10, "List": [1, 2]}} """);
-        Assert.IsInstanceOfType(result, typeof(bool));
+        Assert.IsInstanceOfType<bool>(result);
         Assert.IsFalse((bool?)result);
     }
 
@@ -23,7 +23,7 @@ public class InTests
     public async Task TestInStringIsTrue()
     {
         var result = await TestHelper.RunAsync(""" {"$In": {"Value": "Test", "List": ["Hello", "Test"]}} """);
-        Assert.IsInstanceOfType(result, typeof(bool));
+        Assert.IsInstanceOfType<bool>(result);
         Assert.IsTrue((bool?)result);
     }
 
@@ -31,7 +31,7 @@ public class InTests
     public async Task TestInStringIsFalse()
     {
         var result = await TestHelper.RunAsync(""" {"$In": {"Value": "Test", "List": ["Hello", "World"]}} """);
-        Assert.IsInstanceOfType(result, typeof(bool));
+        Assert.IsInstanceOfType<bool>(result);
         Assert.IsFalse((bool?)result);
     }
 }

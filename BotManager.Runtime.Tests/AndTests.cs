@@ -7,7 +7,7 @@ public class AndTests
     public async Task TestAndIsTrue()
     {
         var result = await TestHelper.RunAsync(""" {"$And": [true, true]} """);
-        Assert.IsInstanceOfType(result, typeof(bool));
+        Assert.IsInstanceOfType<bool>(result);
         Assert.IsTrue((bool?)result);
     }
 
@@ -15,7 +15,7 @@ public class AndTests
     public async Task TestAndIsFalse()
     {
         var result = await TestHelper.RunAsync(""" {"$And": [true, false]} """);
-        Assert.IsInstanceOfType(result, typeof(bool));
+        Assert.IsInstanceOfType<bool>(result);
         Assert.IsFalse((bool?)result);
     }
 
@@ -23,7 +23,7 @@ public class AndTests
     public async Task TestEmptyAndIsTrue()
     {
         var result = await TestHelper.RunAsync(""" {"$And": []} """);
-        Assert.IsInstanceOfType(result, typeof(bool));
+        Assert.IsInstanceOfType<bool>(result);
         Assert.IsTrue((bool?)result);
     }
 }

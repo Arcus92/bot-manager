@@ -7,7 +7,7 @@ public class ContainsTests
     public async Task TestContainsStringIsTrue()
     {
         var result = await TestHelper.RunAsync(""" {"$Contains": {"Value": "test", "In": "This is a test"}} """);
-        Assert.IsInstanceOfType(result, typeof(bool));
+        Assert.IsInstanceOfType<bool>(result);
         Assert.IsTrue((bool?)result);
     }
 
@@ -17,7 +17,7 @@ public class ContainsTests
         var result =
             await TestHelper.RunAsync(
                 """ {"$Contains": {"Value": "Test", "In": "This is a test", "IgnoreCase": true}} """);
-        Assert.IsInstanceOfType(result, typeof(bool));
+        Assert.IsInstanceOfType<bool>(result);
         Assert.IsTrue((bool?)result);
     }
 
@@ -25,7 +25,7 @@ public class ContainsTests
     public async Task TestContainsStringIsFalse()
     {
         var result = await TestHelper.RunAsync(""" {"$Contains": {"Value": "hello", "In": "This is a test"}} """);
-        Assert.IsInstanceOfType(result, typeof(bool));
+        Assert.IsInstanceOfType<bool>(result);
         Assert.IsFalse((bool?)result);
     }
 
@@ -33,7 +33,7 @@ public class ContainsTests
     public async Task TestContainsListIn32IsTrue()
     {
         var result = await TestHelper.RunAsync(""" {"$Contains": {"Value": 10, "In": [1, 10, 100]}} """);
-        Assert.IsInstanceOfType(result, typeof(bool));
+        Assert.IsInstanceOfType<bool>(result);
         Assert.IsTrue((bool?)result);
     }
 
@@ -41,7 +41,7 @@ public class ContainsTests
     public async Task TestContainsListIn32IsFalse()
     {
         var result = await TestHelper.RunAsync(""" {"$Contains": {"Value": 20, "In": [1, 10, 100]}} """);
-        Assert.IsInstanceOfType(result, typeof(bool));
+        Assert.IsInstanceOfType<bool>(result);
         Assert.IsFalse((bool?)result);
     }
 
@@ -50,7 +50,7 @@ public class ContainsTests
     {
         var result =
             await TestHelper.RunAsync(""" {"$Contains": {"Value": "test", "In": ["This", "is", "a", "test"]}} """);
-        Assert.IsInstanceOfType(result, typeof(bool));
+        Assert.IsInstanceOfType<bool>(result);
         Assert.IsTrue((bool?)result);
     }
 
@@ -60,7 +60,7 @@ public class ContainsTests
         var result =
             await TestHelper.RunAsync(
                 """ {"$Contains": {"Value": "Test", "In": ["This", "is", "a", "test"], "IgnoreCase": true}} """);
-        Assert.IsInstanceOfType(result, typeof(bool));
+        Assert.IsInstanceOfType<bool>(result);
         Assert.IsTrue((bool?)result);
     }
 
@@ -69,7 +69,7 @@ public class ContainsTests
     {
         var result =
             await TestHelper.RunAsync(""" {"$Contains": {"Value": "Test", "In": ["This", "is", "a", "test"]}} """);
-        Assert.IsInstanceOfType(result, typeof(bool));
+        Assert.IsInstanceOfType<bool>(result);
         Assert.IsFalse((bool?)result);
     }
 }

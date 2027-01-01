@@ -7,7 +7,7 @@ public class BooleanTests
     public async Task TestBooleanIsTrue()
     {
         var result = await TestHelper.RunAsync(""" {"$Boolean": true} """);
-        Assert.IsInstanceOfType(result, typeof(bool));
+        Assert.IsInstanceOfType<bool>(result);
         Assert.IsTrue((bool?)result);
     }
 
@@ -15,7 +15,7 @@ public class BooleanTests
     public async Task TestBooleanIsFalse()
     {
         var result = await TestHelper.RunAsync(""" {"$Boolean": false} """);
-        Assert.IsInstanceOfType(result, typeof(bool));
+        Assert.IsInstanceOfType<bool>(result);
         Assert.IsFalse((bool?)result);
     }
 
@@ -23,7 +23,7 @@ public class BooleanTests
     public async Task TestBooleanShortIsTrue()
     {
         var result = await TestHelper.RunAsync(""" true """);
-        Assert.IsInstanceOfType(result, typeof(bool));
+        Assert.IsInstanceOfType<bool>(result);
         Assert.IsTrue((bool?)result);
     }
 
@@ -31,7 +31,7 @@ public class BooleanTests
     public async Task TestBooleanShortIsFalse()
     {
         var result = await TestHelper.RunAsync(""" false """);
-        Assert.IsInstanceOfType(result, typeof(bool));
+        Assert.IsInstanceOfType<bool>(result);
         Assert.IsFalse((bool?)result);
     }
 }

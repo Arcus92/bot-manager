@@ -7,7 +7,7 @@ public class NotTests
     public async Task TestNotIsTrue()
     {
         var result = await TestHelper.RunAsync(""" {"$Not": false} """);
-        Assert.IsInstanceOfType(result, typeof(bool));
+        Assert.IsInstanceOfType<bool>(result);
         Assert.IsTrue((bool?)result);
     }
 
@@ -15,7 +15,7 @@ public class NotTests
     public async Task TestNotIsFalse()
     {
         var result = await TestHelper.RunAsync(""" {"$Not": true} """);
-        Assert.IsInstanceOfType(result, typeof(bool));
+        Assert.IsInstanceOfType<bool>(result);
         Assert.IsFalse((bool?)result);
     }
 }

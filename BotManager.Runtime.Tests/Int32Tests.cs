@@ -7,7 +7,7 @@ public class Int32Tests
     public async Task TestInt32()
     {
         var result = await TestHelper.RunAsync(""" {"$Int32": 10} """);
-        Assert.IsInstanceOfType(result, typeof(int));
+        Assert.IsInstanceOfType<int>(result);
         Assert.AreEqual(10, result);
     }
 
@@ -15,7 +15,7 @@ public class Int32Tests
     public async Task TestInt32Short()
     {
         var result = await TestHelper.RunAsync(""" 10 """);
-        Assert.IsInstanceOfType(result, typeof(int));
+        Assert.IsInstanceOfType<int>(result);
         Assert.AreEqual(10, result);
     }
 }
