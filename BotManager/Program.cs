@@ -1,4 +1,5 @@
 ﻿using BotManager.Ai;
+using BotManager.Altstream;
 using BotManager.Discord;
 using BotManager.Ollama;
 using BotManager.OpenAi;
@@ -20,6 +21,7 @@ DiscordPlugin.Register();
 AiPlugin.Register();
 OpenAiPlugin.Register();
 OllamaPlugin.Register();
+AltstreamPlugin.Register();
 
 // Load each argument as JSON expression file
 foreach (var configPath in args)

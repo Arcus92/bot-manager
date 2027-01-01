@@ -60,13 +60,13 @@ public sealed class DiscordSend : IExpression
         var channel = await context.GetDiscordChannelAsync(Guild, Channel);
         if (channel is null)
         {
-            context.Logger.Error(DiscordInit.Tag, "Could not detect Discord channel to send message.");
+            context.Logger.Error(DiscordPlugin.Tag, "Could not detect Discord channel to send message.");
             return null;
         }
 
         if (channel is not ITextChannel textChannel)
         {
-            context.Logger.Error(DiscordInit.Tag,
+            context.Logger.Error(DiscordPlugin.Tag,
                 $"Discord channel '{channel.Name}' is not a text channel to send message to.");
             return null;
         }
@@ -81,7 +81,7 @@ public sealed class DiscordSend : IExpression
         // Check empty message
         if (string.IsNullOrEmpty(message) && embed is null)
         {
-            context.Logger.Error(DiscordInit.Tag, "Discord message is empty.");
+            context.Logger.Error(DiscordPlugin.Tag, "Discord message is empty.");
             return null;
         }
 

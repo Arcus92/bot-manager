@@ -201,7 +201,7 @@ public class TypeService : ITypeService
         // Adds the return type information
         var returnTypes = propertyInfo.GetCustomAttribute<ExpressionTypeAttribute>();
         if (returnTypes is not null) result.ExpressionValueTypeName = returnTypes.Type.FullName;
-        
+
         return result;
     }
 

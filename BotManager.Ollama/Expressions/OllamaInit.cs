@@ -30,14 +30,14 @@ public sealed class OllamaInit : IExpression, IAiProvider
     internal const string Tag = "Ollama";
 
     /// <summary>
-    ///     The Ollama API service
-    /// </summary>
-    private OllamaApiClient? _service;
-
-    /// <summary>
     ///     The name of the model.
     /// </summary>
     private string? _model;
+
+    /// <summary>
+    ///     The Ollama API service
+    /// </summary>
+    private OllamaApiClient? _service;
 
     /// <summary>
     ///     Gets the internal Ollama API service.

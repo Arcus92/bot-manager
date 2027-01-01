@@ -18,6 +18,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BotManager.Ai", "BotManager
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BotManager.Ollama", "BotManager.Ollama\BotManager.Ollama.csproj", "{5C6E1468-0236-4221-838C-A5A50243ACB1}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BotManager.Altstream", "BotManager.Altstream\BotManager.Altstream.csproj", "{53CD4324-E807-4A24-93FA-5DADFA1289DB}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -60,5 +62,9 @@ Global
 		{5C6E1468-0236-4221-838C-A5A50243ACB1}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{5C6E1468-0236-4221-838C-A5A50243ACB1}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{5C6E1468-0236-4221-838C-A5A50243ACB1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{53CD4324-E807-4A24-93FA-5DADFA1289DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{53CD4324-E807-4A24-93FA-5DADFA1289DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{53CD4324-E807-4A24-93FA-5DADFA1289DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{53CD4324-E807-4A24-93FA-5DADFA1289DB}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

@@ -44,7 +44,7 @@ public sealed class DiscordRespond : IExpression
         var command = context.GetDiscordCommand();
         if (command is null)
         {
-            context.Logger.Error(DiscordInit.Tag, "Could not detect Discord slash command to respond to.");
+            context.Logger.Error(DiscordPlugin.Tag, "Could not detect Discord slash command to respond to.");
             return null;
         }
 
@@ -58,7 +58,7 @@ public sealed class DiscordRespond : IExpression
         // Check empty message
         if (string.IsNullOrEmpty(message) && embed is null)
         {
-            context.Logger.Error(DiscordInit.Tag, "Discord message is empty.");
+            context.Logger.Error(DiscordPlugin.Tag, "Discord message is empty.");
             return null;
         }
 

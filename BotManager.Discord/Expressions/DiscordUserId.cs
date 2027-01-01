@@ -40,7 +40,7 @@ public sealed class DiscordUserId : IExpression
         var guild = await context.GetDiscordGuildAsync(Guild);
         if (guild is null)
         {
-            context.Logger.Error(DiscordInit.Tag, "Could not detect Discord guild to find user.");
+            context.Logger.Error(DiscordPlugin.Tag, "Could not detect Discord guild to find user.");
             return null;
         }
 

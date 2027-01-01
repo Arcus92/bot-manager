@@ -26,8 +26,6 @@ namespace BotManager.Discord.Expressions;
 [Serializable]
 public sealed class DiscordInit : IExpression
 {
-    internal const string Tag = "Discord";
-
     /// <summary>
     ///     The Discord client.
     /// </summary>
@@ -48,7 +46,7 @@ public sealed class DiscordInit : IExpression
     public async Task<object?> ExecuteAsync(RuntimeContext context, Type? returnType)
     {
         _context = context;
-        context.Logger.Info(Tag, "Initialize Discord plugin...");
+        context.Logger.Info(DiscordPlugin.Tag, "Initialize Discord plugin...");
 
         // Read the token
         var token = await context.ExecuteAsync<string>(Token);
@@ -83,10 +81,10 @@ public sealed class DiscordInit : IExpression
         {
             case LogSeverity.Critical:
             case LogSeverity.Error:
-                _context.Logger.Error(Tag, arg.ToString());
+                _context.Logger.Error(DiscordPlugin.Tag, arg.ToString());
                 break;
             default:
-                _context.Logger.Info(Tag, arg.ToString());
+                _context.Logger.Info(DiscordPlugin.Tag, arg.ToString());
                 break;
         }
 
@@ -99,7 +97,7 @@ public sealed class DiscordInit : IExpression
     /// <returns></returns>
     private async Task OnReady()
     {
-        _context.Logger.Info(Tag, "Discord is ready!");
+        _context.Logger.Info(DiscordPlugin.Tag, "Discord is ready!");
 
         await RegisterSlashCommandsAsync();
         if (UnregisterUnusedCommands) await UnregisterUnusedCommandsAsync();
@@ -174,7 +172,7 @@ public sealed class DiscordInit : IExpression
             // Ignore empty name
             if (command.Name is null)
             {
-                _context.Logger.Error(Tag, "Skipping slash command without name.");
+                _context.Logger.Error(DiscordPlugin.Tag, "Skipping slash command without name.");
                 continue;
             }
 
@@ -192,7 +190,8 @@ public sealed class DiscordInit : IExpression
                 var build = builder.Build();
                 if (command.Guild.HasValue)
                 {
-                    _context.Logger.Info(Tag, $"Register slash command '{command.Name}' in '{command.Guild}'...");
+                    _context.Logger.Info(DiscordPlugin.Tag,
+                        $"Register slash command '{command.Name}' in '{command.Guild}'...");
 
                     // Guild commands
                     var guild = GetGuild(command.Guild.Value);
@@ -202,24 +201,24 @@ public sealed class DiscordInit : IExpression
                     }
                     else
                     {
-                        _context.Logger.Error(Tag,
+                        _context.Logger.Error(DiscordPlugin.Tag,
                             $"Could not find guild '{command.Guild}'. Skipping slash command...");
                         continue;
                     }
                 }
                 else
                 {
-                    _context.Logger.Info(Tag, $"Register global slash command '{command.Name}'...");
+                    _context.Logger.Info(DiscordPlugin.Tag, $"Register global slash command '{command.Name}'...");
 
                     // Global commands
                     await _client.CreateGlobalApplicationCommandAsync(build);
                 }
 
-                _context.Logger.Info(Tag, $"Slash command '{command.Name}' was successfully registered.");
+                _context.Logger.Info(DiscordPlugin.Tag, $"Slash command '{command.Name}' was successfully registered.");
             }
             catch (Exception ex)
             {
-                _context.Logger.Error(Tag, $"Failed to register slash command '{command.Name}': {ex}");
+                _context.Logger.Error(DiscordPlugin.Tag, $"Failed to register slash command '{command.Name}': {ex}");
             }
         }
     }
@@ -242,15 +241,16 @@ public sealed class DiscordInit : IExpression
 
             try
             {
-                _context.Logger.Info(Tag, $"Unregister slash command '{command.Name}'...");
+                _context.Logger.Info(DiscordPlugin.Tag, $"Unregister slash command '{command.Name}'...");
 
                 await command.DeleteAsync();
 
-                _context.Logger.Info(Tag, $"Slash command '{command.Name}' was successfully unregistered.");
+                _context.Logger.Info(DiscordPlugin.Tag,
+                    $"Slash command '{command.Name}' was successfully unregistered.");
             }
             catch (Exception ex)
             {
-                _context.Logger.Error(Tag, $"Failed to unregister slash command '{command.Name}': {ex}");
+                _context.Logger.Error(DiscordPlugin.Tag, $"Failed to unregister slash command '{command.Name}': {ex}");
             }
         }
     }
@@ -273,7 +273,7 @@ public sealed class DiscordInit : IExpression
         if (command is null)
             return;
 
-        _context.Logger.Info(Tag, $"Handle slash command '{command.Name}...'");
+        _context.Logger.Info(DiscordPlugin.Tag, $"Handle slash command '{command.Name}...'");
 
         // Clones the context
         var context = new RuntimeContext(_context);
@@ -314,7 +314,8 @@ public sealed class DiscordInit : IExpression
         }
         catch (Exception ex)
         {
-            _context.Logger.Error(Tag, $"Exception while executing slash command '{command.Name}': " + ex);
+            _context.Logger.Error(DiscordPlugin.Tag,
+                $"Exception while executing slash command '{command.Name}': " + ex);
         }
     }
 

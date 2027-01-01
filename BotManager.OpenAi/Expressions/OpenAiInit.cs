@@ -29,14 +29,14 @@ public sealed class OpenAiInit : IExpression, IAiProvider
     internal const string Tag = "OpenAI";
 
     /// <summary>
-    ///     The OpenAI service
-    /// </summary>
-    private ChatClient? _service;
-
-    /// <summary>
     ///     The name of the model.
     /// </summary>
     private string? _model;
+
+    /// <summary>
+    ///     The OpenAI service
+    /// </summary>
+    private ChatClient? _service;
 
     /// <summary>
     ///     Gets the internal OpenAI service.

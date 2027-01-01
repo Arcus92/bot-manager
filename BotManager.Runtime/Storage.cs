@@ -20,14 +20,14 @@ public interface IStorage
 /// <typeparam name="T">The value type for the storage objects.</typeparam>
 public interface IStorage<T> : IStorage
 {
-    /// <inheritdoc cref="IStorage.Clone" />
-    new IStorage<T> Clone();
-
     /// <inheritdoc />
     IStorage IStorage.Clone()
     {
         return Clone();
     }
+
+    /// <inheritdoc cref="IStorage.Clone" />
+    new IStorage<T> Clone();
 }
 
 /// <summary>
@@ -61,6 +61,12 @@ public class Storage<T> : IStorage<T>
         foreach (var pair in _dictionary)
             if (pair.Value is IStorage originalStorage)
                 _dictionary[pair.Key] = (T)originalStorage.Clone();
+    }
+
+    /// <inheritdoc />
+    IStorage<T> IStorage<T>.Clone()
+    {
+        return Clone();
     }
 
     /// <summary>
@@ -125,11 +131,5 @@ public class Storage<T> : IStorage<T>
     public Storage<T> Clone()
     {
         return new Storage<T>(this);
-    }
-
-    /// <inheritdoc />
-    IStorage<T> IStorage<T>.Clone()
-    {
-        return Clone();
     }
 }

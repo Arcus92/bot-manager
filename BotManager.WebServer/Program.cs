@@ -1,4 +1,5 @@
 using BotManager.Ai;
+using BotManager.Altstream;
 using BotManager.Discord;
 using BotManager.Ollama;
 using BotManager.OpenAi;
@@ -16,6 +17,7 @@ DiscordPlugin.Register();
 AiPlugin.Register();
 OpenAiPlugin.Register();
 OllamaPlugin.Register();
+AltstreamPlugin.Register();
 
 var builder = WebApplication.CreateBuilder(args);
 

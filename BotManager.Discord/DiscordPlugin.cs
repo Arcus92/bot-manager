@@ -7,6 +7,8 @@ namespace BotManager.Discord;
 /// </summary>
 public static class DiscordPlugin
 {
+    internal const string Tag = "Discord";
+
     /// <summary>
     ///     Registers all expressions from the Discord plugin.
     /// </summary>
