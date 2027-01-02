@@ -22,6 +22,7 @@ public sealed class AltstreamSend : IExpression
 {
     /// <summary>
     ///     Gets and sets the channel name to send a message to.
+    ///     If left empty, the current channel from the context is used.
     /// </summary>
     [ExpressionType(typeof(string))]
     public IExpression? ChannelName { get; set; }
